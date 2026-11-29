@@ -8052,6 +8052,85 @@
     "5. Read real PAA for the possession page and adjust its FAQs (still pending from 11-28).",
     "Parked: commercial parkade cleaning (needs Abhi), Watermark at Bearspaw, car-collector cleaning, fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "Monday",
+   "market": "calgary-cleaning",
+   "mode": "new-page",
+   "action": "created",
+   "page": "garage-cleanout-lake-bonavista-calgary.html",
+   "keyword": "garage cleanout Lake Bonavista (also junk removal Lake Bonavista Calgary, garage junk removal Bonavista, estate cleanout Bonavista Calgary, junk removal Bonavista Downs)",
+   "buyer": "Adult children clearing a parent's long-held Lake Bonavista house (estate or downsizing), and long-time owners selling; often booking from out of town.",
+   "why_this_target": "No buying-intent cleaning query in today's GSC data sits at 5-30 without a page: hub queries (garage cleanup services 68 @37.9, garage cleanout services 47 @43.3, garage clean out 49 @38.1) belong to services/cleaning.html (upgraded yesterday) and garage-cleanout-calgary.html; floor/pressure-washing cluster still waits on Stage 4 (still in effect 30 Nov, City expects to lift this week); commercial parkade queries still parked pending Abhi. Tier 1 is built and the listed Tier 2 communities are covered, so the pick went to the next affluent established community: Lake Bonavista, 4,106 homes, median household income $101K (2005), built from 1967. Google shows a social-media post of an estate cleanout done in Bonavista last week, and GarageScape's homepage already ranks for these searches with no page behind it.",
+   "competitive_gap_found": "SERP read 30 Nov for 'junk removal lake bonavista calgary' and 'garage cleanout lake bonavista': local pack (The Junk Man, Local Lads, Happy Panda, JUNK DIRECT, Willy's Dump Runs); organic = thin service-area pages (junkremovalproscalgary.ca, curbsidejunkremovalyyc.com, junkjunkies, BEP Services), GarageScape homepage, Facebook/Instagram posts of a Bonavista estate cleanout by Calgary Dump Runners. No page covers lakefront access, Lake Bonavista vs Bonaventure vs Bonavista Downs, the Shepard route, or what to do with lake/winter gear.",
+   "people_also_ask_used": "Real PAA (30 Nov): How much does junk removal cost in Calgary? / What is the cheapest way to get rid of junk? / How much does it cost to use the dump in Calgary? / Where can I dispose of furniture in Calgary? / What is the fastest way to clean out my garage? / How to clean a hoarder's garage? Plus booking questions (be home, nearby communities).",
+   "research": [
+    "Wikipedia Lake Bonavista (read 30 Nov): Keith Construction from 1967; 52-acre lake 1968; 65-ft hill + waterfall from excavated earth; Lake Bonaventure 35 acres, only accessible from houses around it; LBHA membership mandatory; Bonavista Downs separate community east, no lake access; 4,106 dwellings (2012 census); boundaries Anderson Rd / Macleod Tr / Canyon Meadows Dr / Fish Creek Park.",
+    "LBHA via Google snippets: boathouse lends row boats, canoes, kayaks, SUPs, pedal boats free to members; lake rules summaries (hoas.ca, jamienewton.ca snippets) allow manual craft and small electric motors, no gas. lkbonavista.ca boating page returned 404; jamienewton.ca region-blocked.",
+    "Shepard Landfill and Eco Centre, 12111 68 St SE: closed Sundays, Dec 25 and Jan 1; Eco Centre takes electronics, HHW, textiles, tires, foam (City/garbagecalgary snippets).",
+    "HHW drop-off at Seton Fire Station #41, 3790 Seton Dr SE (Google local result + City HHW program snippet).",
+    "Gear Up YYC donate page (search listing): accepts skates, sticks, pads; donations passed to KidSport Calgary.",
+    "Stage 4: in effect since Nov 4, may lift week of Nov 30 (Google AI Overview citing City/CityNews, 30 Nov).",
+    "Reused site facts: $25/<250 kg, $113/t, $17 refrigerant, 20 L HHW limit, ReStore 7291 11 St SE, $2M liability, $399 homepage starting price, firearms stop."
+   ],
+   "word_count": "~2,950 visible words from hero to CTA (incl. 4 tables and 8 FAQs)",
+   "images_used": [
+    "images/vancouver-double-garage-before.jpg (inline + og:image)",
+    "images/vancouver-garage-gear-wall.jpg (inline)"
+   ],
+   "image_honesty": "Both are existing illustration images, captioned on the page as illustrations, not Lake Bonavista client garages.",
+   "custom_elements": [
+    "Address/access table: Lake Bonavista street side vs lakefront on Lake Bonavista/Lake Bonaventure (lake side has no vehicle access) vs Bonavista Downs, with what to tell us at booking",
+    "Five-stop southeast route table: Shepard Landfill/Eco Centre, Seton Fire Station #41 HHW, Habitat ReStore 11 St SE, sports-gear donation, metal recycler/bottle depot, with costs",
+    "Winter lake-gear table: skates, sticks, helmets, toboggans, hockey nets, shovels, each with destination (Gear Up YYC -> KidSport, metal, landfill, family)",
+    "'The canoe the lake already lends you': LBHA boathouse lends boats, so the old canoe can go; aluminum vs fibreglass hull routes, trolling-motor battery return",
+    "December-January cleanout table: Shepard closures (Sundays, Dec 25, Jan 1), sunset before 4:45, frozen latex paint, driveway snow, Stage 4 floor-wash deferral"
+   ],
+   "on_page_checklist": {
+    "title": "Garage Cleanout & Junk Removal Lake Bonavista, Calgary (54)",
+    "meta_description_length": 153,
+    "h1": 1,
+    "og_twitter": true,
+    "schema": [
+     "Service with LocalBusiness provider (no reviews/ratings)",
+     "BreadcrumbList",
+     "FAQPage (8 Q, generated from the visible FAQ)"
+    ],
+    "em_dashes_in_copy": 0,
+    "booking_cta": "hero call + email photos, quote instructions in intro, closing CTA"
+   },
+   "internal_links": {
+    "out": "15 contextual links in body (cleanout hub, services/cleaning, bin, junk removal cost, estate, downsizing, before selling, hoarding, same-day, floor cleaning, oil stain, possession-day, pump hill, heritage pointe, lakeview) + 6 related cards + footer",
+    "in": "index.html (cleaning list, Lake Bonavista location card, footer-style list), garage-cleanout-calgary.html (body + footer), estate-garage-cleanout-calgary.html, downsizing-garage-cleanout-calgary.html, garage-cleanout-pump-hill-bayview.html. Verified live with curl after deploy."
+   },
+   "sitemap": "added to sitemap.xml (lastmod 2026-11-30); sitemap-index.xml lastmod bumped; live sitemap lists it",
+   "deploy_verified": "200 live, title/H1/4 tables/8 FAQs confirmed in Chrome; images 200",
+   "gsc": "read (Performance 28d compare to previous period via the date dialog, Queries + Pages; Indexing > Pages summary). No URL Inspection, no indexing requests.",
+   "data_brief": [
+    "28 days vs previous: 61 clicks (71 prev), 4.47K impressions (2.8K prev), CTR 1.4% (2.5%), avg position 20.5 (20.5).",
+    "Winning: 'garage cleaning services' 3 clicks, 43 impr @18.5; 'garage cleaning calgary' @1.3; 'garage cleanout business' and 'professional garage cleaners' 1 click each @1.0; acreage Bearspaw page 1 click (22 impr @13.9); Mount Royal cleanout 11 impr @6.4 (up from 1), Heritage Pointe 9 @8.7, Aspen Woods and Britannia 7 @6.4.",
+    "Double down: hub queries still unserved at 35-53 (garage cleanup services 68 @37.9, garage cleaning 55 @38.8, garage clean out 49 @38.1, garage cleanout services 47 @43.3); floor cluster (floor cleaning calgary 113 @14.5, concrete garage cleaning 68 @21.5, garage floor pressure washing 25 @33.4; floor page 127 impr @14.0) waits on Stage 4; commercial (parking lot pressure washing calgary 27 @20.3, parking garage cleaning services 14 @11.4) parked for Abhi.",
+    "Dropped: services/cleaning.html 21 -> 13 clicks, CTR 3.8% -> 2.1%, position 22.7 -> 24.8 (upgrade shipped yesterday, too early to read); homepage 18 -> 9 clicks; hoarding page 3 -> 0 clicks (17 -> 4 impr); garage-decluttering-calgary 10.5 -> 18.8; post-renovation 17.7 -> 35.3.",
+    "Indexing (unchanged): 62 indexed / 77 not (52 Discovered, 18 Crawled, 6 redirect, 1 alternate canonical)."
+   ],
+   "indexed": 62,
+   "not_indexed": 77,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Page repeats the $399 homepage starting price (same as other cleanout pages); still waiting on Abhi to confirm that price is current.",
+    "LBHA boat-lending and no-gas-motor rules come from search snippets (LBHA site page 404'd, a realtor guide was region-blocked); worth a check against lkbonavista.ca if Abhi has a contact there.",
+    "Stage 4 may lift this week: the moment it does, build the pressure-washing page and update the Stage 4 rows on this page, oil stain, floor and services/cleaning.",
+    "Hoarding page lost its clicks (3 -> 0) and most impressions (17 -> 4): candidate for Sunday 12-06."
+   ],
+   "next_targets": [
+    "1. Garage pressure washing / power washing Calgary the day Stage 4 lifts (likely this week); same day, update Stage 4 rows on floor, oil stain, services/cleaning and this page.",
+    "2. Sunday 12-06: hoarding-garage-cleanup-calgary.html refresh (clicks 3 -> 0, impressions 17 -> 4) unless garage-decluttering-calgary.html (10.5 -> 18.8) reads weaker that day.",
+    "3. Southeast lake-community follow-on only if this page earns impressions: Lake Midnapore / Lake Chaparral / Sundance cleanouts (check SERP and GSC first; avoid near-duplicates).",
+    "4. Recheck services/cleaning.html 12-13: CTR back toward 4% and hub queries moving from 38-53 toward 20.",
+    "5. Spring cleanout refresh early Feb 2027 ('spring clean up calgary' 68 impr @71.8 already).",
+    "Parked: commercial parkade/parking-lot washing (needs Abhi), fall winterizing Aug 2027."
+   ]
   }
  ]
 }
