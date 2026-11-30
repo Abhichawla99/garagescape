@@ -8131,6 +8131,148 @@
     "5. Spring cleanout refresh early Feb 2027 ('spring clean up calgary' 68 impr @71.8 already).",
     "Parked: commercial parkade/parking-lot washing (needs Abhi), fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "Monday",
+   "market": "calgary",
+   "mode": "every-other-day page run",
+   "action": "upgraded",
+   "page": "garage-organization-airdrie.html",
+   "keyword": "Airdrie garage wall storage, Airdrie overhead storage, garage cabinets Airdrie, garage organization systems Airdrie (head term garage organization Airdrie kept first in the title)",
+   "community": "Airdrie",
+   "market_decision": "Last run of this routine was 2026-11-28 vancouver, so this run is calgary.",
+   "gsc": "read-only via Claude in Chrome at /u/0/: Performance, 28 days vs previous 28 (all 445 queries, all 80 pages, plus per-page query filters for the Airdrie and Chestermere organization pages) and Indexing > Pages with both not-indexed drilldowns read in full. No URL Inspection, no indexing requests.",
+   "data_brief": [
+    "GSC 28 days vs previous 28, read 2026-11-30: 61 clicks vs 71, 4.47K impressions vs 2.8K, CTR 1.4% vs 2.5%, position 20.5 vs 20.5.",
+    "Customers search (Calgary side): 'garage storage installs' 141 impr @27.6 and 'garage storage installation' 138 @25.7 (1 click); 'garage cabinets calgary' 81 @43.4 (was 27.5); 'chestermere garage cabinets' 58 @6.5; 'airdrie garage wall storage' 53 @5.5; 'airdrie overhead storage' 49 @5.2 (was 6 impr); 'garage storage contractors' 43 @10.7; 'chestermere garage wall storage' 42 @3.1; 'custom garage storage near me' 39 @6.2 (1 click); 'okotoks garage wall storage' 35 @8.1; 'garage storage racks near me' 35 @7.9; 'garage storage builders' 31 @7.2; 'garage storage installation cost' 19 @4.1.",
+    "Working: services/shelving 10 clicks vs 6 on 1,180 impr, position 19.4 vs 24.6; 'garage shelving calgary' 3 clicks @7.5; garage-organization-calgary 3 clicks vs 0; garage-floor-cleaning-calgary 127 impr @14.0; auburn-bay, pump-hill and acreage-bearspaw-springbank 1 click each; cleanout-mount-royal 11 impr @6.4.",
+    "Doubled down on: garage-organization-airdrie has 113 impressions at 5.5 and zero clicks in 56 days. Its four queries are 'airdrie garage wall storage' (53), 'airdrie overhead storage' (49), 'garage organization systems airdrie' (10) and 'airdrie garage cabinets' (1). The title said only 'Garage Organization Airdrie | Free Quote', so the result did not match what people typed. Upgraded that page instead of adding a third Airdrie URL, because every new Calgary page since 11-14 (cabinets, overhead, wall storage) is still Discovered or absent.",
+    "Dropped: homepage (FROZEN) 9 clicks vs 18, position 21.6 vs 18.6. services/cleaning (FROZEN) 13 clicks vs 21, position 24.8 vs 22.7, fifth read down. 'garage cleaning calgary' 1 click vs 7 on 7 impr vs 21, still @1.3, so demand fell and rank held. 'garage organization systems near me' 44 impr vs 97. 'garage cabinets calgary' @43.4 vs 27.5. hoarding-garage-cleanup 0 clicks vs 3 on 4 impr vs 17.",
+    "Frozen: canmore 3 clicks vs 5, position 8.0 vs 10.3 (better). okotoks 0 clicks vs 2 on 42 impr vs 17 @9.3. garage-storage-solutions-calgary has no Performance row, and its www URL now appears under Discovered - currently not indexed."
+   ],
+   "why_this_target": "Phase 1 rule: an existing non-frozen page with impressions stuck at 4-15 and low CTR is a valid run. Airdrie is the clearest case on the site: position 5.5, 113 impressions, 0 clicks. A new 'garage storage Airdrie' page would have been a near-duplicate and would have joined 52 Discovered URLs.",
+   "competitive_gap_found": "SERPs for 'airdrie garage wall storage', 'airdrie overhead garage storage' and 'garage cabinets Airdrie' are retailers (Best Buy, Home Depot, Canadian Tire, Costco, Lowe's) and directories (BBB, RenovationFind, HomeStars). The Garage Store lists Airdrie as a service area with no Airdrie page. Nobody publishes installed prices for Airdrie, says what gets checked before a quote, or sorts the three products by garage type.",
+   "research": "5 web searches. Product ratings, clearances, fuel limit and price ranges are taken from the site's own Calgary wall storage, overhead storage and cabinets pages (Trusscore 75 lb/sq ft at 16 in fastening, Fleximounts 22-40 in drop and 600 lb, 30 L fuel cap, sedan tire set 160-200 lb). Airdrie neighbourhood names and the four garage types come from the existing Airdrie page. Searched for Airdrie builder garage dimensions and the Airdrie hazardous-waste depot; neither gave a figure I could verify, so neither is on the page.",
+   "word_count": "about 1,300 new body words plus 4 FAQs; page total about 5,640 words including nav, FAQ and footer (was 4,055)",
+   "images_used": [
+    "No new files. The page already carries six images, and those six are every unique file in the Calgary/generic library.",
+    "images/airdrie-garage-decluttering.jpg (hero, og/twitter)",
+    "images/garage-organization-before-after-1.jpg + images/before-after-1.jpg (before/after pair)",
+    "images/before-after-3.jpg (overhead racks, garage types section)",
+    "images/before-after-2.jpg (slatwall tool wall, directly above the new section)",
+    "images/garage-cleaning-before-after.jpg (pegboard detail)"
+   ],
+   "image_honesty": "The 11 Calgary/generic filenames are 6 unique files by md5: before-after-1 = okotoks-garage-decluttering, before-after-2 = calgary-garage-decluttering, before-after-3 = custom-shelving-installation, before-after-4 = garage-organization-before-after-1, garage-cleaning-before-after = hero-garage-decluttering, plus airdrie-garage-decluttering. The repo's untracked 'new photos' folder (d1-d9, q1-q12) is the source of the Vancouver set and was not used on a Calgary page.",
+   "custom_elements": [
+    "Installed price table for Airdrie: wall track $450-$800, overhead rack $380-$600 per 4x8, steel cabinets $800-$2,500 per wall, custom $2,000-$8,000 and up, each with what it holds and what gets checked first",
+    "Three anchored subsections: #wall-storage, #overhead-storage, #cabinets",
+    "Which-one-first table by the four Airdrie garage types (#which-first)",
+    "Jump links under the hero to the three subsections",
+    "4 new FAQs, visible and in FAQPage JSON-LD (12 total): wall storage cost, overhead storage cost, cabinets in Airdrie, racks under a bonus room"
+   ],
+   "on_page_checklist": {
+    "title": "Garage Organization Airdrie | Wall & Overhead Storage | GarageScape (67 chars; was 'Garage Organization Airdrie | Free Quote | GarageScape'). Head term unchanged and first. Longer than the 55-char guide so both query themes fit; only the brand can truncate.",
+    "meta_description": "150 chars, leads with wall storage from $450 and overhead racks from $380",
+    "url_and_canonical": "unchanged",
+    "h1": "unchanged, exactly one",
+    "og_twitter_image": "images/airdrie-garage-decluttering.jpg, on disk and 200 live",
+    "json_ld": "LocalBusiness, FAQPage (12) and BreadcrumbList all parse",
+    "existing_copy": "nothing removed; the sections that earned position 5.5 are intact"
+   },
+   "internal_links": "Out: new links to garage-cabinets-calgary (Discovered), garage-wall-storage-calgary, overhead-garage-storage-calgary (Discovered), services/shelving; the page already linked index, storage-solutions-calgary, canmore and okotoks (frozen). In: index.html (FROZEN, one list item added to the Airdrie card: 'Airdrie wall storage, overhead racks and cabinets'), which previously linked only the Airdrie decluttering page; existing links from garage-organization-calgary, -chestermere, cabinets, wall storage and overhead pages.",
+   "sitemap": "sitemap.xml lastmod for the Airdrie URL 2026-09-08 -> 2026-11-30, URL present once; sitemap-index already 2026-11-30.",
+   "deploy": "commit 2be67e3 pushed to main. Live: page 200 with the new title and all three anchors, six image URLs 200, homepage link present, live sitemap shows the new lastmod. Rendered check in the browser: both tables display correctly.",
+   "indexing": "not requested (standing rule)",
+   "indexed_counts": {
+    "indexed": 62,
+    "not_indexed": 77,
+    "breakdown": {
+     "page_with_redirect": 6,
+     "alternate_canonical": 1,
+     "discovered_not_indexed": 52,
+     "crawled_not_indexed": 18
+    },
+    "report_last_updated": "2026-11-27",
+    "previous": "59 / 74 on 2026-11-26 (this routine); 62 / 77 since 11-27"
+   },
+   "backlog_status": {
+    "newly_indexed": [
+     "garage-cleanout-altadore-marda-loop-calgary: gone from Crawled - not indexed and showing 5 impressions"
+    ],
+    "showing_in_performance": [
+     "garage-organization-tuscany 41 impr @5.7",
+     "garage-organization-priddis 46 impr @26.9",
+     "garage-organization-pump-hill 20 impr, 1 click",
+     "acreage-garage-cleanout-bearspaw-springbank 22 impr, 1 click",
+     "tenant-garage-cleanout-calgary 10 impr",
+     "cleanout pages for heritage-pointe, aspen-woods-springbank-hill, britannia, edgemont-varsity, pump-hill-bayview all have first impressions"
+    ],
+    "new_in_discovered": [
+     "garage-cabinets-calgary (published 11-14)",
+     "overhead-garage-storage-calgary (11-22)",
+     "downsizing-garage-cleanout-calgary",
+     "garage-cleanout-canmore",
+     "www garage-storage-solutions-calgary (FROZEN)"
+    ],
+    "still_discovered": "52 URLs: about, blog hub and 8 posts, five Vancouver cleaning city pages (burnaby, new-westminster, richmond, surrey, west-vancouver), garage-cleaning-calgary, cleanout-bin/-calgary/-canmore/-elbow-valley/-lakeview, decluttering-airdrie and -chestermere, downsizing, cabinets-calgary, overhead-calgary, makeover/remodel/renovation-calgary, organization-banff, -bearspaw, -brentwood, -cochrane, -east-calgary, -elbow-park, -evanston, -harmony, -help-calgary, -lake-bonavista, -langley, -mckenzie-towne, -point-grey, -shaughnessy, -tips-calgary, -west-calgary, -west-springs, storage-solutions-calgary and -vancouver, same-day-garage-cleanout-calgary, services/flooring, privacy, terms.",
+    "still_crawled": "18 URLs: decluttering-vancouver, cleanout-vancouver, organization-beddington, cleaning-north-vancouver, organization-service-calgary (www and non-www), organization-south-calgary (www and non-www), organization-burnaby, -aspen-woods, -dalhousie, -north-calgary, -guide-calgary, cleaning-vancouver, non-www storage-solutions-calgary, organization-panorama-hills, non-www services/organization, non-www blog/winter-garage-organization-calgary. Last crawls Jul 2 to Sep 23.",
+    "links_added_for_stuck_pages": "garage-cabinets-calgary and overhead-garage-storage-calgary (both Discovered) now get a contextual link from the Airdrie page, which Google shows at position 5.5. garage-makeover-calgary (Discovered) got images."
+   },
+   "backfilled": "garage-makeover-calgary.html (Discovered, never crawled; zero images, og:image pointing at a missing file): og/twitter image repointed to calgary-garage-decluttering.jpg, hero figure added, before/after pair (garage-organization-before-after-1 / before-after-1) after the makeover-vs-organization section, overhead rack figure (custom-shelving-installation.jpg) at the end of the includes section, captions marked as example images. Title, URL, canonical untouched. Commit 1b336de.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets, The Garage Store, TrustedPros, Home Depot, Bob Vila). FLAT vs 11-26. GSC: 6 impr @10.7, 1 click (was 15.5).",
+    "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, resetgarage Google Site, JustJunk, Two Small Men). FLAT vs 11-26.",
+    "garage organization canmore": "ROTATING. Not visible in the tool (BBB Canmore, Enlightened Organizing, HomeStars Canmore, retailers). GSC has the frozen page at 8.0 on 82 impr with 3 clicks, improved from 10.3, so no drop evidence.",
+    "airdrie garage wall storage": "BASELINE for today's upgrade: not visible in the tool (Enlightened Organizing, BBB Airdrie, RenovationFind Airdrie, retailers). GSC: 53 impr @5.5, 0 clicks. The number to watch is clicks on this page, currently 0 of 113."
+   },
+   "technical": "sitemap.xml 90 URLs, sitemap-vancouver.xml 36, sitemap-blog.xml 10: every URL maps to a file, appears once, https+www. JSON-LD parses and one H1 on the Airdrie, makeover and index pages. No broken internal links or anchors on the Airdrie page. robots.txt sane. Homepage 200. Full sweep not due until 2026-12-10.",
+   "consolidation_candidates": [
+    {
+     "pages": "garage-storage-solutions-calgary (FROZEN)",
+     "status": "carried, DECISION FOR ABHI",
+     "recommendation": "No Performance row for 28 days, www URL now under Discovered - not indexed and the non-www copy under Crawled - not indexed since Jul 25. The task file lists it as ranking #2; GSC does not support that. Lift the freeze so it can be fixed, or merge it into services/shelving, which earns the storage clicks."
+    },
+    {
+     "pages": "garage-organization-north-calgary, -beddington, -dalhousie, -panorama-hills, -south-calgary, -service-calgary, -guide-calgary, -aspen-woods",
+     "status": "consolidation-candidate, carried",
+     "recommendation": "Crawled and rejected, last crawled Jul 20 to Sep 22. Merge the north set into one north Calgary page; fold service and guide into garage-organization-calgary."
+    },
+    {
+     "pages": "garage-organization-evanston, -east-calgary, -west-calgary, -help-calgary, -tips-calgary",
+     "status": "consolidation-candidate, carried",
+     "recommendation": "Discovered and never crawled for 3+ weeks. Four of the five have no images. Fold help and tips into garage-organization-calgary; Evanston into the north page."
+    },
+    {
+     "pages": "garage-cabinets-calgary, overhead-garage-storage-calgary, garage-wall-storage-calgary",
+     "status": "watch",
+     "recommendation": "Published 11-14 to 11-26 and not crawled. Not candidates yet (under 3 weeks for two of them), but this is why today's run upgraded an indexed page."
+    }
+   ],
+   "images_needed": [
+    "REAL photo: a slatwall or track wall in an Airdrie or Calgary new-build garage with bikes, shovels and hockey gear hung",
+    "REAL photo: an overhead rack above the hood with the garage door open, showing the clearance",
+    "REAL photo: steel cabinets on legs or wall-hung with a visible gap above the slab",
+    "REAL photo: the base of an attached garage wall showing the concrete curb",
+    "The Calgary library is 6 unique images. Until real Calgary photos arrive, Calgary pages can only reuse the same six."
+   ],
+   "next_targets": [
+    "1. Next Vancouver: upgrade garage-services-vancouver.html (383 impr @33.9, clicks 13 to 5) and retarget at residential terms.",
+    "2. Next Calgary: give garage-organization-chestermere.html the same treatment. 112 impr @5.2, 0 clicks; queries 'chestermere garage cabinets' 58 @6.5, 'chestermere garage wall storage' 42 @3.1, 'chestermere overhead storage' 11 @4.8. Check today's Airdrie result first: if clicks appear on Airdrie by 12-04, repeat; if not, change the approach.",
+    "3. Calgary after that: services/shelving upgrade for 'garage storage installation / installs / contractors / builders' (about 400 impr, positions 7 to 28), including its og:image.",
+    "4. Backfill queue (Calgary, no images or broken og): garage-remodel-calgary, garage-cleaning-calgary (cleaning task's cluster), garage-organization-east-calgary, -west-calgary, -help-calgary, -tips-calgary. about.html and blog.html have broken og:image too.",
+    "5. Next full site sweep due 2026-12-10."
+   ],
+   "flags": [
+    "NO BLOCKER. GSC read in full via Claude in Chrome.",
+    "DROP (frozen): homepage clicks 9 vs 18, position 21.6 vs 18.6. services/cleaning clicks 13 vs 21, position 24.8 vs 22.7, fifth consecutive read down. Site clicks 61 vs 71 while impressions rose 60%.",
+    "FROZEN PAGE NOT INDEXED: www garage-storage-solutions-calgary is listed under Discovered - currently not indexed.",
+    "TITLE CHANGED on a page at position 5.5 (allowed: explicit target, not frozen). Head term kept first. Revert with git if 'garage organization systems airdrie' (10 impr @7.2) falls on the next two reads.",
+    "CONFIRM WITH ABHI: the new section states Airdrie installs are priced at the published Calgary ranges ($450-$800 wall track, $380-$600 per overhead rack, $800-$2,500 steel cabinets, $2,000-$8,000+ custom). The Calgary pages say the towns are served 'on the same terms'; confirm there is no travel charge for Airdrie.",
+    "INCONSISTENCY on garage-makeover-calgary (not changed): an example says 'Overhead Fleximounts hold the winter tires', while the overhead storage page says tires on rims do not go overhead. The page's named testimonials and brand claims are also unverified.",
+    "Carried: three frozen pages have og:image pointing at missing files (canmore, storage-solutions-calgary; services/cleaning was fixed 11-29). non-www redirects with a 307."
+   ]
   }
  ]
 }
