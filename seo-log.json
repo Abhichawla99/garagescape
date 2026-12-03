@@ -8493,6 +8493,74 @@
     "5. Watch this page for collector/show-garage impressions mid-December; if it lands, a pre-spring 'getting the classic out' clean in March.",
     "Parked: commercial parkade/parking-lot washing (needs Abhi), spring refresh early Feb 2027, fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "Friday",
+   "market": "calgary-cleaning",
+   "mode": "new-page",
+   "action": "created",
+   "page": "eco-friendly-garage-cleanout-calgary.html",
+   "keyword": "eco-friendly garage cleanout Calgary / eco friendly junk removal Calgary (also junk removal that donates Calgary, garage cleanout donation Calgary, where to donate garage items Calgary)",
+   "buyer": "A Calgarian, often 55+, clearing a cluttered garage who will pay for help but doesn't want usable things dumped, distrusts vague 'we donate' claims, and wants to know where each thing went (frequently downsizing or clearing a parent's garage).",
+   "why_this_target": "GSC showed Google serving us at position 1.0 (2 impressions) for a long AI-mode style query describing exactly this buyer: 55-64/65+, wants to 'solve their junk problem ethically', pain points 'lack of transparency', 'unnecessary waste/landfill', 'lack of care for unwanted items', asking the best way to clear a cluttered garage. No page targets that intent. Pressure washing still waits on Stage 4; hub queries (garage cleanup services 82 @40.0, garage cleanout services 41 @37.9) belong to existing hubs; parkade washing is parked for Abhi; Tier 1 money pages are all built.",
+   "competitive_gap_found": "Google returned a CAPTCHA again (not bypassed). Bing 'eco friendly junk removal calgary' 12-04: 1-800-GOT-JUNK ad ('divert over 60%'), 222 JUNK, calgaryjunkremoval.com blog, The Junk Movement, local pack Junk Works / The Junk Man / AAR Junk. Bing 'junk removal that donates items calgary': calgaryjunkremoval donations page, The Junk Man 'Where We Donate', Junk Junkies. All are whole-house junk haulers with generic charity lists or percentages. None is garage-specific, none checks garage items against each charity's accept/refuse list, none covers what no charity takes (bikes, snowblowers, BBQs, skis with bindings, exercise gear), and none explains tax receipts by charity.",
+   "people_also_ask_used": "Google PAA unavailable (CAPTCHA). Bing PAA on 'where to donate garage items calgary': 'Where can I donate items in Calgary?', 'Where can I donate furniture in Calgary?' (both used as FAQs). Remaining FAQs from booking questions (cost vs regular cleanout, tax receipts, deciding what goes, items no charity takes, being home, insurance) and the GSC persona query's pain points.",
+   "research": [
+    "habitatsouthernab.ca donation guidelines read 12-04: yes to furniture, appliances newer than 10 years, usable lumber/new drywall/insulation, cabinets, doors/windows, unopened flooring, home decor, new lighting, hardware and tools; no to clothing, electronics, smoke/pet hair items, used windows/lighting/flooring/toilets, dirty lumber, paint/chemicals, mattresses, infant furniture, car seats. Free pickup for larger items via donation form. Calgary stores: Sunridge Way and Deerfoot Meadows.",
+    "goodwill.ab.ca 'What To Donate' read 12-04: no furniture at stores/donation centres; under 50 lb to Impact Centres in Calgary/Edmonton; names Calgary Dream Centre, Habitat, Inter-Faith Furniture Society, WINS YYC, Free Goods Program for furniture. Refuses bicycles, motors, car parts, ski/snowboard with bindings, gas mowers, snowblowers, BBQs, aerosols, paint, large appliances, monitors/printers/laptops, building supplies, helmets, car seats, mattresses, desks with metal parts.",
+    "freegoodsprogram.ca 'Donate Items' read 12-04: Donation Centre 3640 11A Street NE, daily 9-5, closed stat holidays; greatest needs winter coats (men's), gloves, footwear, toques, socks, long underwear; wish list incl. shelving units, steel-toed boots, small appliances, working and non-working computers; refuses broken furniture, large appliances, exercise equipment, outdoor furniture, building supplies, metal filing cabinets, car seats, cribs.",
+    "twowheelview.org bike donations read 12-04: bikes all sizes and conditions, no appointment, no pickups, no tax receipts for used bikes, asks $5 per bike (receiptable). Shop at 907 9 Ave SE (Bing local pack).",
+    "yycbikehub.ca donate-a-bike read 12-04: kids' bikes to Trade UP, adult bikes refurbished for teens; tax receipt if bike is on Bicycle Blue Book (low end, CAD), issued quarterly; wants locks, lights, parts, tires, repair tools.",
+    "about.html (site source of truth): GarageScape coordinates donations to Goodwill, Habitat ReStore and the Calgary Drop-In, recycles, gives a donation summary for tax purposes, and sends only what can't be donated or recycled to disposal.",
+    "City landfill/HHW figures reused from existing site pages ($25 <250 kg, $113/t whole load, $17 refrigerant, tires and electronics free when separate, 20 L per HHW visit, landfills closed Sundays, CPS non-emergency 403-266-1234)."
+   ],
+   "word_count": "~3,350 visible words hero to CTA (3 tables, 2 lists, 8 FAQs)",
+   "images_used": [
+    "images/vancouver-double-garage-before.jpg (inline + og/twitter)",
+    "images/vancouver-garage-workbench-before.jpg (inline, lazy)"
+   ],
+   "image_honesty": "Both existing illustration files, verified on disk and returning 200 live; captions say 'Illustration, not a Calgary client's garage.' No new images.",
+   "custom_elements": [
+    "Three-charity acceptance matrix: 16 common garage items x Habitat ReStore / Goodwill Alberta / Drop-In Free Goods, from each charity's posted list (Dec 2026), with 'not on its list' distinguished from refused",
+    "'The garage things none of them take' table: bikes, kids' bikes, bike accessories, snowblowers/gas mowers, BBQs, skis with bindings, exercise equipment, car parts, used building materials, with the reason and the real alternative route (Two Wheel View, Bike Hub, metal recycling, fire hall)",
+    "Pre-donation condition check (works, clean, smoke/pet hair/droppings, appliance 10-year cut-off, 50 lb furniture rule, fuel emptied)",
+    "December section on the Drop-In's current greatest needs (winter coats, steel-toed boots) and garage items that match",
+    "Paper-trail table (donation summary, charity receipts, landfill scale ticket, invoice) plus a tax-receipt rules list by charity",
+    "Five questions to test any hauler's green claim (usable without hiring us)",
+    "Honest 'what still goes to the landfill' section that refuses to print a diversion percentage"
+   ],
+   "on_page_checklist": "Title 51 chars, meta 148, OG/Twitter, canonical, one H1, Service(LocalBusiness provider) + BreadcrumbList + FAQPage JSON-LD matching 8 visible FAQs (verified programmatically), no prices invented (links to services/cleaning.html#prices), no reviews/ratings, no em dashes.",
+   "internal_links": "14 unique internal links out of the page body. New links in: services/cleaning.html (how-it-works table), garage-junk-removal-cost-calgary.html (seven questions, donation item), garage-decluttering-calgary.html (sell pile paragraph), garage-cleanout-calgary.html (where-it-ends-up table), index.html (Calgary cleaning list + footer list). services/cleaning, junk-removal-cost and decluttering-calgary all have GSC impressions (indexed); garage-cleanout-calgary is still Discovered.",
+   "other_edits": "None beyond the inbound links.",
+   "sitemap": "Added to sitemap.xml (lastmod 2026-12-04); confirmed on live sitemap.",
+   "deploy_verified": "Live 200 on 12-04; title/H1/3 tables/8 FAQs render; both images 200; live homepage (2 links), services/cleaning, junk-removal-cost, decluttering-calgary and garage-cleanout-calgary contain the link.",
+   "gsc": "read-only: Performance (28 days, Queries + Pages, Nov 4 - Dec 1) and Indexing > Pages (incl. Crawled and Discovered drilldowns). Compare view not applied; deltas are vs the 12-03 log. No URL Inspection, no indexing requests.",
+   "data_brief": [
+    "28 days (Nov 4 - Dec 1): 52 clicks, 4.9K impressions, CTR 1.1%, avg position 21.2 (12-03 read: 53 / 4.74K / 1.1% / 20.9).",
+    "Winning: 'garage cleaning services' 3 clicks @16.1 (from 17.0); 'garage cleaning calgary' @1.2; Bearspaw acreage page 1 click 20 impr @10.5; junk-removal-cost page 1 click @9.6; garage-decluttering-okotoks 50 impr @9.0; Mount Royal @6.0, Britannia @6.4, Heritage Pointe @8.7.",
+    "Double down: AI-mode persona query (ethical garage clear-out, no landfill, transparency) at position 1.0 with no dedicated page -> today's page. Floor cluster still Stage-4 blocked (floor cleaning calgary 144 @13.8, concrete garage cleaning 66 @21.1, garage floor pressure washing 26 @32.3). Small estate signals: 'estate clearout okotoks' 1 @18, 'acreage estate cleanup' 3 @12.3, 'estate clearout cochrane' 9 @20.6.",
+    "Dropped/flat: services/cleaning.html 10 clicks, 634 impr @24.5 (pos slightly worse); homepage 6 clicks; spring-garage-cleanout 135 impr @54.2 (seasonal noise from 'spring clean up calgary' 88 @70); garage-decluttering-calgary 36 impr @24.3; hoarding page 4 impr @11.0; post-renovation 25 @30.6; tenant 11 @31.9.",
+    "Indexing: 62 indexed / 84 not (59 Discovered, 18 Crawled, 6 redirect, 1 alternate canonical). Not-indexed rose by 7 as new pages entered Discovered; recent Calgary cleaning pages in Discovered include same-day, possession-day, separation, oil stain, mouse droppings, estate-cleanout-cochrane, garage-cleanout-calgary and garage-cleaning-calgary. Crawled-not-indexed is Vancouver and organization pages."
+   ],
+   "indexed": 62,
+   "not_indexed": 84,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Confirm with Abhi the process on this page: crew drops bikes at Two Wheel View / Bike Hub itself, plugs in and wipes items before donating, delivers winter gear to the Drop-In Donation Centre, hands over landfill scale tickets and a donation summary (About page already promises the summary).",
+    "garage-decluttering-calgary.html line ~487 suggests donating snowblowers; Goodwill Alberta refuses snowblowers and gas mowers. Consider softening to 'sell or give to a neighbour' on the next Sunday refresh.",
+    "Google search CAPTCHA again in Chrome; not bypassed. PAA came from Bing only.",
+    "Stage 4 rows on floor, oil stain, services/cleaning, Lake Bonavista, winter, collector and now this page (floor link sentence) need an edit the day restrictions lift.",
+    "Not-indexed count jumped 77 -> 84; new pages are reaching Discovered but not being crawled. Internal links from indexed pages remain the only lever under the standing rule."
+   ],
+   "next_targets": [
+    "1. Garage pressure washing / power washing Calgary the day Stage 4 lifts (City: week of Dec 7 at the earliest); same day update Stage 4 rows site-wide.",
+    "2. Sunday 12-06: strengthen garage-decluttering-calgary.html (36 impr @24.3, fix snowblower donation line, link to this page's matrix) or hoarding-garage-cleanup-calgary.html (4 impr @11.0).",
+    "3. Okotoks estate clearout: 'estate clearout okotoks' 1 @18 plus garage-decluttering-okotoks.html at 50 impr @9.0 and climbing; no Okotoks estate page yet (check Town of Okotoks Eco Centre rules first).",
+    "4. Watermark at Bearspaw / Eagle Ridge cleanout (no page yet); needs HOA/waste facts first.",
+    "5. Watch this page for 'eco friendly junk removal calgary' / donation queries mid-December.",
+    "Parked: commercial parkade/parking-lot washing (needs Abhi), spring refresh early Feb 2027, fall winterizing Aug 2027."
+   ]
   }
  ]
 }
