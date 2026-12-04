@@ -8734,6 +8734,86 @@
     "84 pages not indexed against 62 indexed. Five Vancouver cleaning city pages have gone four months without a crawl.",
     "garage-organization-burnaby merge decision is overdue."
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Saturday",
+   "market": "calgary-cleaning",
+   "mode": "new-page",
+   "action": "created",
+   "page": "estate-clearout-okotoks.html",
+   "keyword": "estate clearout Okotoks (also estate cleanout Okotoks, estate clearout High River, Foothills County acreage estate cleanup, Okotoks Eco Centre, Foothills landfill Highway 783)",
+   "buyer": "An adult child or personal representative settling a parent's Okotoks, High River or Foothills County home, often home for the holidays with siblings for one week, who wants the decisions made while the family is together and the garage/shop cleared after they leave.",
+   "why_this_target": "GSC shows 'estate clearout okotoks' 1 @18.0 and 'estate clearout high river' 1 @33.0 with no page behind them, 'acreage estate cleanup' 3 @12.3, and garage-decluttering-okotoks.html climbing (18 -> 51 impressions vs previous 28 days, @9.0). Was next_target #3 from 12-04. Pressure washing still waits on Stage 4; hub queries belong to hub pages; Saturday, so a new page rather than a Sunday upgrade.",
+   "competitive_gap_found": "Google CAPTCHA again (not bypassed). Bing 'estate clearout okotoks' and 'estate cleanout okotoks junk removal' 12-05: Estate Direct (thin town page, ~100 words), TJ's Junk Removal (decent whole-house page, garage mentioned in passing, $250-$375 condo pricing), Happy Panda, Extra Services, JUSTJUNK, Junk Direct, bjunkless, Clearout Crew, estateliquidation.ca directory, ONESource senior moves, 1-800-GOT-JUNK ads. All whole-house junk-hauler town pages. None covers the Foothills landfill's mixed-load rule, the Okotoks Eco Centre vs Highway 783 split, holiday drop-off hours, what the landfill refuses, or town vs High River vs County acreage routing.",
+   "people_also_ask_used": "Google PAA unavailable (CAPTCHA). Bing PAA on Okotoks Eco Centre: 'Where is Okotoks Eco Centre?', 'What items can be recycled at the Okotoks Eco Centre?', 'Where can I dispose of yard waste in Okotoks?' (all three used). Remaining FAQs from booking questions: cost, everything to the landfill, Christmas-week timing, being present, ammunition/fireworks, High River and County coverage, insurance.",
+   "research": [
+    "foothillslrrc.com/rates and /service/recycling (via fetch agent 12-05): 434137 Hwy 783 (16 St E), 5.5 km south of Hwy 7, 403-938-5224, Mon-Sat 8:30-4:30, closed Sun/stats; Dec 24 and Dec 31 half days, Christmas, Boxing Day, New Year's closed. $12 min to 100 kg, $107/t garbage, $167/t hard bulky, $77/t metal, $74/t wood and unpainted drywall, $94/t shingles, $52/t concrete, $20 Freon per unit plus tipping, yard waste $12/load, branches $74/t. No charge: batteries, e-waste, tires, paint, oil <40 L, small residential HHW, propane tanks (surcharges $30+ listed for automotive tanks/misc cylinders), waste fuel, antifreeze. Large residential HHW $50. Mixed loads with garbage pay regular tonnage. Refused: explosives, fireworks, ammunition, bulk liquids >5 L, biomedical, treated seed, road flares. Foothills Salvage and Recycling Society on site 403-995-0214 Mon-Sat 9-4, free for good reusable items, first Wednesday drop-offs only. High River Recycling Depot 403-652-4657.",
+    "Okotoks Eco Centre: Bing business listing 12-05 (400-1118 North Railway St, 403-938-2652, Tue-Sat 9-5, closed Sun/Mon); okotoks.ca search snippets (self-sorting drop-off for residents; accepts electronics, HHW, paint and aerosol paint, alkaline/rechargeable/car batteries, empty motor oil containers, printer toner). okotoks.ca itself timed out in Chrome and WebFetch, so fees, limits and holiday hours are NOT on the page; page tells readers to check the Town site.",
+    "House rules (firearms/ammunition stop-and-tell, RCMP Firearms Program 1-800-731-4000, $2M liability insurance, hold area, photo approval) kept consistent with estate-garage-cleanout-calgary and estate-cleanout-cochrane."
+   ],
+   "word_count": "~2,900 words hero to CTA (4 tables, 9 FAQs)",
+   "images_used": [
+    "images/vancouver-double-garage-before.jpg + -640 (inline, og/twitter)"
+   ],
+   "image_honesty": "Existing illustration file, verified on disk and live; caption says 'Illustration, not an Okotoks client's garage.' Alt text describes only what is in the image. No new images.",
+   "custom_elements": [
+    "Holiday-visit split table: what the family does vs what GarageScape does, from before arrival to after everyone flies home",
+    "Item-by-item routing table across three drop points south of Calgary (Okotoks Eco Centre, Foothills Regional Landfill, Foothills Salvage and Recycling Society) with 2026 landfill costs",
+    "December 7 2026 - January 2 2027 drop-off calendar (landfill half days/closures, Eco Centre Tue-Sat, 'call first' where hours are unverified)",
+    "Mixed-load section built on the Foothills landfill rule that free/recyclable items mixed with garbage pay garbage tonnage, worked through paint cans, mower, e-waste, tires and lumber",
+    "What the Foothills landfill turns away table (ammunition, firearms, fireworks/flares, liquids >5 L, treated seed, home-care sharps) with who the family calls",
+    "Town lot vs High River vs Foothills County acreage routing"
+   ],
+   "on_page_checklist": {
+    "title": "Estate Clearout Okotoks & High River | Garage & Shop (52)",
+    "meta_description_length": 158,
+    "h1": 1,
+    "og_twitter": true,
+    "schema": [
+     "Service with LocalBusiness provider (no reviews/ratings)",
+     "BreadcrumbList",
+     "FAQPage (9, matches visible FAQs)"
+    ],
+    "internal_links_out": 28,
+    "em_dashes": 0
+   },
+   "internal_links_in": [
+    "index.html (cleaning services list + footer)",
+    "services/cleaning.html (service-area FAQ answer)",
+    "garage-decluttering-okotoks.html (removal step)",
+    "estate-garage-cleanout-calgary.html (other-areas paragraph)",
+    "estate-cleanout-cochrane.html (related card)",
+    "garage-cleanout-heritage-pointe.html (nearby cleanouts)"
+   ],
+   "deploy_verified": "Live 200 within ~10 s of push; live sitemap.xml lists it; live homepage, services/cleaning, garage-decluttering-okotoks and estate-garage-cleanout-calgary all link to it.",
+   "data_brief": [
+    "28 days (Nov 5 - Dec 2) vs previous period: 52 clicks, 4.95K impressions, CTR 1.0%, avg position 21.3 (flat vs 12-04 read). Compare applied this run.",
+    "Winning: 'garage cleaning services' 3 clicks @16.1; 'garage cleaning calgary' 2 @1.1; 'garage cleanout calgary' 4 impr @1.8; Bearspaw acreage page 1 click, 8 -> 20 impr, pos 15.3 -> 11.6; junk-removal-cost page new at 11 impr @9.0 with 1 click; garage-decluttering-okotoks 18 -> 51 impr @9.0.",
+    "Double down: 'estate clearout okotoks' @18, 'estate clearout high river' @33, 'acreage estate cleanup' @12.3 -> today's page. Floor cluster still Stage-4 blocked ('floor cleaning calgary' 150 @13.8, 'concrete garage cleaning' 68 @20.8, garage-floor-cleaning-calgary 103 -> 128 impr). 'estate cleanout calgary' 2 @51.0 suggests the Calgary estate page is weak for its head term.",
+    "Dropped: homepage clicks 21 -> 5 (pos 18.1 -> 24.4); services/cleaning.html clicks 18 -> 11 (pos 22.8 -> 24.1); garage-decluttering-calgary pos 10.8 -> 23.4; garage-decluttering-cochrane pos 11.2 -> 14.7 and lost its 1 click; garage-decluttering-okotoks lost 2 clicks despite more impressions.",
+    "Indexing (last update 11/30, unchanged): 62 indexed / 84 not (59 Discovered, 18 Crawled, 6 redirect, 1 alternate canonical)."
+   ],
+   "gsc": "read-only: Performance (28 days, compare to previous period, Queries + Pages) and Indexing > Pages summary. No URL Inspection, no indexing requests.",
+   "indexed": 62,
+   "not_indexed": 84,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "okotoks.ca was unreachable (Chrome error page, WebFetch timeouts). Eco Centre fees, limits and holiday hours are unverified and marked 'call first' on the page; re-check the Town page and add them when it loads.",
+    "Confirm with Abhi: GarageScape uses the Foothills Salvage and Recycling Society and the Highway 783 landfill for Okotoks jobs, loads in separate streams, and returns landfill tickets with the invoice (page says so). Also that High River, De Winton, Aldersyde and Priddis are in the service area.",
+    "Homepage clicks fell 21 -> 5 vs previous 28 days with position 18.1 -> 24.4; worth a look outside this task's scope.",
+    "estate-garage-cleanout-calgary.html shows 'estate cleanout calgary' only at position 51; candidate for a Sunday strengthen.",
+    "Google search CAPTCHA again in Chrome; not bypassed. PAA from Bing only.",
+    "Stage 4 rows on floor, oil stain, services/cleaning, Lake Bonavista, winter, collector and eco-friendly pages still need an edit the day restrictions lift."
+   ],
+   "next_targets": [
+    "1. Sunday 12-06: strengthen estate-garage-cleanout-calgary.html ('estate cleanout calgary' 2 @51.0; Tier 1 money page underperforming) or garage-decluttering-calgary.html (pos 10.8 -> 23.4, fix snowblower donation line).",
+    "2. Garage pressure washing / power washing Calgary the day Stage 4 lifts (City: week of Dec 7 at the earliest); same day update Stage 4 rows site-wide.",
+    "3. Watermark at Bearspaw / Eagle Ridge white-glove cleanout (no page; needs HOA/waste facts first).",
+    "4. Airdrie estate or moving cleanout (garage-decluttering-airdrie exists; check GSC for Airdrie cleanout queries first).",
+    "5. Watch estate-clearout-okotoks for 'estate clearout okotoks/high river' movement mid-December.",
+    "Parked: commercial parkade/parking-lot washing (needs Abhi), spring refresh early Feb 2027, fall winterizing Aug 2027."
+   ]
   }
  ]
 }
