@@ -8561,6 +8561,179 @@
     "5. Watch this page for 'eco friendly junk removal calgary' / donation queries mid-December.",
     "Parked: commercial parkade/parking-lot washing (needs Abhi), spring refresh early Feb 2027, fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "Friday",
+   "market": "vancouver",
+   "mode": "new-page",
+   "action": "created",
+   "page": "garage-storage-contractors-vancouver.html",
+   "keyword": "garage storage contractors vancouver (also garage storage contractor, garage storage installation, garage storage companies near me)",
+   "community": "Vancouver and Metro Vancouver (lane garages with bare studs, under-house concrete garages incl. Vancouver Specials, tandem strata townhouses in Burnaby/Coquitlam/Port Moody/Langley, attached drywalled doubles in Surrey/Richmond/North Shore)",
+   "market_decision": "Last run of this routine was 2026-11-30 calgary (Airdrie). calgary-cleaning entries belong to the other task. Flipped to VANCOUVER.",
+   "gsc": "read-only, working again: Performance (28 days with compare vs previous 28, Queries + Pages, Vancouver page regex filter, per-page query drilldowns) and Indexing > Pages incl. Crawled and Discovered drilldowns. Property opened at /u/0/. No URL Inspection, no indexing requests, Validate Fix not clicked.",
+   "data_brief": [
+    "Site, 28 days vs previous 28: 52 clicks (75), 4.9K impressions (2.97K), CTR 1.1% (2.5%), avg position 21.2 (20.3). Vancouver pages only: 19 clicks (19), 1.61K impressions (677), position 23.2 (23.6). Vancouver impressions more than doubled; clicks flat.",
+    "What BC customers type: 'garage organization systems near me' 79 impr @31.9 (new); 'garage storage contractors' 36 @12.8 and 'garage storage contractor' 29 @9.6 (both new, both landing on garage-organization-vancouver, no dedicated page); 'garage organization systems' + city (port moody 38 @20.7, coquitlam 32 @24.2, richmond 23 @7.9, burnaby 18 @34.2, surrey 15 @12.3); 'garage storage installation near me' 5 @6.6; 'garage cabinets vancouver' 9 @38.7 (the 11-28 page is now being served).",
+    "Working: garage-organization-vancouver 335 impr from 0, 3 clicks, @23.8; garage-floor-cleaning-vancouver 290 impr (33), 2 clicks; garage-bike-storage-vancouver 154 impr (23); earthquake-ready 64 impr (19) @14.5, 1 click; ev-charger 1 click @8.7; mould 1 click @5.2; coquitlam 2 clicks; richmond @7.7 (9.7).",
+    "Doubled down on: the storage contractor/installation cluster. About 70 impressions at positions 7 to 13 with zero clicks and no page whose title says contractor or installation. The only Vancouver storage page, garage-storage-solutions-vancouver, has sat in Discovered - not indexed since August, so the intent had no indexed home.",
+    "Dropped: garage-services-vancouver clicks 11 to 5 (impr 316 to 407, @32.8; its queries are mostly cleanup and parkade terms at 40 to 80); organization-coquitlam @14.9 from 10.0; 'systems coquitlam' @24.2 from 8.8; 'systems burnaby' @34.2 from 12.4; 'systems new westminster' @48.4 from 5.3 (new-west page 5 impr from 36); 'garage storage vancouver' @47.5 from 19.4; bike-storage @13.8 from 7.1 as impressions grew. Frozen pages (site-wide): services/cleaning 10 clicks from 21 (@24.5 from 22.4); homepage 6 from 20 (@23.8 from 17.9); canmore 1 from 6 (@10.5 from 9.3); okotoks 0 from 2 but impressions 50 from 18 (@9.0).",
+    "Indexing: 62 indexed / 84 not (59 Discovered, 18 Crawled, 6 redirect, 1 alternate canonical). Unchanged from the 1:17 AM cleaning read."
+   ],
+   "why_this_target": "The data picked it. 'garage storage contractor(s)' is a hiring query BC searchers are typing now, we already show at 9.6 to 12.8 through a page that never uses the word contractor, and nothing on the site targets it. Checked every Vancouver filename, title and H1: none mention contractor or installation. The page is about hiring and fastening (who installs, wall types, paperwork, questions, quote anatomy), so it does not repeat storage-solutions (products and budgets), cabinets (materials) or organization-vancouver (the seven-zone method). The other option, retargeting the garage-services-vancouver hub, stays on the list: its impressions are cleanup and parkade terms at positions 40 to 80, which is a weaker bet than a query already at 10.",
+   "competitive_gap_found": "WebSearch 'garage storage contractors vancouver' and 'garage storage installation vancouver' 2026-12-04: HAVAN and Houzz listings for Garage Living, HomeStars garage specialist directory, BBB garage organizers category (Garage Guru, Closets By Design), Clever Quarters, Handyman Connection articles, RenovationFind lists, Home Depot Canada install service. All directories or product sellers. Nobody explains the different kinds of contractor behind the same search, how storage should fasten to bare studs, drywall, poured concrete or trusses, what a homeowner should ask for (WorkSafeBC clearance letter, insurance certificate, itemised hardware list), strata approval, or when a permit comes into it.",
+   "research": [
+    "WorkSafeBC (homeowners page, clearance letter pages, 2016 news release): a homeowner who hires an unregistered or non-paying contractor can be liable for premiums owing on that work; a clearance letter addressed to the homeowner confirms active and in good standing; free online; recommended before work starts and before final payment. Used, attributed.",
+    "Technical Safety BC home modifications page: adding an outlet will likely need a permit; homeowner permits exist; Burnaby, Maple Ridge, North Vancouver and Surrey issue electrical permits themselves. Used, attributed.",
+    "Strata Property Act Standard Bylaws 5 and 6 (BC government strata pages and bcpublications): written approval before altering structure or common property; approval for strata-lot alterations must not be unreasonably withheld; stratas may amend. Used, attributed, with the caveat that the filed bylaws govern.",
+    "National Building Code intent statements (codes-guides.nrc.ca, 9.10.9.16/17): air barrier between an attached storage garage and the dwelling to keep gas and fumes out. Could not confirm the BC article number, so the page cites the NBC and says the BC code is based on it. No article number published.",
+    "Truss bottom chord loads: sources were forums and one code interpretation, so the page says only that the truss design sheet states the load and many garage roofs are designed for the ceiling and little else. No psf figure published.",
+    "HomeStars Vancouver garage specialist page: installing garage organizers $500 to $10,000. Used, attributed.",
+    "Insurance ($2M general liability, bonded, certificate on request), prices ($649/$999/$1,349, hardware $600 to $2,500, custom cabinetry $4,000 to $15,000+), PreparedBC anchoring and install times all reused from existing site pages.",
+    "Searches used: 7 of 8."
+   ],
+   "word_count": "about 3,100 words hero to CTA including 2 tables, 2 ordered lists, pricing and 8 FAQs",
+   "images_used": [
+    "vancouver-double-garage-after.jpg (hero, og/twitter image)",
+    "vancouver-garage-gear-wall.jpg (who installs section, slatwall load)",
+    "vancouver-garage-parking-before.jpg / vancouver-garage-parking-after.jpg (install day, pair)",
+    "vancouver-garage-bike-storage.jpg (wall types, rail into studs)"
+   ],
+   "image_honesty": "All Vancouver-set example photos; every caption says 'An example garage, not a photo of a Vancouver client's.' 5 distinct alts. All 10 image URLs (full and -640) return 200 live.",
+   "custom_elements": [
+    "Table: five kinds of garage storage contractor in Metro Vancouver (what you buy, when it suits, what to ask)",
+    "Six-step install day, starting from the taped parking outline",
+    "Table: four structures (bare studs and rafters, drywall over studs, poured concrete, joists and trusses) with where each is found, how storage fastens and what goes wrong",
+    "Local notes: the wall shared with the house (air barrier), overhead racks and trusses, earthquake anchoring",
+    "Paperwork section: WorkSafeBC clearance letter, liability certificate, itemised quote, and when a permit comes into it",
+    "Strata section on Standard Bylaws 5 and 6 with the freestanding fallback",
+    "Eight questions to ask any contractor",
+    "Cost section explaining the HomeStars $500 to $10,000 range against our two-part price"
+   ],
+   "on_page_checklist": {
+    "title": "Garage Storage Contractors Vancouver BC | GarageScape (53)",
+    "meta_description_length": 157,
+    "h1": 1,
+    "og_twitter": true,
+    "og_image_exists": true,
+    "schema": [
+     "Service with LocalBusiness provider",
+     "BreadcrumbList",
+     "FAQPage (8 Q, generated from the visible FAQ)"
+    ],
+    "em_dashes_in_copy": 0
+   },
+   "internal_links": {
+    "out": "garage-organization-vancouver, garage-cabinets-vancouver, mould-in-garage-vancouver, garage-decluttering-vancouver (Crawled, not indexed), garage-storage-solutions-vancouver (Discovered), earthquake-ready-garage-vancouver, ev-charger-garage-organization-vancouver, garage-storage-solutions-burnaby, garage-services-vancouver, garage-organization-richmond, -surrey, -coquitlam, -north-vancouver, garage-bike-storage-vancouver, garage-storage-solutions-calgary (FROZEN), plus footer",
+    "in": [
+     "garage-services-vancouver.html (hub, new related card)",
+     "garage-organization-vancouver.html (process step 6; this is the page that ranks for the query today)",
+     "garage-storage-solutions-vancouver.html (Where We Install section)",
+     "garage-cabinets-vancouver.html (cost section)"
+    ]
+   },
+   "sitemap": "Added once to sitemap-vancouver.xml (37 URLs) with today's date and an image entry; sitemap-index lastmod for the Vancouver sitemap bumped to 2026-12-04. Live sitemap returns 200 and contains the URL once.",
+   "deploy": "Commit 87ad5ad pushed to main; live URL 200 with the right title; all 10 image URLs 200; live hub, garage-organization-vancouver, storage-solutions-vancouver and cabinets-vancouver each contain the link. Backfill and log pushed in a second commit.",
+   "indexing": "not requested (standing rule)",
+   "indexed_counts": {
+    "date": "2026-12-04",
+    "indexed": 62,
+    "not_indexed": 84,
+    "discovered": 59,
+    "crawled_not_indexed": 18,
+    "page_with_redirect": 6,
+    "alternate_canonical": 1
+   },
+   "backlog_status": {
+    "vancouver_not_indexed_today": {
+     "discovered": [
+      "garage-cleaning-burnaby",
+      "garage-cleaning-new-westminster",
+      "garage-cleaning-richmond",
+      "garage-cleaning-surrey",
+      "garage-cleaning-west-vancouver",
+      "garage-organization-langley",
+      "garage-organization-point-grey",
+      "garage-organization-port-moody",
+      "garage-organization-shaughnessy",
+      "garage-storage-solutions-vancouver"
+     ],
+     "crawled": [
+      "garage-decluttering-vancouver (Sep 23)",
+      "garage-cleanout-vancouver (Sep 22)",
+      "garage-cleaning-north-vancouver (Sep 22)",
+      "garage-organization-burnaby (Sep 3)",
+      "garage-cleaning-vancouver (Aug 2)"
+     ]
+    },
+    "vancouver_backlog_remaining": 15,
+    "marked_indexed": [
+     "garage-cabinets-vancouver (absent from both lists, 9 impressions)",
+     "garage-organization-maple-ridge (absent from both lists, 5 impressions)",
+     "garage-organization-kerrisdale (absent from both lists)"
+    ],
+    "links_added_for_stuck_pages": "Today's page links to garage-decluttering-vancouver and garage-storage-solutions-vancouver in body copy; garage-cleanout-vancouver got the image backfill."
+   },
+   "backfilled": "garage-cleanout-vancouver.html (Crawled - not indexed since Sep 22, 4 body images). No Vancouver page is image-less or has a broken og:image, so the stuck page with the fewest images got two more: double-garage-before in the sorting section (it shows the paint cans, mower and bikes the paragraph lists) and cardboard-damp under 'After a flood or water event'. Both captioned as examples. Title, URL and canonical untouched.",
+   "rankings": {
+    "method": "4 WebSearch queries, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization vancouver": "not visible (BBB, HAVAN Garage Living, Mr. Handyman WA, Handyman Connection, HomeStars Garage Guru, netlify site, Best Buy, Home Depot, California Closets, garageliving.com). FLAT vs 11-28. GSC: 17 impr @18.1 (was 14.0 on 5 impr).",
+    "garage cleaning vancouver": "not visible (Thumbtack WA, resetgarage Google Site, HomeStars, Enviro-Master, 1-800-GOT-JUNK, Angi, TaskRabbit). FLAT vs 11-28.",
+    "garage organization systems richmond bc": "ROTATING. Not visible in the tool (BBB category pages, STOR-X, Walltek, HandySkook, Richmond VA results). GSC has it at 7.9 on 23 impr, improved from 10.2, so no drop evidence.",
+    "garage storage contractors vancouver": "BASELINE: today's page not present. SERP is HAVAN and Houzz (Garage Living), HomeStars, BBB, Clever Quarters, Handyman Connection, RenovationFind, West Coast Closets. GSC baseline: 'garage storage contractors' 36 impr @12.8, 'garage storage contractor' 29 @9.6, both on garage-organization-vancouver."
+   },
+   "technical": "sitemap.xml (94 URLs) and sitemap-vancouver.xml (37) each map to a file with no duplicates, all https+www; both XML files validate; JSON-LD parses, one H1, no broken internal links or images on the 6 touched pages; robots.txt, sitemap-index and homepage 200. Full site sweep last run 11-26, next due 12-10.",
+   "consolidation_candidates": [
+    {
+     "pages": "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+     "status": "consolidation-candidate",
+     "recommendation": "Published Aug 1, Discovered and never crawled for four months. Google is not spending crawl on five near-parallel city cleaning pages. Fold the local specifics into garage-cleaning-vancouver as city sections and 301 the five, or keep at most two (Surrey, Richmond) and rewrite them around a distinct problem. Needs Abhi's call; these belong to the cleaning cluster."
+    },
+    {
+     "pages": "garage-storage-solutions-vancouver",
+     "status": "consolidation-candidate",
+     "recommendation": "Discovered, not crawled since Aug 1 even though five indexed pages link to it. Keep it (the new contractors page and the cabinets page both lean on its budget table) and watch whether today's extra links get it crawled. If it is still Discovered on the next Vancouver read, give it the full upgrade: retitle toward 'Garage Storage Vancouver | Shelving, Racks & Costs', lead with the budget table and cut the overlap with the cabinets page."
+    },
+    {
+     "pages": "garage-organization-burnaby",
+     "status": "DECISION FOR ABHI, overdue since 12-01",
+     "recommendation": "Crawled Sep 3 and rejected, while garage-storage-solutions-burnaby is indexed (10 impr @9.8) and 'garage organization systems burnaby' slid to 34.2. Merge the Burnaby organization content into garage-storage-solutions-burnaby and 301 it. This routine has not done it because it removes a URL."
+    },
+    {
+     "pages": "garage-decluttering-vancouver, garage-cleanout-vancouver, garage-cleaning-vancouver, garage-cleaning-north-vancouver",
+     "status": "consolidation-candidate, carried",
+     "recommendation": "Crawled Aug to Sep and rejected. Cleanout got images today. Cleaning-vancouver is the cluster head and should be upgraded before anything is merged into it."
+    },
+    {
+     "pages": "garage-organization-langley, -point-grey, -shaughnessy, -port-moody",
+     "status": "watch",
+     "recommendation": "Discovered. Langley, Point Grey and Shaughnessy are past three weeks; Port Moody (11-24) is not. Each has a link from the cabinets page. No new neighbourhood pages for Vancouver until these clear."
+    }
+   ],
+   "images_needed": [
+    "REAL photo: an installer driving a lag screw through a steel rail into a stud, close up (this page has no photo of the fastening itself)",
+    "REAL photo: overhead rack bolted to ceiling joists, shot from below showing the fasteners",
+    "REAL photo: shelving anchored to a poured concrete garage wall",
+    "REAL photo: freestanding braced shelving in a strata tandem garage",
+    "REAL photo: closed steel garage cabinets hung with a gap above the slab (carried)",
+    "REAL Calgary project photos and -640 variants for the generic Calgary set (carried)"
+   ],
+   "next_targets": [
+    "1. Next Vancouver: check impressions and position for 'garage storage contractor(s)' and whether the new page or garage-organization-vancouver is the one served. If both show and position worsens, tighten the organization page's wording away from 'contractor'.",
+    "2. Next Vancouver build: 'garage organization systems near me' is 79 impr @31.9 on garage-organization-vancouver. Upgrade that page with a 'systems' section (slatwall, track, rail, overhead, with what each costs installed) and work 'garage organization systems Vancouver' into the title. It is not frozen and is the Vancouver page with the most impressions after the hub.",
+    "3. After that: retarget garage-services-vancouver at residential terms (407 impr @32.8, clicks 11 to 5).",
+    "4. No new Vancouver neighbourhood pages until the Discovered backlog (10 pages) starts clearing.",
+    "5. Next Calgary (this routine): garage-organization-chestermere upgrade (118 impr @5.2, 0 clicks), per the 11-30 list. Airdrie after its 11-30 upgrade: 114 impr @5.7, still 0 clicks, so the title/description change has not produced clicks yet.",
+    "6. Next full site sweep due 2026-12-10."
+   ],
+   "flags": [
+    "CONFIRM WITH ABHI: the new page advises asking any contractor for a WorkSafeBC clearance letter and says the questions apply to 'any contractor, us included'. It does not state that GarageScape is registered with WorkSafeBC. If it is, add one sentence saying so; if BC work is not yet covered, that needs fixing before a customer asks.",
+    "CONFIRM WITH ABHI: install-day step 6 says the crew shows the customer what each rack and shelf run is rated to carry. The organization page already promises 'verified load ratings'; this makes the handover explicit.",
+    "Frozen pages keep sliding in GSC: services/cleaning clicks 21 to 10, homepage 20 to 6, Canmore 6 to 1. Site CTR fell from 2.5% to 1.1% while impressions grew 65%. New impressions are arriving at positions 20 to 50; the pages that used to earn clicks are losing them.",
+    "84 pages not indexed against 62 indexed. Five Vancouver cleaning city pages have gone four months without a crawl.",
+    "garage-organization-burnaby merge decision is overdue."
+   ]
   }
  ]
 }
