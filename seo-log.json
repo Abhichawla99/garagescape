@@ -8994,6 +8994,45 @@
         "4. Backfill queue (Calgary, no images or broken og): garage-organization-east-calgary, -west-calgary, -help-calgary, -tips-calgary, garage-renovation-calgary. about.html and blog.html have broken og:image too.",
         "5. Full site sweep due 2026-12-10."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "market": "calgary-cleaning",
+      "action": "created",
+      "page": "garage-cleanout-watermark-bearspaw.html",
+      "keyword": "garage cleanout Watermark at Bearspaw (also junk removal Bearspaw, garage cleanout Bearspaw, junk removal Rocky View County, trailer storage garage Watermark)",
+      "why_this_target": "Tier 1 is fully built except garage pressure washing, which stays blocked: calgary.ca still shows city-wide Stage 4 outdoor water restrictions (no lift notice as of 12-07). Elbow Park and Roxboro are already covered by the Mount Royal page (it ranks #1 on DDG for the Roxboro query) and West Springs by the Aspen Woods page, so Watermark was the top open Tier 2 target and has been queued in next_targets for several runs. The affluent community cluster is the one sitting in the top 10 (Mount Royal 7.9, Heritage Pointe 9.1, Britannia 11.4, Bearspaw acreage 12.1 with a click).",
+      "competitive_gap_found": "Bing 'garage cleanout Bearspaw Calgary': calgaryjunk.com swap-the-city pages ($89+, 'regular service area') and our acreage page at #2. No result mentions Watermark's HOA rules, County vs City disposal split, or the outdoor-storage ban. Google returned a CAPTCHA (not bypassed); no PAA available.",
+      "word_count": 3103,
+      "image_honesty": "2 existing images (vancouver-tandem-garage-before, vancouver-double-garage-after), both captioned as illustrations, not a Watermark client's garage. og:image is the tandem image. All paths verified.",
+      "custom_elements": [
+        "Guidelines-to-garage table: four clauses from the Watermark Architectural Design Guidelines (6.2 no outdoor RV/boat/trailer/sled storage, 6.7 bins inside, 6.4/7.1 two accessory buildings max 5.5 m, 6.5 sign rules) mapped to what each means in the garage and what the crew does",
+        "Four-route disposal table specific to Watermark: HOA pickup, Bearspaw Chuck Wagon (25240 Nagway Rd, Wed 1-7 pm), Rocky View transfer sites (winter Wed/Sat 9-5, no commercial loads), City Spyhill Landfill (11808 69 St NW) with 2026 fees",
+        "Trailer/boat/sled bay checklist planned backwards from the toy's arrival date (hitch length vs bay depth, offset triple bays, gear that comes with the toy, what moves out)",
+        "Accessory-building decision sequence under Rocky View Direct Control Bylaw C-6854-2009 (clear first, then size the building)",
+        "Seller's keep corner for custom-build leftovers (tile, flooring, labelled paint, spare remote) before listing photos"
+      ],
+      "data_brief": "Site 28d (Nov 7 - Dec 4): 53 clicks, 5.06K impressions, CTR 1.0%, avg pos 21.4 (flat vs 12-06: 52 / 5.06K / 21.3). Compare view did not apply via URL this run. Winning: 'garage cleaning services' 3 clicks @17.5, 'garage cleaning calgary' 2 @1.1, 'garage cleaner' 1 @17.6, 'professional garage cleaners' 1 @1.0, 'garage cleanout business' 1 @1.0; acreage Bearspaw page 1 click 21 impr @12.1; junk-removal-cost page 1 click 12 impr @9.1; garage-decluttering-cochrane 76 impr @14.5; garage-decluttering-okotoks 55 @8.7. Double down: 'floor cleaning calgary' 164 @14.0, 'concrete garage cleaning' 68 @20.9, 'wash garage floor' 19 @15.3, 'garage floor pressure washing' 26 @32.7 (all Stage-4 blocked); 'garage cleanup services' 86 @38.5 + 'garage clean up services' 27 @44.2 land on the homepage (@44) and a Vancouver page, not a Calgary cleaning page; 'estate clearout cochrane' 10 @19.6. Dropped/flat: services/cleaning.html 9 clicks 635 impr @24.1; homepage 5 clicks @24.3; garage-floor-cleaning-calgary 127 @18.1; estate-garage-cleanout-calgary 1 impr @4.0; hoarding 3 impr @9.0; spring page 154 impr @53.9 (seasonal noise).",
+      "indexed": 62,
+      "not_indexed": 84,
+      "indexing": "not requested (standing rule)",
+      "flags": [
+        "Confirm with Abhi: the page says the crew parks on the driveway, stages piles on the apron, never uses the parkland side, sets fuel and propane aside (not carried in the truck), and will book return visits for the spring and fall toy swaps.",
+        "Watermark HOA garbage pickup scope beyond normal bags is unknown; the page tells owners to ask their property manager. Rocky View transfer-site free list and fees reuse the acreage page's 2026 research; rockyview.ca transfer-site page URL 404'd this run.",
+        "'garage cleanup services' (86 impr) and 'garage clean up services' (27) rank via the homepage @44 and garage-services-vancouver.html @50. No Calgary cleaning page uses the 'cleanup' wording in its title. Worth a title/H1 test on services/cleaning.html or garage-cleaning-calgary.html (outside this run's one-page scope).",
+        "garage-cleaning-calgary.html has an H2 'What Calgary Homeowners Say About Our Garage Cleaning'. Check it holds real reviews only.",
+        "Google search CAPTCHA again in Chrome; not bypassed. SERP read from Bing.",
+        "Stage 4 still in effect per calgary.ca banner (updated Nov 4); Stage 4 rows on floor, oil stain, services/cleaning, Lake Bonavista, winter, collector, eco-friendly and Edgemont pages still need an edit the day it lifts.",
+        "Indexing report last updated 11/30; counts unchanged at 62 / 84. Core pages (garage-cleaning-calgary, garage-cleanout-calgary, same-day) still Discovered-not-indexed."
+      ],
+      "next_targets": [
+        "1. Garage pressure washing / power washing Calgary the day Stage 4 lifts; same day update Stage 4 rows site-wide. Check calgary.ca/restrictions each run.",
+        "2. 'garage cleanup services' wording cluster (~140 impr @32-44) landing on the homepage: propose a title/H1 change to Abhi or test it on services/cleaning.html.",
+        "3. Sunday 12-13: strengthen estate-garage-cleanout-calgary.html ('estate cleanout calgary' far down, 1 impr) or garage-floor-cleaning-calgary.html (127 impr, slid to 18.1) with a dry-method section.",
+        "4. Cochrane cluster: garage-decluttering-cochrane 76 impr @14.5 and 'estate clearout cochrane' 10 @19.6. A Cochrane garage cleanout/junk removal page if a buying-intent query appears.",
+        "5. Eagle Ridge: add as a section to the Pump Hill/Bayview page on a Sunday rather than a standalone page (too few homes).",
+        "Parked: commercial parkade/parking-lot washing ('parking garage cleaning services' 12 @5.3, 'parking lot pressure washing calgary' 26 @19.0; needs Abhi and Stage 4 lift), spring refresh early Feb 2027, fall winterizing Aug 2027."
+      ]
     }
   ]
 }
