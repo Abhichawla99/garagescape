@@ -8861,6 +8861,139 @@
         "3. Estate garage cleanout Calgary: impressions 9 -> 1, 'estate cleanout calgary' @51. Next Sunday strengthen candidate, or a link push from indexed pages.",
         "4. Watermark at Bearspaw / Eagle Ridge white-glove cleanout (Tier 2, no page yet)."
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "market": "calgary",
+      "mode": "upgrade",
+      "action": "upgraded",
+      "page": "services/shelving.html",
+      "keyword": "garage storage installation calgary (also garage storage installs, installers, contractors, builders, custom garage storage near me, garage storage installation cost)",
+      "community": "Calgary, with the four garage types named on the page (newer suburban attached doubles, detached rear-lane garages in Altadore / Mount Royal / Bridgeland, older singles, triples and acreage shops) plus Airdrie, Chestermere, Cochrane, Okotoks links",
+      "market_decision": "Last run of this routine was 2026-12-04 vancouver. calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+      "gsc": "read-only: Performance 28 days with compare vs previous 28 (Queries, Pages, per-page query drilldown for services/shelving) and Indexing > Pages summary. Property opened at /u/0/. No URL Inspection, no indexing requests, Validate Fix not clicked. The Crawled and Discovered URL lists were not re-opened: counts are identical to the 12-04 read and the cleaning task's read this morning.",
+      "data_brief": [
+        "Site, 28 days vs previous 28: 53 clicks (69), 5.06K impressions (3.12K), CTR 1% (2.2%), position 21.4 (20.7). Impressions up 62%, clicks down 23%.",
+        "What Calgary customers type: 'garage storage installs' 134 impr @28.2 (was 34.4); 'garage storage installation' 118 @20.7 (36.3), 1 click; 'garage storage contractors' 47 @10.8; 'custom garage storage near me' 41 @7.2, 1 click; 'garage storage racks near me' 32 @8.3; 'garage storage builders' 30 @7.4; 'overhead garage storage installation near me' 27 @7.0, 1 click; 'garage storage installers' 26 @7.8; 'garage storage installation near me' 24 @7.5; 'garage storage installation cost' 20 @4.5; 'garage storage company' 20 @10.4; 'garage storage calgary' 52 @26.2; 'garage cabinets calgary' 78 @41.5.",
+        "Working: services/shelving is the top page by impressions, 1,157 (908) with 8 clicks (6) and position 17.7 (24.8). Nearly every query above lands on it. garage-organization-calgary 3 clicks (1); garage-organization-company-calgary 19 impr @6.2 with 1 click; garage-junk-removal-cost-calgary 1 click @9.1; auburn-bay, pump-hill, discovery-ridge, mount-royal cabinets 1 click each.",
+        "Doubled down on: services/shelving. About 480 impressions for installation, installers, contractors, builders and cost queries sat on an 828-word page with one image, a broken og:image, no prices by product and no mention of installers. Upgraded it in place.",
+        "Airdrie check (the 11-30 upgrade): 111 impr @5.7, still 0 clicks. Chestermere 113 impr @5.2, 0 clicks. The 11-30 log said to change approach if Airdrie showed no clicks by 12-04, so Chestermere was not given the same treatment today. Six days is a short read; look again on the next Calgary run.",
+        "Dropped: homepage (FROZEN) 5 clicks (20), position 24.3 (18.9). services/cleaning (FROZEN) 9 clicks (18), position 24.1 (23.5). Canmore (FROZEN) 1 click (4), position 10.1 (8.7). Okotoks (FROZEN) 0 clicks (2) on 55 impr (19) @8.7. 'garage organization systems near me' 149 impr @27.9 (17.3). 'garage cabinets calgary' @41.5 (31.4). garage-decluttering-calgary @22.4 (11.2). garage-storage-solutions-calgary (FROZEN) still has no Performance row."
+      ],
+      "why_this_target": "The data picked it and the 11-30 log queued it as target 3. services/shelving holds the site's largest block of buying-intent impressions and the page said almost nothing a searcher for 'garage storage installation' wants: no installed prices by product, no install times, no mention of who installs or what they check. A new 'garage storage installation Calgary' URL would have competed with the page already ranking 4.5 to 10.8 for these queries and joined 59 Discovered URLs. Chestermere (target 2) was skipped because the identical Airdrie upgrade has produced no clicks yet.",
+      "competitive_gap_found": "WebSearch 'garage storage installation Calgary' and 'garage storage installation cost Calgary' 2026-12-06: Handyman Connection articles and service page, The Garage Store (HomeStars, Baeumler Approved, PressReader), Garage Storage Solutions (HomeStars, TrustedPros), Garage Plan-It on Houzz, BBB and RenovationFind lists, California Closets, Home Depot install program. Directories and product sellers. No Calgary result publishes installed prices by product, install times, what gets checked before fastening, or what to ask an installer (insurance, WCB clearance, itemised quote).",
+      "research": [
+        "wcb.ab.ca clearance letter pages: a clearance confirms a contractor's account is in good standing and clears the hirer of liability if the contractor defaults on premiums; request one before work starts and another before payment. Used, attributed to WCB-Alberta.",
+        "Installed prices, install times, stud spacing, concrete curb, truss bottom chord, corrosion-resistant screws, Trusscore 75 lb per sq ft at 16 inch fastening, steel over melamine in unheated garages, inner-city detached garages: all reused from the site's own wall storage, overhead storage, cabinets and Airdrie pages. Insurance ($2M general commercial liability, WCB Alberta for all crew) reused from existing site pages.",
+        "A HomeStars Calgary average ($12,846, range $2,000 to $50,000) appeared in a search summary only. Not opened, not published.",
+        "Searches used: 3 of 8, plus 4 for the rank check."
+      ],
+      "word_count": "about 2,370 words in the body (was 828), including 2 tables, 1 ordered list and 10 FAQs",
+      "images_used": [
+        "custom-shelving-installation.jpg (top image, og/twitter image; was already on the page, now with width/height, fetchpriority and a real alt)",
+        "airdrie-garage-decluttering.jpg (price section, four kinds of storage in one garage)",
+        "calgary-garage-decluttering.jpg (installer checks section, slatwall into studs)",
+        "garage-organization-before-after-1.jpg / before-after-1.jpg (before/after pair under the install-order table)",
+        "hero-garage-decluttering.jpg (benefits section, replacing an icon placeholder)"
+      ],
+      "image_honesty": "All six unique Calgary/generic files, each used once. Captions say 'An example garage, not a client's'. 6 distinct alts. All 6 image URLs return 200 live. Rendering checked in Chrome on the live page.",
+      "custom_elements": [
+        "Installed price table: 7 rows with price, time on site and what is checked first",
+        "Four installer checks: studs, bottom of wall and wet floor, ceiling trusses, door/opener/vehicle",
+        "Install-order table for four Calgary garage types",
+        "Five questions to ask any garage storage company, including the WCB-Alberta clearance letter",
+        "Town paragraph linking Airdrie, Chestermere, Cochrane, Okotoks, Canmore and the storage solutions page",
+        "4 new FAQs (cost, insurance, overhead rack fit, outside Calgary); FAQ schema now matches all 10 visible questions",
+        "On-page contents list; benefits list rewritten in plain terms; unsupported 'adds significant value to your home' line removed"
+      ],
+      "on_page_checklist": {
+        "title": "Custom Garage Storage & Shelving Installation Calgary | GarageScape (67; was 'Custom Garage Shelving Installation Calgary | GarageScape.ca'). Every word of the old title kept, 'Storage &' added.",
+        "meta_description_length": 159,
+        "h1": 1,
+        "url_and_canonical": "unchanged",
+        "og_twitter": true,
+        "og_image_exists": "yes, was a missing file (garage-shelving-service.jpg)",
+        "schema": [
+          "Service with LocalBusiness provider",
+          "FAQPage (10 Q)",
+          "BreadcrumbList"
+        ],
+        "em_dashes_in_copy": 0,
+        "pricing": "existing pricing cards ($499 / $799 / $1,299) untouched; table reuses those and the ranges already on the Airdrie, wall, overhead and cabinets pages"
+      },
+      "internal_links": {
+        "out_added": "garage-wall-storage-calgary, overhead-garage-storage-calgary, garage-cabinets-calgary (all three Discovered), garage-organization-calgary, garage-organization-company-calgary, garage-organization-airdrie, -chestermere, -cochrane, garage-decluttering-okotoks (FROZEN), garage-organization-canmore (FROZEN), garage-storage-solutions-calgary (FROZEN)",
+        "in": "33 pages already link to it. Added one from index.html (FROZEN, link only): the 'Custom shelving installation' list item in the Garage Organization card now links here."
+      },
+      "sitemap": "sitemap.xml lastmod for services/shelving set to 2026-12-06 (URL present once); sitemap-index lastmod for sitemap.xml bumped to 2026-12-06.",
+      "deploy": "Commit 8400197 pushed to main. Live page 200 with the new sections; 6 image URLs 200; sitemap.xml, sitemap-index.xml, robots.txt and homepage 200.",
+      "indexing": "not requested (standing rule)",
+      "indexed_counts": {
+        "indexed": 62,
+        "not_indexed": 84,
+        "discovered": 59,
+        "crawled": 18,
+        "redirect": 6,
+        "alternate_canonical": 1
+      },
+      "backlog_status": {
+        "change": "none: 62 / 84 for the fourth read running",
+        "calgary_backlog_remaining": "about 60 Calgary and site-wide URLs across Discovered and Crawled, as listed in the 11-30 entry",
+        "links_added_for_stuck_pages": "garage-wall-storage-calgary, overhead-garage-storage-calgary and garage-cabinets-calgary (all Discovered since November) now get a contextual link from the site's highest-impression page. garage-remodel-calgary (Discovered) got images."
+      },
+      "backfilled": "garage-remodel-calgary.html: og/twitter image repointed from missing calgary-garage-remodel.jpg to calgary-garage-decluttering.jpg; example figure after the opening section; before/after pair (before-after-4 / okotoks-garage-decluttering) after the service cards. Title, URL, canonical untouched. Commit 3d33dcb.",
+      "rankings": {
+        "method": "4 WebSearch queries, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+        "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets, The Garage Store, TrustedPros, Home Depot, Bob Vila). FLAT vs 11-30. GSC: 7 impr @10.0 (13.8).",
+        "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, resetgarage Google Site, JustJunk, Two Small Men). FLAT vs 11-30. GSC: garage-decluttering-calgary @22.4 (11.2), homepage @24.3 (18.9).",
+        "garage decluttering okotoks": "ROTATING (frozen page). Not visible in the tool (1-800-GOT-JUNK, HomeStars Okotoks, JustJunk, generic guides). GSC: 55 impr (19) @8.7 (10.3), 0 clicks (2). Position better, clicks lower; no drop evidence on rank.",
+        "garage storage installers calgary": "BASELINE for today's upgrade: not visible in the tool (Handyman Connection, BBB, Garage Plan-It, Specialized Garage, The Garage Store, RenovationFind, HomeStars, California Closets, Home Depot). GSC baseline: 'garage storage installers' 26 impr @7.8, 'garage storage installation' 118 @20.7, 'garage storage installs' 134 @28.2, page total 1,157 impr, 8 clicks, @17.7."
+      },
+      "technical": "sitemap.xml 95 URLs, sitemap-vancouver.xml 37, sitemap-blog.xml 10: every URL maps to a file, appears once, https+www. JSON-LD parses, one H1, no broken internal links, images or anchors on services/shelving, garage-remodel-calgary and index. robots.txt and homepage 200. Full site sweep still due 2026-12-10.",
+      "consolidation_candidates": [
+        {
+          "pages": "garage-storage-solutions-calgary (FROZEN)",
+          "status": "carried, DECISION FOR ABHI",
+          "recommendation": "No Performance row again. The task file lists it as ranking #2; GSC does not support that. Lift the freeze so it can be fixed, or merge it into services/shelving, which now carries the storage prices and earns the storage clicks."
+        },
+        {
+          "pages": "garage-organization-north-calgary, -beddington, -dalhousie, -panorama-hills, -south-calgary, -service-calgary, -guide-calgary, -aspen-woods",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Crawled and rejected since July to September. Merge the north set into one north Calgary page; fold service and guide into garage-organization-calgary."
+        },
+        {
+          "pages": "garage-organization-evanston, -east-calgary, -west-calgary, -help-calgary, -tips-calgary",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Discovered and never crawled. Fold help and tips into garage-organization-calgary; Evanston into the north page."
+        },
+        {
+          "pages": "garage-cabinets-calgary, overhead-garage-storage-calgary, garage-wall-storage-calgary",
+          "status": "consolidation-candidate from today (3+ weeks for cabinets and overhead)",
+          "recommendation": "Still not crawled. services/shelving now covers all three at summary level and links to each. If they are still Discovered on 12-20, fold their tables into services/shelving as sections and 301 them."
+        }
+      ],
+      "flags": [
+        "CONFIRM WITH ABHI: title of services/shelving changed (added 'Storage &'). It is the site's top page by impressions. If position for 'garage shelving calgary' (5.7) or the custom storage queries (6.7 to 9.5) falls on the next two reads, revert the title in commit 8400197.",
+        "CONFIRM WITH ABHI: the page tells readers to ask any installer for a WCB-Alberta clearance letter and says 'We answer them the same way'. Existing pages state WCB Alberta coverage for all crew; make sure a clearance letter can be produced on request.",
+        "CONFIRM WITH ABHI: the price table gives time on site per product (2 to 3 hours, 2 to 4 hours) taken from the wall and overhead pages, and maps the $799 and $1,299 cards to 4 to 6 hours and 8+ hours as the cards already did.",
+        "garage-remodel-calgary.html carries a 'Calgary Garage Remodel Reviews' section with named testimonials. Not touched. If these are not real customer reviews they should come out.",
+        "Frozen pages keep losing clicks while impressions rise site-wide: homepage 20 to 5, services/cleaning 18 to 9, Canmore 4 to 1."
+      ],
+      "images_needed": [
+        "REAL photo: GarageScape crew fastening a rail or rack, drill in hand, in a Calgary garage",
+        "REAL photo: a stud finder and marked stud lines on a garage wall before a panel goes up",
+        "REAL photo: an overhead rack above the hood with the door open, showing clearance",
+        "REAL photo: the bottom of a garage wall showing the concrete curb and a shelf leg clear of the slab",
+        "The Calgary library is still 6 unique images, and services/shelving now uses all six."
+      ],
+      "next_targets": [
+        "1. Next Vancouver (12-08): upgrade garage-services-vancouver.html (410 impr @33.4, clicks 8 to 6) and retarget at residential terms. Carried from 11-30.",
+        "2. Next Calgary (12-10): read services/shelving first. If impressions hold and position has not slipped, leave it. Then decide Chestermere: if Airdrie shows clicks by then, give garage-organization-chestermere the same anchored wall storage / overhead / cabinets treatment (113 impr @5.2, 0 clicks); if Airdrie is still at 0, look at the SERP for 'chestermere garage cabinets' before spending a run on it.",
+        "3. Calgary after that: garage-organization-calgary.html (86 impr @21.8, 3 clicks) for 'garage organization systems near me' (149 impr @27.9) and 'garage storage calgary' (52 @26.2).",
+        "4. Backfill queue (Calgary, no images or broken og): garage-organization-east-calgary, -west-calgary, -help-calgary, -tips-calgary, garage-renovation-calgary. about.html and blog.html have broken og:image too.",
+        "5. Full site sweep due 2026-12-10."
+      ]
     }
   ]
 }
