@@ -9033,6 +9033,44 @@
         "5. Eagle Ridge: add as a section to the Pump Hill/Bayview page on a Sunday rather than a standalone page (too few homes).",
         "Parked: commercial parkade/parking-lot washing ('parking garage cleaning services' 12 @5.3, 'parking lot pressure washing calgary' 26 @19.0; needs Abhi and Stage 4 lift), spring refresh early Feb 2027, fall winterizing Aug 2027."
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "market": "calgary-cleaning",
+      "action": "created",
+      "page": "garage-cleanout-airdrie.html",
+      "keyword": "garage cleanout Airdrie (also junk removal Airdrie, garage junk removal Airdrie, garage clean out Airdrie, Airdrie Recycle Depot, Airdrie black cart)",
+      "why_this_target": "No GSC cleaning query today was both buying-intent and without a dedicated page. 'how much does garage cleaning cost' (2 @4.0) and 'garage cleaning service cost' (3 @42.3) were checked, but Bing ranks services/cleaning.html #1 for 'garage cleaning cost calgary' with its package prices, so a cost page would cannibalize it. Tier 1 is built except pressure washing (Stage 4 still on, calgary.ca banner updated Nov 4) and Tier 2 is fully covered. Among satellites, Cochrane already has 3 pages (estate, decluttering, organization) while Airdrie (90,044 people, 2025 census) had no cleanout/junk page. Bing 'garage cleanout airdrie' showed only one dedicated page (calgaryjunk.com) and our homepage ranking only because its title names Airdrie.",
+      "competitive_gap_found": "Bing 'garage cleanout airdrie': 1-800-GOT-JUNK ads, calgaryjunk.com 'Garage Cleanout in Airdrie | $89+ Same-Day' (swap-the-city), our homepage #3, calgaryjunk services page. No result covers Airdrie's Recycle Depot rules, the 2026 120 L black cart / one-bag limit, or doing the job while the owner commutes. Google returned a CAPTCHA (not bypassed); Bing later threw a challenge (not solved), so no PAA. FAQs built from buyer questions (be home? black cart? paint/oil/propane? how fast? cost? fridges? insured?).",
+      "word_count": 2665,
+      "image_honesty": "2 existing images (vancouver-double-garage-before, vancouver-double-garage-after), both captioned 'Illustration, not an Airdrie client's garage'. After-photo caption says the shelving is organization work, separate from a cleanout. og:image is the before image. All paths verified.",
+      "custom_elements": [
+        "Commute timeline table: a weekday Airdrie cleanout from the evening-before keep/ask-me/gone list to the end-of-day photo report, with where the owner is at each step",
+        "One-bag math: Airdrie's 2026 120 L black carts sized to the one-bag weekly limit, worked through a 20-bag example to show why a cart can't empty a garage, with an option to leave bagged household garbage for the cart",
+        "Four-route Airdrie disposal table: Recycle Depot 21 East Lake Hill NE (residents, Wed-Sun 9-5, item limits like 20 L oil/no drums), Value Village 100-45 Market Blvd SE, black cart plus tags, Calgary Spyhill Landfill with 2026 rates",
+        "Builder-leftover keep table tied to Alberta new home warranty terms (1/2/5/10 years) and hail repairs: shingles and siding, labelled paint, spare flooring, filters/remote/binder vs drywall scraps and pallets"
+      ],
+      "data_brief": "Site 28d vs previous 28d (compare applied this run): 57 clicks (70 prev), 5.12K impr (3.16K), CTR 1.1% (2.2%), avg pos 21.4 (20.7). Winning: 'garage cleaning services' 3 clicks 51 impr @17.1; 'garage cleaning calgary' 2 @1.1 (5 prev); 'garage cleanout business' 1 @1.0; 'garage clean out service' 6 @5.7; 'garage decluttering service' 6 @3.2; 'garage cleanout services' 30 @26.4 (from 55.4); 'garage clean out' 42 @27.5 (from 44.2). Double down: 'floor cleaning calgary' 172 @13.9 (+53 impr), 'concrete garage cleaning' 72 @22.1, 'garage floor pressure washing' 28 @31.9 (Stage 4 blocked); 'garage cleanup services' 87 @38.5 + 'garage clean up services' 24 @41.4 + 'garage clean up' 16 @32.4 still landing on the homepage. Dropped: homepage 18.9 -> 24.6; garage-decluttering-calgary 11.1 -> 22.8 (after the 12-06 Sunday rewrite, watch it); garage-floor-cleaning-calgary 12.3 -> 19.4; garage-decluttering-okotoks lost its 2 clicks; 'estate cleanout calgary' 2 impr @51; services/cleaning 8 clicks 641 impr @23.6 (flat).",
+      "indexed": 65,
+      "not_indexed": 83,
+      "indexing": "not requested (standing rule)",
+      "flags": [
+        "airdrie.ca timed out in both WebFetch and Chrome on 12-08. Recycle Depot address, hours, residents-only rule and accepted-item limits come from search results quoting airdrie.ca pages (serviceID 2136, 2936, 2951). Transfer Site hours and fees conflicted between sources, so the page gives no Transfer Site hours or fees, only that it is cashless with attendant-set fees. Re-verify against airdrie.ca when it loads.",
+        "Confirm with Abhi: the page says crews work while the owner is away (keypad/app door, one call at the start, set-aside box, photo report), our truck takes landfill loads to Spyhill, donations go in a separate load, the Depot run can be added to the quote, and Airdrie is quoted the same way as Calgary.",
+        "Airdrie extra waste tag price not found; the page mentions tags without a price.",
+        "garage-decluttering-airdrie.html (pre-existing) shows $250-$1,000+ ranges that differ from services/cleaning.html's $299/$399/$549 packages, and claims 'Less than 20% of what we remove ends up in landfill'. Check both with Abhi.",
+        "garage-junk-removal-cost-calgary.html said Airdrie runs its own landfill; edited to 'landfills or transfer sites' and repointed its Airdrie link to the new page.",
+        "garage-decluttering-calgary.html slid from 11.1 to 22.8 after the 12-06 Sunday upgrade. Watch it before more edits.",
+        "Stage 4 still in effect per calgary.ca (banner updated Nov 4)."
+      ],
+      "next_targets": [
+        "1. Garage pressure washing / power washing Calgary the day Stage 4 lifts; same day update Stage 4 rows site-wide.",
+        "2. Sunday 12-13: strengthen estate-garage-cleanout-calgary.html ('estate cleanout calgary' 2 impr @51; Tier 1 money query buried) or garage-floor-cleaning-calgary.html (slid 12.3 -> 19.4).",
+        "3. 'garage cleanup services' wording cluster (~150 impr @32-44) on the homepage: propose a homepage title/H1 test to Abhi.",
+        "4. Okotoks or Chestermere garage cleanout page if a buying-intent query shows up (Okotoks decluttering lost its clicks; check what it ranks for).",
+        "5. Eagle Ridge as a section on the Pump Hill/Bayview page on a Sunday.",
+        "Parked: commercial parkade washing (needs Abhi and Stage 4 lift), spring refresh early Feb 2027, fall winterizing Aug 2027."
+      ]
     }
   ]
 }
