@@ -9071,6 +9071,157 @@
         "5. Eagle Ridge as a section on the Pump Hill/Bayview page on a Sunday.",
         "Parked: commercial parkade washing (needs Abhi and Stage 4 lift), spring refresh early Feb 2027, fall winterizing Aug 2027."
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "market": "vancouver",
+      "mode": "upgrade",
+      "action": "upgraded",
+      "page": "garage-organization-vancouver.html",
+      "keyword": "garage organization systems vancouver (also garage organization systems near me, garage organization systems + Metro Vancouver city)",
+      "community": "City of Vancouver and Metro Vancouver, by garage type: detached lane garages with bare studs (1920s-40s), drywalled attached garages, poured-concrete under-house garages incl. Vancouver Specials, fire-rated strata townhouse garages",
+      "market_decision": "Last run of this routine was 2026-12-06 calgary (services/shelving). calgary-cleaning entries belong to the other task. Flipped to VANCOUVER.",
+      "gsc": "read-only: Performance 28 days with compare vs previous 28 (all 474 queries, all 85 pages, per-page drilldown for garage-organization-vancouver) and Indexing > Pages incl. Discovered and Crawled lists. Property opened at /u/0/. No URL Inspection, no indexing requests, Validate Fix not clicked.",
+      "data_brief": [
+        "Site, 28 days vs previous 28: 57 clicks (70), 5.12K impressions (3.16K), CTR 1.1% (2.2%), avg position 21.4 (20.7). Impressions keep growing at positions 20-50; clicks keep falling.",
+        "What BC customers type: 'garage organization systems near me' 151 impr @27.8 (76 @17.0 before), 121 of them on garage-organization-vancouver @30.4; 'systems port moody' 59 @28.1 (was 8.6); 'systems coquitlam' 37 @24.2 (8.7); 'systems richmond' 24 @8.5; 'systems burnaby' 18 @34.0 (12.7); 'systems surrey' 15 @14.0; 'systems new westminster' 8 @42.5 (5.3); 'systems vancouver' 6 @17.5; 'garage storage contractors' 47 @10.8 and 'contractor' 33 @8.8 (12-04 page too new to show).",
+        "Working: garage-organization-vancouver 409 impr (6 before), 5 clicks, @24.4; garage-services-vancouver 8 clicks (7), @33.1 from 37; garage-bike-storage 180 impr (31), 3 clicks; earthquake-ready @13.4 from 18.3, 1 click; garage-floor-cleaning-vancouver 309 impr (62), 2 clicks; 'garage organization vancouver' 20 impr @14.7 from 21.3; richmond page @8.5; mould page @4.7.",
+        "Doubled down on: the 'garage organization systems' cluster, about 320 impressions across 'near me' and eight city variants with 0 clicks. The page Google serves for it (garage-organization-vancouver, indexed) had no section on systems and the word was absent from its title.",
+        "Dropped: anmore-belcarra @26.3 from 7.0 as impressions went 6 to 78; coquitlam page @16.1 from 10.1; new-westminster page 2 impr from 39; 'garage storage vancouver' @50.7 from 19.4; laneway-garage-clearing @34.1 from 8; garage-junk-removal-vancouver @43 from 16. Frozen pages site-wide: homepage 5 clicks from 20 (@24.6 from 18.9); services/cleaning 8 from 19 (@23.6 flat); canmore 1 from 4 (@10.3 from 8.6); okotoks 0 from 2 (@8.7).",
+        "Indexing: 65 indexed / 83 not (58 Discovered, 18 Crawled, 6 redirect, 1 alternate canonical). Was 62 / 84 on 12-04."
+      ],
+      "why_this_target": "The data and the 12-04 next_targets agree. 'garage organization systems near me' doubled to 151 impressions while its position fell from 17 to 27.8, and Google already serves garage-organization-vancouver for 121 of them. A new 'systems' page was rejected: it would overlap garage-storage-solutions-vancouver (Discovered, never crawled since August) and join a 58-page Discovered queue, while the organization page is indexed and already holds the impressions. So this run upgraded the indexed page instead of publishing.",
+      "competitive_gap_found": "WebSearch 'garage organization systems Vancouver BC' 2026-12-08: BBB garage-organizers category pages (six of the top results), HAVAN listings for Garage Living and Clever Quarters, Best Buy's product category, Houzz, HomeStars Garage Guru (Monkey Bar dealer), Handyman Connection articles. Directories and one-brand dealers. Nobody compares the system types side by side, says which suits which Vancouver wall, or explains what the published load ratings assume.",
+      "research": [
+        "Proslat PVC slatwall: Home Depot US and Costco listings give 75 lb per sq ft; installs to studs or over drywall into studs. Home Depot Canada's kit page states it per linear foot instead, so the page attributes the figure to 'retailer listings'.",
+        "Gladiator GearTrack: Lowe's/RONA listings give 75 lb per linear foot (lab-tested to 300, rated at a quarter). Used as '300 lb spread along a 4-foot channel'.",
+        "SafeRacks install sheet: 4x8 frame 600 lb, must be fastened to ceiling joists or may pull out. New Age VersaRac guide: never more than one unit on the same two joists. Both used, attributed.",
+        "Hardware costs ($150-$400 steel rail per wall, $300-$900 slatwall per wall, $600-$2,500 full double, $1,200-$1,800 tier includes one overhead rack, $4,000-$15,000+ cabinetry) and the 45 cm wet zone are reused from existing site pages. No new prices introduced. Track systems and pegboard carry no dollar figure because the site has none.",
+        "Rubbermaid FastTrack and Gladiator GearWall ratings not found, so not cited. Searches used: 4 of 8 for research, 3 for rank checks."
+      ],
+      "word_count": "about 4917 words hero to CTA (was about 3,900); new section, 3 FAQs and captions add about 1,200",
+      "changes": [
+        "Title: 'Garage Organization Services Vancouver | GarageScape' -> 'Garage Organization Systems & Services Vancouver | GarageScape' (62 chars; 'Services' and 'Vancouver' kept). H1, URL and canonical unchanged.",
+        "Meta description, OG/Twitter descriptions rewritten around systems; og:image and twitter:image repointed from the generic garage-organization-before-after-1.jpg to vancouver-double-garage-after.jpg.",
+        "New H2 'Garage Organization Systems in Vancouver: Six Types Compared' placed second on the page: six-system table (what it is, hardware cost, suits, what to watch for here), 'Pick by the wall first' (four Vancouver wall types), 'What the load ratings mean', 'Damp decides the material', and 'Garage organization systems near you in Metro Vancouver' linking to ten city pages.",
+        "3 new FAQs (best system, installed cost, near me), visible and in FAQPage JSON-LD (now 12). Service schema description mentions the systems. TOC entry added.",
+        "sitemap-vancouver.xml lastmod for the URL set to 2026-12-08; sitemap-index lastmod bumped."
+      ],
+      "images_used": [
+        "vancouver-lane-garage-before.jpg / vancouver-lane-garage-after.jpg (new pair in 'Pick by the wall first', bare-stud lane garage)",
+        "vancouver-garage-cardboard-damp.jpg (new, 'Damp decides the material')",
+        "9 existing images kept: double-garage pair (hero), tandem pair, bike-storage, gear-wall, labelled-bins, workbench pair"
+      ],
+      "image_honesty": "Both new figures are captioned 'An example garage, not a photo of a Vancouver client's.' 12 images, 12 distinct alts. Every image URL on the page returns 200 live, including the new -640 variants and the new og:image.",
+      "internal_links": {
+        "out_added": "garage-cabinets-vancouver, garage-storage-solutions-vancouver (Discovered), garage-storage-contractors-vancouver, and city pages port-moody (Discovered), coquitlam, burnaby (Crawled), new-westminster, richmond, surrey, langley (Discovered), maple-ridge, north-vancouver, west-vancouver. Homepage (frozen) already linked in nav.",
+        "in_existing": [
+          "garage-services-vancouver.html (hub)",
+          "garage-cabinets-vancouver.html",
+          "garage-storage-contractors-vancouver.html",
+          "garage-bike-storage-vancouver.html"
+        ]
+      },
+      "deploy": "Commit 3405151 pushed to main; live URL 200 with the new title and the #systems section; all image URLs 200; live sitemap-vancouver.xml 200 with the URL once. Rendered check in Chrome: table, pair and figure display correctly. Backfill and log pushed in a second commit.",
+      "indexing": "not requested (standing rule)",
+      "indexed_counts": {
+        "date": "2026-12-08",
+        "indexed": 65,
+        "not_indexed": 83,
+        "discovered": 58,
+        "crawled_not_indexed": 18,
+        "page_with_redirect": 6,
+        "alternate_canonical": 1
+      },
+      "backlog_status": {
+        "vancouver_not_indexed_today": {
+          "discovered": [
+            "garage-cleaning-burnaby",
+            "garage-cleaning-new-westminster",
+            "garage-cleaning-richmond",
+            "garage-cleaning-surrey",
+            "garage-cleaning-west-vancouver",
+            "garage-organization-langley",
+            "garage-organization-point-grey",
+            "garage-organization-port-moody",
+            "garage-organization-shaughnessy",
+            "garage-storage-solutions-vancouver"
+          ],
+          "crawled": [
+            "garage-decluttering-vancouver (Sep 23)",
+            "garage-cleanout-vancouver (Sep 22)",
+            "garage-cleaning-north-vancouver (Sep 22)",
+            "garage-organization-burnaby (Sep 3)",
+            "garage-cleaning-vancouver (Aug 2)"
+          ]
+        },
+        "vancouver_backlog_remaining": 15,
+        "marked_indexed": [],
+        "note": "Same 15 Vancouver URLs as 12-04. garage-storage-contractors-vancouver (12-04) is in neither list and has no impressions yet. Site-wide the Discovered count fell 59 to 58 and indexed rose 62 to 65.",
+        "links_added_for_stuck_pages": "Today's section links in body copy to five stuck pages: garage-storage-solutions-vancouver, garage-organization-port-moody, -langley, -burnaby, plus the cabinets page. The linking page is indexed and is the Vancouver page with the most impressions."
+      },
+      "backfilled": "garage-junk-removal-vancouver.html (4 body images, slid to @43). Added the lane-garage before/after pair under the load-breakdown table, where the before photo shows the paint tins, bicycle and cardboard the table rows name. Captioned as an example. Title, URL and canonical untouched. No Vancouver page has a broken og:image.",
+      "rankings": {
+        "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+        "garage organization vancouver": "not visible (BBB, HAVAN Garage Living, Mr. Handyman WA, Handyman Connection, HomeStars Garage Guru, netlify site, Best Buy, Home Depot, California Closets, garageliving.com). FLAT vs 12-04. GSC: 20 impr @14.7, improved from 21.3.",
+        "garage cleaning vancouver": "not visible (resetgarage Google Site, Thumbtack WA, HomeStars, BBB, 1-800-GOT-JUNK, Bark, Enviro-Master, COIT, SERVPRO). FLAT vs 12-04.",
+        "garage organization systems coquitlam": "ROTATING. Not visible in the tool (BBB category pages, Clever Quarters, HAVAN Garage Living, Tailored Living Coquitlam, RenovationFind). GSC: 37 impr @24.2, DOWN from 8.7 on 17 impr. One reading; today's page now links to the Coquitlam page with systems wording.",
+        "garage organization systems vancouver": "BASELINE for today's upgrade: not visible in the tool (BBB x6, HAVAN, Best Buy category, Houzz, HomeStars). GSC baseline: 'garage organization systems near me' 151 impr @27.8; 'garage organization systems vancouver' 6 @17.5."
+      },
+      "technical": "sitemap.xml (97 URLs) and sitemap-vancouver.xml (37) each map to a file with no duplicates, all https+www; both XML files validate; JSON-LD parses, one H1, no broken internal links or images on the 2 touched pages; robots.txt, sitemap-index and homepage 200. Full site sweep last run 11-26: due 12-10, do it on the next run of this routine.",
+      "consolidation_candidates": [
+        {
+          "pages": "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Discovered and never crawled since Aug 1. Fold the local specifics into garage-cleaning-vancouver as city sections and 301 the five, or keep Surrey and Richmond and rewrite them around a distinct problem. Needs Abhi's call."
+        },
+        {
+          "pages": "garage-storage-solutions-vancouver",
+          "status": "consolidation-candidate",
+          "recommendation": "Still Discovered after the 12-04 links. Today's systems section now sits on an indexed page and covers the same choice at a higher level, linking down to it for the itemised budgets. If it is still Discovered on the next Vancouver read, retitle it to 'Garage Storage Vancouver | Shelving, Racks & Costs' and lead with the budget table."
+        },
+        {
+          "pages": "garage-organization-burnaby",
+          "status": "DECISION FOR ABHI, overdue since 12-01",
+          "recommendation": "Crawled Sep 3 and rejected; 'garage organization systems burnaby' is at 34.0. Merge into garage-storage-solutions-burnaby (indexed, @10.2) and 301 it. Not done by this routine because it removes a URL."
+        },
+        {
+          "pages": "garage-decluttering-vancouver, garage-cleanout-vancouver, garage-cleaning-vancouver, garage-cleaning-north-vancouver",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Crawled Aug to Sep and rejected. Upgrade garage-cleaning-vancouver (cluster head) before merging anything into it."
+        },
+        {
+          "pages": "garage-organization-langley, -point-grey, -shaughnessy, -port-moody",
+          "status": "watch",
+          "recommendation": "Discovered. Port Moody passes three weeks on 12-15 and its query fell from 8.6 to 28.1, so Google is serving another page for it. Today's page links to Port Moody and Langley with systems anchors. No new Vancouver neighbourhood pages until these clear."
+        }
+      ],
+      "images_needed": [
+        "REAL photo: PVC slatwall panel close up with hooks and a shelf loaded, in a Metro Vancouver garage",
+        "REAL photo: a track system with long-handled tools on a drywalled garage wall",
+        "REAL photo: adjustable steel shelf rail anchored to a poured concrete under-house garage wall",
+        "REAL photo: overhead rack bolted to ceiling joists, shot from below (carried)",
+        "REAL photo: freestanding braced shelving in a strata tandem garage (carried)",
+        "REAL Calgary project photos and -640 variants for the generic Calgary set (carried)"
+      ],
+      "next_targets": [
+        "1. Next Vancouver: read 'garage organization systems near me' and the city variants. Baseline 151 impr @27.8 on a page that now has the section and the title. If position has not improved in two reads, tighten the H1 toward 'Garage Organization Systems Vancouver'.",
+        "2. Next Vancouver build: retarget garage-services-vancouver at residential terms (397 impr @33.1, 8 clicks, the top-clicking Vancouver page; its queries are cleanup and parkade terms at 40-80).",
+        "3. Then garage-organization-anmore-belcarra: impressions 6 to 78 but position 7.0 to 26.3. Find which query arrived and whether the page answers it.",
+        "4. Check whether garage-storage-contractors-vancouver (12-04) has taken over 'garage storage contractor(s)' (47 @10.8, 33 @8.8).",
+        "5. No new Vancouver neighbourhood pages until the Discovered backlog (10 pages) starts clearing.",
+        "6. Next Calgary (this routine): garage-organization-chestermere upgrade (113 impr @5.2, 0 clicks) and Airdrie (111 @5.7, 0 clicks). Both sit in the top 6 with no clicks, so the snippet is the problem.",
+        "7. Full site sweep due on the next run (last 11-26)."
+      ],
+      "flags": [
+        "FROZEN PAGE INDEX STATUS: garage-storage-solutions-calgary.html (frozen, logged as ranking #2) is listed under Discovered - currently not indexed for the www URL, and the non-www URL is under Crawled - not indexed (Jul 25). It has no row in the 28-day Pages report. Abhi should look at this one himself; this routine did not inspect the URL.",
+        "FROZEN PAGE: garage-organization-canmore.html has og:image pointing at images/calgary-garage-organization.jpg, which does not exist, and no body images. Frozen rules allow adding images; the next Calgary run should add them and Abhi should approve repointing the og:image.",
+        "Title changed on garage-organization-vancouver.html (non-frozen, explicit target). It served 'garage storage contractor(s)' at 8.8-10.8 and 'garage organization services' at 6; watch those on the next read.",
+        "CONFIRM WITH ABHI: the new section says we install all six system types, including PVC slatwall, track, overhead racks and cabinets, and that we tell the customer what each rack and shelf run is good for before loading it. Consistent with the cabinets and contractors pages, but it is a service promise.",
+        "Site CTR 1.1% from 2.2% with impressions up 62%. Frozen pages keep losing clicks: homepage 20 to 5, services/cleaning 19 to 8, Canmore 4 to 1.",
+        "garage-organization-burnaby merge decision is overdue."
+      ]
     }
   ]
 }
