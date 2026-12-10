@@ -9260,6 +9260,139 @@
         "5. Eagle Ridge as a section on the Pump Hill/Bayview page on a Sunday.",
         "Parked: commercial parkade washing (needs Abhi and Stage 4 lift); spring post-winter grit cleanout refresh early Feb 2027 (spring page now drawing 175 impr); fall winterizing Aug 2027."
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "market": "calgary",
+      "mode": "new page",
+      "action": "created",
+      "page": "garage-wall-storage-okotoks.html",
+      "keyword": "okotoks garage wall storage (also okotoks overhead storage, okotoks garage cabinets, garage wall storage cost Okotoks)",
+      "community": "Okotoks: attached doubles in Westmount, Crystal Shores, Cimarron and D'Arcy Ranch; the 52 Drake Landing Solar Community garages behind the houses; older garages near the Sheep River and downtown; shops and acreage buildings toward De Winton and Aldersyde",
+      "market_decision": "Last run of this routine was 2026-12-08 vancouver. calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+      "gsc": "read-only: Performance 28 days with compare vs previous 28 (492 queries and 85 pages read from the table, plus a query drilldown filtered to Okotoks URLs) and the Indexing > Pages summary. Property opened at /u/0/. No URL Inspection, no indexing requests, Validate Fix not clicked. The Crawled and Discovered URL lists were not re-opened: counts are identical to the 12-08 read and the cleaning task's read this morning.",
+      "data_brief": [
+        "Site, 28 days vs previous 28: 60 clicks (71), 5.22K impressions (3.41K), CTR 1.1% (2.1%), position 21.1 (20.9).",
+        "What Calgary-area customers type: 'garage organization systems near me' 161 impr @27.0 (was 16.7); 'garage storage installs' 140 @27.5 (35.1); 'garage storage installation' 97 @20.9 (33.1), 1 click; 'garage cabinets calgary' 72 @34.1; 'chestermere garage cabinets' 59 @6.4; 'garage storage calgary' 56 @26.5; 'airdrie garage wall storage' 54 @6.3; 'airdrie overhead storage' 52 @5.5; 'okotoks garage wall storage' 42 @8.2 (was 8 impr); 'custom garage storage near me' 40 @7.6, 1 click; 'garage organization systems mahogany' 40 @8.6; 'chestermere garage wall storage' 38 @3.1.",
+        "Working: services/shelving held after the 12-06 upgrade and title change: 1,123 impr (978), 7 clicks (7), position 17.1 (24.6). garage-organization-calgary 3 clicks (1) @18.6 (23.7). garage-organization-company-calgary 2 clicks @7.0. Tuscany, Auburn Bay, Pump Hill, Discovery Ridge, Mount Royal cabinets, junk-removal-cost and acreage Bearspaw 1 click each.",
+        "Doubled down on: 'okotoks garage wall storage' has grown every read (13 on 11-14, 28, 35, now 42 impressions at 8.2). The Okotoks drilldown shows 36 of those impressions land on garage-decluttering-okotoks (FROZEN), which has no wall storage content and got 0 clicks on 56 impressions. No page targeted wall storage in Okotoks, and the frozen page cannot be rewritten, so a dedicated page was the only way to answer the query.",
+        "Airdrie check (11-30 upgrade): 113 impr @5.8, still 0 clicks. Chestermere 105 impr @5.3, 0 clicks. Town storage queries rank top 6 and nobody clicks. Worth a look at how those results render (title and snippet) before another town page gets this treatment.",
+        "Dropped: homepage (FROZEN) 6 clicks (21), position 24.6 (18.7). services/cleaning (FROZEN) 9 clicks (19), 22.6 (23.9). Canmore (FROZEN) 0 clicks (5), 11.7 (8.4) on 93 impr (83). Okotoks decluttering (FROZEN) 0 clicks (1), 9.6 (8.5). garage-decluttering-calgary 23.5 (10.6). garage-floor-cleaning-calgary 19.8 (12.0). garage-storage-solutions-calgary (FROZEN) still has no Performance row."
+      ],
+      "why_this_target": "The data picked it: a real query at position 8.2 with rising impressions and no dedicated page. The 11-06 log ruled out garage-organization-okotoks as unsafe next to the frozen #2 decluttering page. This page avoids that: the URL, title and H1 say wall storage, the word decluttering appears only in links pointing at the frozen page, and the page tells buried-garage readers to start there. Chestermere (carried target) was skipped because Airdrie's identical upgrade still shows 0 clicks.",
+      "competitive_gap_found": "WebSearch 'okotoks garage wall storage' 2026-12-10: Family Handyman, Canadian Tire how-to, Best Buy, Home Depot, Lowe's, Home Hardware, Walmart product pages, The Garage Store directory listings (HomeStars, RenovationFind), a StorageMart car storage page. No result is about Okotoks garages, none gives an installed price, and none says what an installer checks.",
+      "research": [
+        "Wikipedia, Okotoks (Statistics Canada 2021 census): 30,405 people in 10,476 occupied dwellings; on the Sheep River, about 38 km south of downtown Calgary. Used.",
+        "Wikipedia, Drake Landing Solar Community (read 2026-12-10): 52 homes, collectors on the roofs of garages located behind the homes, decommissioning began in 2024 and most homes converted to gas furnaces. Used. The page does not say 'detached', so the copy says 'garages set behind the houses'.",
+        "Town of Okotoks Traffic Bylaw 37-24 (RV and trailer street parking): PDF timed out three ways, okotoksonline returned 403. NOT verified, so no parking hours are on the page.",
+        "Neighbourhood names, Eco Centre on North Railway Street, Foothills Regional Landfill on Highway 783, no travel surcharge: reused from garage-decluttering-okotoks and estate-clearout-okotoks. Prices, ratings, stud spacing, curb, air barrier, tire weights, install steps: reused from garage-wall-storage-calgary and the Airdrie page.",
+        "Searches used: 4 of 8 for research, plus 3 for the rank check."
+      ],
+      "word_count": "about 2,000 words in the body, including 4 tables, 2 lists and 7 FAQs",
+      "images_used": [
+        "calgary-garage-decluttering.jpg (hero and og/twitter image: slatwall tool wall)",
+        "garage-organization-before-after-1.jpg / before-after-1.jpg (before/after pair in 'What goes on the wall in Okotoks')",
+        "custom-shelving-installation.jpg (overhead storage section)",
+        "airdrie-garage-decluttering.jpg (cabinets section)"
+      ],
+      "image_honesty": "Five generic Calgary-set files, each used once, plain src with no srcset. Every caption or alt says 'example'; the pair caption says 'not an Okotoks client's garage'. 5 distinct alts. All 5 image URLs return 200 live.",
+      "custom_elements": [
+        "Okotoks price table (wall, overhead, two cabinet tiers)",
+        "Four Okotoks garage types table with a wall plan and a watch-for column",
+        "Drake Landing note: ask for inside-wall and ceiling photos, no ceiling rack until the roof framing is understood",
+        "Okotoks item table: quad and sled gear, trailer gear, fuel cans, tires, e-bikes",
+        "Sort-first section linking the frozen decluttering page, with the Eco Centre and Foothills landfill",
+        "7 FAQs, FAQ schema generated from the same list as the visible questions"
+      ],
+      "on_page_checklist": {
+        "title": "Garage Wall Storage Okotoks | Overhead & Cabinets | GarageScape (63)",
+        "meta_description_length": 152,
+        "h1": 1,
+        "canonical": "https://www.garagescape.ca/garage-wall-storage-okotoks.html",
+        "og_twitter": true,
+        "og_image_exists": "yes",
+        "schema": [
+          "LocalBusiness",
+          "FAQPage (7 Q)",
+          "BreadcrumbList"
+        ],
+        "em_dashes_in_copy": 0,
+        "pricing": "only ranges already published on the Calgary wall, overhead, cabinets and Airdrie pages"
+      },
+      "internal_links": {
+        "out": "garage-wall-storage-calgary, garage-storage-solutions-calgary (FROZEN), garage-decluttering-okotoks (FROZEN), garage-organization-canmore (FROZEN), overhead-garage-storage-calgary, garage-cabinets-calgary, services/shelving, estate-clearout-okotoks, garage-organization-heritage-pointe, Calgary, Airdrie and Chestermere organization pages",
+        "in": "index.html (FROZEN, link only: new list item in the Okotoks card), garage-decluttering-okotoks.html (FROZEN, link only: one sentence added to 'Organize What Stays'), services/shelving.html (town paragraph), garage-wall-storage-calgary.html (Okotoks bullet)"
+      },
+      "sitemap": "Added to sitemap.xml once with 2026-12-10; sitemap-index lastmod for sitemap.xml bumped to 2026-12-10.",
+      "deploy": "Commit 00a2d38 pushed to main. Live page 200 with the H1; 5 image URLs 200; sitemap.xml (contains the URL), sitemap-index.xml, robots.txt and homepage 200. Live homepage and live Okotoks decluttering page both carry the new link.",
+      "indexing": "not requested (standing rule)",
+      "indexed_counts": {
+        "indexed": 65,
+        "not_indexed": 83,
+        "discovered": 58,
+        "crawled": 18,
+        "redirect": 6,
+        "alternate_canonical": 1
+      },
+      "backlog_status": {
+        "change": "none: 65 / 83, same as 12-08",
+        "marked_indexed": [],
+        "calgary_backlog_remaining": "about 60 Calgary and site-wide URLs across Discovered (58) and Crawled (18), as listed in the 11-30 entry",
+        "links_added_for_stuck_pages": "garage-wall-storage-calgary, overhead-garage-storage-calgary and garage-cabinets-calgary (all Discovered) each get a contextual link from today's page. garage-organization-east-calgary (Discovered) got images."
+      },
+      "page_backfilled": "garage-organization-east-calgary.html (Discovered, never crawled, zero images): hero figure (custom-shelving-installation.jpg) after the hero section and a before/after pair (garage-organization-before-after-1 / okotoks-garage-decluttering) after the process section, captioned as examples. og:image already valid. Title, URL, canonical untouched. Commit 007b2c1.",
+      "rankings": {
+        "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+        "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets, The Garage Store, TrustedPros, RenovationFind, Home Depot, Bob Vila). FLAT vs 12-06. GSC: 7 impr @10.0.",
+        "garage decluttering calgary": "not visible (1-800-GOT-JUNK, calgaryhomes, CREB, calmorder, City newsroom, JustJunk, Two Small Men). FLAT vs 12-06. GSC: garage-decluttering-calgary @23.5 (10.6), homepage @24.6 (18.7). DROP in GSC on both.",
+        "garage organization canmore": "ROTATING (frozen page). Not visible in the tool (BBB, enlightened-organizing, Canadian Tire, Best Buy, HomeStars). GSC: 93 impr (83) @11.7 (8.4), 0 clicks (5). DROP of 3.3 positions on a frozen page; second reading in a row that is worse (10.1 on 12-06).",
+        "okotoks garage wall storage": "BASELINE for today's page: not visible in the tool (retailers and how-to guides). GSC baseline: 42 impr @8.2, landing on the frozen decluttering page."
+      },
+      "technical": "FULL SITE SWEEP done 2026-12-10 over 149 HTML files: every file has exactly one H1, all JSON-LD parses, no broken internal links or image paths. sitemap.xml 100 URLs, sitemap-vancouver.xml 37, sitemap-blog.xml 10: each maps to a file, no duplicates. Broken og:image on 6 pages: about, blog, garage-cleaning-calgary, services/organization, and two FROZEN pages (garage-organization-canmore, garage-storage-solutions-calgary). No body images on: garage-organization-west-calgary, -help-calgary, -tips-calgary, -guide-calgary, -service-calgary, garage-decluttering-airdrie, garage-cleaning-calgary, about, the 10 blog posts, and three FROZEN pages (garage-decluttering-okotoks, garage-organization-canmore, garage-storage-solutions-calgary). Next sweep due 2026-12-24.",
+      "consolidation_candidates": [
+        {
+          "pages": "garage-storage-solutions-calgary (FROZEN)",
+          "status": "carried, DECISION FOR ABHI",
+          "recommendation": "No Performance row again, a broken og:image and no body images. The task file lists it as ranking #2; GSC does not support that. Lift the freeze so it can be fixed, or merge it into services/shelving."
+        },
+        {
+          "pages": "garage-organization-north-calgary, -beddington, -dalhousie, -panorama-hills, -south-calgary, -service-calgary, -guide-calgary, -aspen-woods",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Crawled and rejected since July to September. Merge the north set into one north Calgary page; fold service and guide into garage-organization-calgary."
+        },
+        {
+          "pages": "garage-organization-evanston, -east-calgary, -west-calgary, -help-calgary, -tips-calgary",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Discovered and never crawled. Fold help and tips into garage-organization-calgary; Evanston into the north page."
+        },
+        {
+          "pages": "garage-cabinets-calgary, overhead-garage-storage-calgary, garage-wall-storage-calgary",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "If still Discovered on 12-20, fold their tables into services/shelving as sections and 301 them. Today's Okotoks page would then point at services/shelving."
+        }
+      ],
+      "images_needed": [
+        "REAL photo: a finished slatwall or track wall in an Okotoks garage, with the vehicle parked beside it",
+        "REAL photo: quad or sled helmets, life jackets and tow straps hung on a wall",
+        "REAL photo: the base of a garage wall showing the concrete curb with panels starting above it",
+        "REAL photo: a detached shop with open studs and blocking added for a rail",
+        "The Calgary library is still 6 unique images. The 'new photos' folder (d1-d9, q1-q12) is the Vancouver source set and was not used."
+      ],
+      "flags": [
+        "CONFIRM WITH ABHI: a new Okotoks page went up beside the frozen #2 decluttering page. If garage-decluttering-okotoks loses position for 'garage decluttering okotoks' on the next two reads, remove the two inbound links first, then consider folding this page into garage-wall-storage-calgary.",
+        "CONFIRM WITH ABHI: the page repeats 'no travel fee' for Okotoks and extends it to De Winton, Aldersyde and Heritage Pointe in one FAQ. The Okotoks part comes from the frozen page; the extension to the three hamlets is mine. Edit the FAQ if that is not the policy.",
+        "Frozen pages keep sliding: homepage 21 to 6 clicks, services/cleaning 19 to 9, Canmore 5 to 0 with position 8.4 to 11.7. Canmore and garage-storage-solutions-calgary both have a broken og:image and no body images, and the task allows adding images to frozen pages. That is the cheapest fix available and no run has done it.",
+        "Airdrie and Chestermere sit at position 5 to 6 with 0 clicks on 218 impressions. Before building more town storage pages, check the live result (title, snippet, local pack) for 'airdrie garage wall storage'.",
+        "garage-decluttering-okotoks.html (FROZEN) carries named testimonials and 'since 2020'. Not touched."
+      ],
+      "next_targets": [
+        "1. Next Vancouver (12-12): upgrade garage-services-vancouver.html (396 impr @31.4, 8 clicks) and retarget at residential terms. Carried.",
+        "2. Next Calgary (12-14): add images to the two frozen pages that have none and a broken og:image, garage-organization-canmore (0 clicks, was 5) and garage-storage-solutions-calgary. Images and og repoint only; title, URL, canonical and copy untouched. Then, as the run's page, upgrade garage-organization-calgary.html (88 impr @18.6, 3 clicks) for 'garage organization systems near me' (161 impr @27.0) and 'garage storage calgary' (56 @26.5).",
+        "3. Read garage-wall-storage-okotoks and garage-decluttering-okotoks in GSC on 12-14. Expect the wall storage query to move to the new page once it is crawled.",
+        "4. Backfill queue (Calgary, no body images): garage-organization-west-calgary, -help-calgary, -tips-calgary, -guide-calgary, -service-calgary, garage-decluttering-airdrie. about.html and blog.html have broken og:image.",
+        "5. Next full site sweep due 2026-12-24."
+      ]
     }
   ]
 }
