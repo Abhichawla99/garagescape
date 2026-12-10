@@ -9393,6 +9393,50 @@
         "4. Backfill queue (Calgary, no body images): garage-organization-west-calgary, -help-calgary, -tips-calgary, -guide-calgary, -service-calgary, garage-decluttering-airdrie. about.html and blog.html have broken og:image.",
         "5. Next full site sweep due 2026-12-24."
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "market": "calgary-cleaning",
+      "action": "created",
+      "page": "garage-pressure-washing-calgary.html",
+      "keyword": "garage pressure washing Calgary (also garage power washing, garage floor pressure washing, wash garage floor, pressure washing in winter Calgary)",
+      "why_this_target": "Next-target #1 since 12-06: build the pressure washing page the day Stage 4 lifts. calgary.ca/savewater (notice dated Dec 10, read Dec 11) says all water restrictions are lifted; the new Bearspaw South Feeder Main is expected in service late December. GSC shows 'garage floor pressure washing' 30 impr @28.6, 'garage power washing' 15 @39.7, 'calgary pressure washing' 20 @47.6, 'wash garage floor' 18 @15.6, 'concrete garage cleaning' 72 @22.1, with no page targeting pressure washing directly. Tier 1 item.",
+      "competitive_gap_found": "Google served a CAPTCHA and DuckDuckGo a bot challenge; neither was bypassed. Bing for 'garage floor pressure washing calgary': AI summary cites GarageScape and calgarypressurewashing.ca; organic results are our garage-cleaning and floor-cleaning pages, calgarypressurewashing.ca's garage floor page, and general pressure washing companies (Big Guns, Scotts). None covers winter washing by garage type, the post-Stage 4 timeline, or which garage surfaces should not get a wand. Bing 'can you pressure wash in winter garage floor' answers are generic US/BC guides (4 C rule, low pressure, collect wastewater); used for FAQ topics.",
+      "word_count": 2707,
+      "image_honesty": "Reused existing images/vancouver-garage-wall-floor-before.jpg and -after.jpg (plus -640 variants), both AI illustrations already used on Vancouver pages and the post-renovation page. The caption states they are two illustrations, not the same garage and not a client's. Alt text starts with 'Illustration:'.",
+      "custom_elements": [
+        "Stage 4 booking timeline table: Nov 4 to Dec 9 restrictions, Dec 10 lift, late-December feeder-main switch and what happens to a booking if the City asks for cuts again",
+        "Surface-by-surface table: bare slab, flaking slab, coated floor, apron, driveway, overhead door, painted drywall, foundation wall and floor drain, each with whether a pressure washer is used and what replaces it",
+        "Winter go/no-go table by garage type (attached heated, attached unheated, detached lane, heated shop, apron/driveway) for cold days vs chinook days",
+        "Night-before checklist with snow-route parking ban rule (blue snowflake signs, bans up to 72 hours, calgary.ca), winter-shut outdoor taps, outlet on its own breaker, freezer, opener and photo-eyes",
+        "'When a pressure washer is the wrong tool' list routing old oil stains, mouse droppings, collector cars, water damage and renovation compound to their own pages",
+        "Quote-factor table with no prices (links to the services page packages)"
+      ],
+      "data_brief": "28d (Nov 11 - Dec 8): 59 clicks, 5.3K impr, CTR 1.1%, avg pos 21.2 (12-10: 60 / 5.22K / 21.1). Compare period did not apply via URL again. Winning: 'garage cleaning services' 3 clicks 53 impr @16.6; 'garage cleaning calgary' 2 @1.2; 'garage cleaner' 1 @16.2; 'garage cleanout business' 1 @1.0; 'professional garage cleaners' 1 @1.0. Pages: services/cleaning 9 clicks 648 impr @22.2; homepage 5 clicks 610 @25.0; acreage Bearspaw/Springbank 1 click 21 @15.8; garage-junk-removal-cost 1 click 15 @8.7; floor cleaning 129 @19.9; spring page 180 @53.4 (yard intent); post-renovation 26 @21.6; Mount Royal 11 @8.5; Heritage Pointe 11 @9.1; oil stain 4 @3.8. Double down: 'floor cleaning calgary' 194 @13.7; 'concrete garage cleaning' 72 @22.1; 'garage floor pressure washing' 30 @28.6; 'wash garage floor' 18 @15.6 (all unblocked now that Stage 4 has lifted). 'garage cleanup services' 97 @38.6 + 'garage clean up services' 28 + 'garage clean up service' 16 + 'garage clean up' 14 still have no 'cleanup' page. 'garage cleaning company' 11 @21.2. Commercial: 'parking garage cleaning services' 12 @4.3, 'power washing parking garages' 7 @4.3, 'parking lot pressure washing calgary' 27 @17.9. Dropped/flat: homepage pos 25.0; garage-decluttering-calgary 42 impr @23.5; tenant page 12 @31.4.",
+      "indexed": 65,
+      "not_indexed": 83,
+      "gsc": "read-only: Performance (Queries, Pages) and Indexing > Pages. Not-indexed reasons: Discovered - currently not indexed 58, Crawled - currently not indexed 18, Page with redirect 6, Alternate canonical 1 (unchanged from 12-10).",
+      "indexing": "not requested (standing rule)",
+      "sitewide_update": "Stage 4 lifted, so Stage 4 wording was rewritten on 21 Calgary cleaning pages (services/cleaning, garage-floor-cleaning, oil-stain, winter, water-damaged, collector-car, Edgemont/Varsity, Britannia, Lakeview, Elbow Valley, garage-cleanout-calgary, Lake Bonavista, eco-friendly, Airdrie, possession-day, mouse-droppings, same-day, tenant, separation). Visible FAQs and FAQPage schema were changed together. Pages now say washing is back on, with winter timing by garage type, and link to the new page.",
+      "internal_links": "New page: 16 contextual internal links out. Links in: services/cleaning (2), garage-floor-cleaning-calgary, oil-stain, winter, water-damaged, collector-car, Edgemont, garage-cleanout-calgary, Airdrie; index.html services list and footer list; footer of the new page. Verified live on services/cleaning, floor cleaning and oil stain (all receive impressions).",
+      "flags": [
+        "Confirm with Abhi before promoting: the page says we wash a heated attached garage in winter with the door down, the water picked up and fans running; unheated and detached garages, aprons and driveways wait for an above-zero day; no wand on drywall, door seals, photo-eyes, the opener or floor drains; outlets at slab level get covered; the crew calls at the start and sends photos at the end when the owner is away; a Stage 4-era quote already lists the wash as a return visit.",
+        "Water source in winter: the page asks owners whether a frost-free tap, laundry tub or inside tap is available and says the hookup is sorted on the call. It does not say the crew carries water. Confirm what the crew does when there's no tap.",
+        "Pricing still inconsistent: services/cleaning lists $299/$399/$549 packages with pressure washing; garage-floor-cleaning lists $279/$349/$499 floor cleans. The new page gives no prices and links to services/cleaning. Needs real pricing from Abhi to settle which applies to a standalone pressure wash.",
+        "City notice says the new Bearspaw South Feeder Main goes into service in late December. If restrictions return during the switch, the timeline table on the new page and the Stage 4 rows on 21 pages need another edit.",
+        "garage-floor-cleaning-calgary.html's title is 'Garage Floor Cleaning & Power Washing in Calgary', so the two pages overlap on 'power washing'. The new page targets 'pressure washing', the whole garage (door, apron, walls) and winter timing; the floor page keeps the method and salt detail. Watch both in GSC for cannibalization.",
+        "index.html FAQPage schema has 6 answers whose text doesn't match the visible FAQ (pre-existing, found while checking; not changed this run).",
+        "12-09 log entry for garage-cleanout-before-demolition-calgary.html is still missing (flagged 12-10).",
+        "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+      ],
+      "next_targets": [
+        "1. Sunday 12-13: strengthen garage-floor-cleaning-calgary.html ('floor cleaning calgary' 194 @13.7, page @19.9) now that washing is unblocked; check it against the new pressure washing page so the two don't compete.",
+        "2. Homepage title/H1 test for the 'garage cleanup services' cluster (155 impr across four wordings, @27-39): propose to Abhi, don't ship unasked.",
+        "3. Commercial parkade / parking garage washing ('parking garage cleaning services' @4.3, 'power washing parking garages' @4.3, 'parking lot pressure washing calgary' 27 @17.9): needs Abhi to confirm GarageScape takes commercial work.",
+        "4. estate-cleanout-cochrane.html Sunday upgrade ('estate clearout cochrane' 12 @20.2; Discovered-not-indexed).",
+        "5. Eagle Ridge as a section on the Pump Hill/Bayview page on a Sunday.",
+        "Parked: spring post-winter grit cleanout refresh early Feb 2027 (spring page 180 impr); fall winterizing Aug 2027; grow-op cleanup ('grow-op clean-up calgary' 8 @57.5) is remediation work, out of scope unless Abhi says otherwise."
+      ]
     }
   ]
 }
