@@ -9437,6 +9437,51 @@
         "5. Eagle Ridge as a section on the Pump Hill/Bayview page on a Sunday.",
         "Parked: spring post-winter grit cleanout refresh early Feb 2027 (spring page 180 impr); fall winterizing Aug 2027; grow-op cleanup ('grow-op clean-up calgary' 8 @57.5) is remediation work, out of scope unless Abhi says otherwise."
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "market": "calgary-cleaning",
+      "action": "created",
+      "page": "condo-storage-locker-cleanout-calgary.html",
+      "keyword": "condo storage locker cleanout Calgary (also parkade stall cleanout Calgary, condo locker junk removal, underground parking stall cleanup, apartment storage locker cleanout)",
+      "why_this_target": "First candidate from the data was 'garage cleaning company' (11 impr @21.2, plus 'garage cleaning companies' 5 @36.4 and single clicks on 'professional garage cleaners', 'garage cleaner', 'garage cleanout business'). Dropped it: services/cleaning.html already has 'Seven Questions to Ask Any Garage Cleaning Company' and 'Three Jobs People Call Garage Cleaning', and ranks @16.6 for 'garage cleaning services', so a new page would compete with it. The 'garage cleanup services' cluster (100 @39.3, 27 @35.7, 17 @25.6, 15 @18.0) also overlaps services/cleaning, whose title already says 'Cleanup Services'. Tier 1 and the Tier 2 communities are built (Elbow Park/Roxboro are on the Mount Royal page). Condo lockers and parkade stalls appear only in passing on 5 pages. They are part of the estate, downsizing, selling and tenant moments, and the building logistics fit the task's condo/strata angle. Underground-parking queries carry some impressions ('underground parking garage cleaning' 24 @32.7, 'underground garage cleaning' 7 @41.0), but those look commercial, so this page doesn't target them directly.",
+      "competitive_gap_found": "Google served a CAPTCHA (not bypassed); used Bing. 'condo storage locker cleanout calgary': every organic result is a junk hauler's self-storage-facility unit page (Clearout Crew, Junk Chuckers, Mighty Junk, T&C Hauling, Big Timber) plus storage-rental ads. None covers building lockers, elevator bookings, parkade ramp clearance, property-manager access, garbage-room rules or propane in parkades. Bing showed no People Also Ask for the target query. A related search showed PAA 'Can a propane cylinder be parked indoors?', which became an FAQ. The other FAQs come from the logistics questions this buyer has to answer before booking, not from a recycled set. 'garage cleaning company calgary' on Bing: map pack of maid/janitorial firms, Yelp, TaskRabbit, competitor homepages, and our services/cleaning and garage-cleaning-calgary pages.",
+      "word_count": 2795,
+      "image_honesty": "One existing image reused: images/vancouver-garage-cardboard-damp.jpg (+640 variant), an AI illustration already used on Vancouver pages, Britannia and the acreage page. Alt text starts with 'Illustration:'. The caption says it is an illustration, not a client's locker. No new images.",
+      "custom_elements": [
+        "Stall / locker / bike room table: what's usually in each, what the building cares about (stall bylaws, winter snowmelt, locker number matching the unit, shared bike room) and what the crew does in each",
+        "Copy-and-send message to the property manager: seven questions on elevator booking and deposit, allowed hours, loading spot, ramp clearance height, fob access, insurance certificate, board removal requests",
+        "'Why the truck stays outside' logistics section: ramp clearance bar, carry route from locker to loading bay, P3 vs walk-up comparison, Beltline/downtown loading-bay time limits",
+        "Locker contents to Calgary destination table: propane cylinder (Alberta guidance says store outdoors, never indoors; free fire-hall HHW drop-off under 30 lb), paint and HHW 20 L limit, bar fridge $17 refrigerant fee, electronics and tires free when separate, donation, set-aside box, $25 landfill load, Sundays closed",
+        "Remote-owner flow for executors and out-of-town families: manager's proof-of-authority step, video call from the open locker, set-aside box, photos and receipts",
+        "Dates table: possession day (which stall/locker transfers), board notice deadline, tenant move-in, estate/care timing, Saturday loads held to Monday"
+      ],
+      "data_brief": "28d (Nov 12 - Dec 9): 57 clicks, 5.26K impr, CTR 1.1%, avg pos 21.4 (12-11: 59 / 5.3K / 21.2). The compare period didn't apply via URL again, so this is read against the last three logs. Winning: 'garage cleaning services' 3 clicks 53 impr @16.6; 'garage cleaning calgary' 2 @1.2; 'garage cleaner' 1 @12.5; 'garage cleanout business' 1 @1.0; 'professional garage cleaners' 1 @1.0. Pages: services/cleaning 9 clicks 662 impr @21.9 (impr up from 648); homepage 5 clicks 615 @24.9; acreage Bearspaw/Springbank 1 click 22 @15.3; garage-junk-removal-cost 1 click 15 @8.7; Mount Royal 11 @8.5, Heritage Pointe 8 @8.6, Britannia 8 @11.4, oil stain 5 @3.2. Double down: 'floor cleaning calgary' 201 @13.7 (still rising), 'concrete garage cleaning' 76 @22.6, 'garage floor cleaning' 14 @8.6, 'wash garage floor' 18 @15.6; floor page 131 @19.8 (Sunday target). The 'garage cleanup services' cluster (~160 impr across 4 wordings, @18-39) still lands on the homepage (66 impr @33.8) and the spring page (103 @63.9). Commercial: 'parking garage cleaning services' 11 @4.1, 'power washing parking garages' 7 @4.3, 'parking lot pressure washing calgary' 27 @17.5, 'parkade pressure washing calgary' 27 @47.6. Dropped or flat: garage-decluttering-calgary 42 @23.5 (flat), tenant 12 @31.4, 'garage clean out' 46 @24.2 (from 27.5, slight gain), 'estate clearout cochrane' 12 @20.2.",
+      "indexed": 65,
+      "not_indexed": 83,
+      "gsc": "read-only: Performance (Queries, Pages, and a page breakdown filtered to queries containing 'clean up') and Indexing > Pages. Not-indexed reasons: Discovered - currently not indexed 58, Crawled - currently not indexed 18, Page with redirect 6, Alternate canonical 1 (unchanged since 12-10). URL lists not re-read this run.",
+      "indexing": "not requested (standing rule)",
+      "internal_links": "New page: 11 contextual internal links out in the body, plus 6 related cards and the footer. Links in: services/cleaning ('by Situation' card), tenant-garage-cleanout-calgary (condo lockers bullet), oil-stain-removal-garage-floor-calgary (condo parkades bullet), garage-cleanout-calgary (truck distance bullet), downsizing-garage-cleanout-calgary (condo row of the table), and index.html services list and footer list. Checked live: services/cleaning, tenant, oil stain and garage-cleanout-calgary all link to it. services/cleaning, tenant and oil stain get impressions in GSC. Live sitemap.xml lists the URL.",
+      "flags": [
+        "Confirm with Abhi before promoting: the page says we do condo locker and stall jobs with nobody on site; video-call from the open locker before moving anything; agree on the call where the set-aside box goes; send photos of the empty locker and swept stall with receipts; wash a stall only if the building confirms where the floor drain goes (otherwise dry oil treatment); will call the property manager directly if asked; stage the load at the locker to cut elevator trips. Also confirm the truck type and whether it fits typical parkade clearances.",
+        "Facts used without a primary-source fetch this run: 'Alberta propane safety tips say store cylinders outdoors, never indoors' comes from the Government of Alberta propane cylinder safety tips PDF (open.alberta.ca), quoted in search results. The PDF itself was not opened. Landfill and HHW figures ($25 under 250 kg, $17 refrigerant, 20 L per visit, cylinders under 30 lb, free tires/electronics when separate, closed Sundays) are reused from existing site pages, not re-checked today.",
+        "Hedged claims, not sourced: 'many condo bylaws limit what can sit in a stall', 'most buildings don't allow furniture, paint or electronics in the garbage room', 'many boards charge removal back', 'many managers want executor papers or a power of attorney before releasing a fob'. All are phrased as 'many' or 'usually', and the page tells readers to ask their manager.",
+        "Pricing: the page gives no locker prices and links to services/cleaning packages ($299/$399/$549). A locker job is smaller than any listed package, so this needs real pricing from Abhi (minimum charge for a locker plus stall?).",
+        "Commercial parkade / parking garage washing queries keep showing (about 70 impr in total at @4-48). Still waiting on Abhi to say whether GarageScape takes commercial work.",
+        "Homepage title/H1 test for the 'garage cleanup services' cluster still needs Abhi's call (carried from 12-11).",
+        "12-09 log entry for garage-cleanout-before-demolition-calgary.html is still missing (flagged 12-10).",
+        "Bing still shows services/cleaning's old 'Stage 4' snippet. That's Bing's cache; the live page was updated 12-11.",
+        "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+      ],
+      "next_targets": [
+        "1. Sunday 12-13: strengthen garage-floor-cleaning-calgary.html ('floor cleaning calgary' 201 @13.7, 'concrete garage cleaning' 76 @22.6, page 131 impr @19.8), and check it doesn't compete with garage-pressure-washing-calgary.",
+        "2. Homepage title/H1 test for the 'garage cleanup services' cluster: propose it to Abhi, don't ship it unasked.",
+        "3. Commercial parkade washing page, if Abhi confirms GarageScape does commercial work.",
+        "4. estate-cleanout-cochrane.html Sunday upgrade ('estate clearout cochrane' 12 @20.2).",
+        "5. Eagle Ridge as a section on the Pump Hill/Bayview page (Sunday).",
+        "Watch: condo-storage-locker-cleanout-calgary for 'storage locker' / 'parkade' queries over the next 2-3 weeks.",
+        "Parked: spring post-winter grit cleanout refresh early Feb 2027; fall winterizing Aug 2027."
+      ]
     }
   ]
 }
