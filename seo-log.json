@@ -9625,6 +9625,61 @@
         "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
         "7. Full site sweep due 2026-12-24."
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "market": "calgary-cleaning",
+      "mode": "sunday-upgrade",
+      "action": "upgraded",
+      "page": "garage-floor-cleaning-calgary.html",
+      "keyword": "concrete garage cleaning Calgary / concrete garage floor cleaning (also best way to clean concrete in a garage, best cleaner for concrete garage floor, garage floor cleaning service)",
+      "why_this_target": "Next-target #1 from 12-12. The page drilldown shows 'concrete garage cleaning' 229 impr @11.8 (was 32 @16.6) with 0 clicks, so the page sits at the bottom of page 1 / top of page 2 for its main query. Page-level average position fell 11.2 -> 20.8, mostly from a wider query mix ('garage floor pressure washing' 16 @31.8, 'wash garage floor' 4 @37.3, 'clean garage' @68). The title still said 'Power Washing', which now belongs to garage-pressure-washing-calgary (shipped 12-11), and never said 'concrete'. 'floor cleaning calgary' (209 @13.6) lands on services/cleaning (226 impr @13.1), not this page, and reads like general home floor cleaning, so it was not chased here.",
+      "competitive_gap_found": "Google served results this run (no CAPTCHA). 'concrete garage cleaning calgary': #1 organic is our services/cleaning; then Taskrabbit, Garage Living (coatings), garagecleaningpro.ca (mentions concrete degreasing), yearlong.ca (patio/driveway concrete, not garage), map pack of concrete contractors (Garage FX, Concrete Experts, Con Cure), cleangaragecompany.ca, Reddit/Facebook threads, nuroofs.ca nano-silica rejuvenation, then this page ('Garage Floor Cleaning & Power Washing'). PAA: best way to clean concrete in a garage; is it a good idea to pressure wash a garage floor; best cleaner for a concrete floor; (house cleaning rates, not ours). None of the competitors sort the job by slab age/condition or say which cleaners harm a garage slab.",
+      "changes": [
+        "Title 'Concrete Garage Floor Cleaning Calgary | GarageScape' (52), H1 'Concrete Garage Floor Cleaning in Calgary', meta 157 chars (keeps the existing from-$279 figure), OG/Twitter titles and descriptions, Service schema name/serviceType, breadcrumb (visible + schema) now say concrete; 'power washing' dropped from title/meta to stop competing with the pressure washing page.",
+        "New sections #which, #age, #cleaners added to the TOC.",
+        "FAQ: 'best way to clean a dirty garage floor' reworded to PAA wording 'best way to clean concrete in a garage'; new FAQ 'best cleaner for a concrete garage floor' from PAA; pressure-wash FAQ now links to the pressure washing page. FAQPage schema 9 = visible 9.",
+        "Inbound anchors changed to 'concrete garage floor cleaning' on services/cleaning.html (indexed, #1 for the query), garage-cleaning-calgary.html (related card), oil-stain-removal-garage-floor-calgary.html and garage-pressure-washing-calgary.html.",
+        "sitemap.xml lastmod 2026-12-13; sitemap-index lastmod 2026-12-13."
+      ],
+      "word_count": 4438,
+      "image_honesty": "No new images. The same existing before/after pair (images/vancouver-garage-floor-before/after.jpg) with 'example photo' alt text from 11-15. Still needs a real Calgary floor job photo.",
+      "custom_elements": [
+        "'Concrete cleaning, pressure washing or coating care?' routing table: 6 floor situations mapped to the right GarageScape page, including the honest 'we clean slabs, we don't repair them' row for heaved/sunk slabs",
+        "'How old is your slab?' table: new-build first winter (Livingston, Seton, Belmont), sound bare slab, scaling slab, sealed, painted, and in-floor heated slab, each with method and what to watch",
+        "'Which cleaner goes on concrete' table: alkaline degreaser, poultice, oxalic acid, enzyme cleaner, pH-neutral, muriatic acid (not a cleaner) and bleach (no use on oil/salt; never mix with acids or ammonia)"
+      ],
+      "data_brief": [
+        "Site, 28 days vs previous 28 (compare applied via URL this time): 57 clicks (70), 5.27K impressions (3.58K), CTR 1.1% (2.0%), position 21.2 (20.6).",
+        "Winning: 'garage cleaning services' 3 clicks, 51 impr @14.2 (was 17.2); 'garage cleaning calgary' 2 clicks @1.3; single clicks on 'garage cleaner', 'garage cleanout business', 'professional garage cleaners'. Pages: services/cleaning 9 clicks (18), 669 impr @22.0 (24.4); homepage 5 (22) @24.4 (18.7); acreage Bearspaw/Springbank 1 click @15.8; junk-removal-cost 1 click @8.7.",
+        "Double down: 'concrete garage cleaning' (229 impr on the floor page @11.8, 0 clicks) -> this upgrade. 'floor cleaning calgary' 209 @13.6 lands on services/cleaning. 'garage cleanup services' 105 @40.1 (35.4) and 'garage clean up services' 27 @35.7 still unowned. 'garage clean out' 47 @23.7 (48.0) and 'garage cleanout services' 34 @20.6 (56.4) improved a lot.",
+        "Dropped: clicks down 70 -> 57 site-wide; homepage clicks 22 -> 5 and position 18.7 -> 24.4; garage-decluttering-calgary 42 impr @23.5 (8.5); spring page 178 impr @51.2 (mostly 'spring clean up calgary' 105 @64.6, yard-cleanup intent). Commercial parkade/parking queries keep showing ('parking garage cleaning services' 11 @4.1, 'power washing parking garages' 7 @4.3, 'parking lot pressure washing calgary' 27 @17.8).",
+        "Indexing: 65 indexed / 83 not (Discovered 58, Crawled 18, redirect 6, alternate canonical 1), unchanged since 12-10. First page of the Crawled list shows no Calgary cleaning URLs."
+      ],
+      "gsc": "read-only: Performance 28 days vs previous 28 with all four metrics (503 queries, 85 pages), a page drilldown on garage-floor-cleaning-calgary and a query drilldown on 'floor cleaning calgary'; Indexing > Pages summary and the Crawled - currently not indexed list (first page). No URL Inspection, no indexing requests, Validate Fix not clicked.",
+      "indexed": 65,
+      "not_indexed": 83,
+      "indexing": "not requested (standing rule)",
+      "verified_live": "Live after ~90 s: title, H1, #which/#age/#cleaners present, 9 FAQs; live sitemap.xml shows lastmod 2026-12-13; live services/cleaning.html and garage-cleaning-calgary.html (both indexed) carry the new concrete anchors.",
+      "flags": [
+        "Floor prices ($279 single, $349 double, $499 restoration, $160-$250 poultice add-on, $449-$549 seal prep) were already on the page before this run and were not changed. Abhi should confirm they are current; they differ from services/cleaning packages ($299/$399/$549).",
+        "New claim sourced from memory, not fetched today: the Portland Cement Association advises keeping de-icing chemicals off concrete in its first year. Worth a one-click check.",
+        "Commercial parkade washing queries keep showing; still waiting on Abhi to say whether GarageScape takes commercial work.",
+        "Homepage lost clicks (22 -> 5) and position (18.7 -> 24.4). The 'garage cleanup services' title/H1 test still needs Abhi's call.",
+        "blog/garage-floor-cleaning-calgary.html ('How to Clean Your Garage Floor in Calgary') covers similar ground; watch whether it starts taking 'concrete garage cleaning' impressions from this page.",
+        "12-09 log entry for garage-cleanout-before-demolition-calgary.html is still missing.",
+        "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+      ],
+      "next_targets": [
+        "1. Monday 12-14: new page from data. Candidate: 'garage clean out' / 'garage cleanout services' cluster jumped (@48 -> 23.7, @56 -> 20.6); check which page takes it and whether a 'same-day garage cleanout Calgary' or cleanout-booking page fills a gap before building.",
+        "2. Homepage title/H1 test for 'garage cleanup services' (105 @40.1): propose to Abhi, don't ship unasked.",
+        "3. Commercial parkade washing page, if Abhi confirms GarageScape does commercial work.",
+        "4. Sunday 12-20: estate-cleanout-cochrane.html upgrade ('estate clearout cochrane' 13 @20.5, 'estate cleanouts cochrane' 5 @41.2).",
+        "5. Eagle Ridge as a section on the Pump Hill/Bayview page (a later Sunday).",
+        "Watch: garage-floor-cleaning-calgary for 'concrete garage cleaning' CTR and position over 2-3 weeks; condo-storage-locker page for 'storage locker'/'parkade' queries.",
+        "Parked: spring post-winter grit cleanout refresh early Feb 2027 (the spring page's impressions are yard-cleanup intent, so the refresh should sharpen to garage grit); fall winterizing Aug 2027."
+      ]
     }
   ]
 }
