@@ -9482,6 +9482,149 @@
         "Watch: condo-storage-locker-cleanout-calgary for 'storage locker' / 'parkade' queries over the next 2-3 weeks.",
         "Parked: spring post-winter grit cleanout refresh early Feb 2027; fall winterizing Aug 2027."
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "market": "vancouver",
+      "mode": "scheduled every-other-day run",
+      "action": "upgraded",
+      "page": "garage-services-vancouver.html",
+      "keyword": "garage cleanup services Vancouver / garage cleaning services Vancouver (also garage cleanout, garage clean out vancouver, garage cleaning service cost, underground stall cleaning)",
+      "community": "Metro Vancouver hub",
+      "market_decision": "Last run of this routine was calgary (12-10), so this run is vancouver.",
+      "path_taken": "UPGRADE, not a new page. 15 Vancouver URLs are still unindexed and the log rule from 12-08 says no new Vancouver neighbourhood pages until that clears. The data pointed at the hub.",
+      "gsc": "read-only: Performance 28 days vs previous 28 with all four metrics (500 of 501 queries, all 85 pages, drilldowns on garage-services-vancouver and garage-bike-storage-vancouver) and Indexing > Pages (summary, Crawled list first 10 of 18, Discovered list all 58). Property opened at /u/0/. No URL Inspection, no indexing requests, Validate Fix not clicked.",
+      "data_brief": [
+        "Site, 28 days vs previous 28: 57 clicks (71), 5.26K impressions (3.57K), CTR 1.1% (2.0%), position 21.4 (20.4).",
+        "What BC customers type: 'garage organization systems port moody' 60 impr @27.9, 'systems coquitlam' 53 @25.5, 'systems burnaby' 28 @41.8, 'systems richmond' 24 @8.8, 'systems surrey' 17 @13.9; 'underground garage cleaning vancouver' 25 @24.0; 'garage organization vancouver' 20 @14.7; 'garage clean out vancouver' 16 @18.3; 'garage cleanout vancouver' 11 @17.2; 'garage cabinets vancouver' 12 @34.1 (new); 'garage renovation vancouver' 9 @37.9. Site-wide generic terms with the most volume: 'garage cleaning services' 53 @16.6 with 3 clicks (top-clicking query on the site), 'garage cleanup services' 100 @39.3, 'garage cleanout services' 33 @20.8.",
+        "Working: garage-services-vancouver 8 clicks (6), 402 impr, @32.1 from 36.8, the top-clicking Vancouver page. garage-organization-vancouver 6 clicks (0), 424 impr @26.3 after the 12-08 upgrade. garage-bike-storage 3 clicks, 177 impr (49). garage-floor-cleaning-vancouver 309 impr (93), 2 clicks. Coquitlam 2 clicks; North Vancouver, earthquake, EV charger, Surrey and mould pages 1 click each.",
+        "Doubled down on: the hub. Its drilldown shows 81 queries, nearly all residential cleanup, cleaning and cleanout wording ('garage cleanup services' 40 @56.3, 'garage cleaning services' 20 @20.8, 'garage cleanout vancouver' 5 @6.2, 'garage clean out vancouver' 5 @11.0, 'garage cleaning and organizing' 4 @8.0) plus parkade terms we do not serve. The page had no section that used those words, no price table and no answer for stall owners. garage-cleaning-vancouver and garage-cleanout-vancouver are both Crawled, not indexed, so the hub is the page Google serves for them.",
+        "Dropped: 'systems burnaby' @41.8 from 11.8, 'systems new westminster' @36.5 from 5.3, 'systems port moody' @27.9 from 6.1 (previous readings were on 7 to 15 impressions). anmore-belcarra @26.3 from 15.2 on 81 impr. new-westminster page 2 impr from 39. Frozen pages: homepage 5 clicks from 22 (@24.9 from 18.3); services/cleaning 9 from 18; canmore 0 from 4 (@12.4 from 8.5); okotoks 0 from 1 (@9.9 from 8.1).",
+        "'garage organization systems near me' 185 impr @27.3 (151 @27.8 on 12-08): flat, first read after the 12-08 upgrade. Second read is due next Vancouver run before touching the H1."
+      ],
+      "why_this_target": "Top-clicking Vancouver page, 402 impressions stuck at 32, and its queries are cleanup, cleaning and cleanout phrases the page never used. Carried as the next Vancouver build since 12-08. An e-bike storage page was considered and dropped: garage-bike-storage-vancouver already has an e-bike section, FAQ and title.",
+      "competitive_gap_found": "WebSearch 'garage cleanup services Vancouver BC': 1-800-GOT-JUNK, LoadUp (states organizing is not part of its service), Two Small Men, HomeStars junk lists, a Victoria-only garage company. All haulers; none sort with the owner, wash the slab or put storage back. 'garage cleaning service cost Vancouver' returned only US averages (HomeGuide, Angi, HomeServe); nobody publishes BC garage prices. Gap filled: a plain table mapping what people ask for to the service and its starting price, a five-step job order, and a strata and underground stall section.",
+      "research": "3 searches before writing, 4 for rank checks (7 of 8). Prices, labour rate, disposal routing, Zero Waste Centre address and strata and fire code statements were all taken from existing GarageScape pages (cleanout, cleaning, Burnaby organization, the hub's own FAQ). No new price or service was introduced.",
+      "what_changed": [
+        "Title: 'Garage Services Vancouver BC | Cleaning & Organization' to 'Garage Cleanup & Cleaning Services Vancouver | GarageScape' (58 chars). URL and canonical unchanged.",
+        "H1: 'Garage Cleanup, Cleaning & Organizing Services in Vancouver'.",
+        "Meta description, og and twitter text rewritten with the from-$349 price.",
+        "og:image and twitter:image repointed from hero-garage-decluttering.jpg (generic Calgary photo) to vancouver-garage-cleaning-hero.jpg.",
+        "New section #which: service-chooser table with 7 rows and starting prices, hauler comparison, cost paragraph.",
+        "New section #process: five-step job order.",
+        "New section #strata: underground stalls, strata garages, townhouse tandems; says plainly we do not clean whole parkades.",
+        "3 new FAQs (cost, cleanup vs cleanout vs cleaning, assigned stalls) in the page and in FAQPage JSON-LD.",
+        "Section nav gained 3 links."
+      ],
+      "word_count": 4292,
+      "word_count_before": 2890,
+      "images_used": [
+        "vancouver-garage-cleaning-hero (hero, existing)",
+        "vancouver-garage-cardboard-damp (new, #which)",
+        "vancouver-garage-efflorescence-before / -after (new pair, #process)",
+        "vancouver-garage-labelled-bins (new, #process)",
+        "vancouver-tandem-garage-before / -after (new pair, #strata)",
+        "existing gallery pairs kept: double-garage, garage-floor, lane-garage, garage-parking"
+      ],
+      "image_honesty": "New single figures are captioned as example photos. All six new files were opened and the alt text corrected to what the photos show.",
+      "internal_links": "New body links from the hub to garage-cleanout-vancouver, garage-decluttering-vancouver, garage-cleaning-vancouver, garage-organization-burnaby (all Crawled, not indexed), garage-storage-solutions-vancouver (Discovered), plus junk removal, floor cleaning and organization. Inbound: index.html (frozen, indexed) links to the hub five times; every Vancouver page checked links to it.",
+      "sitemap": "sitemap-vancouver.xml lastmod for the hub set to 2026-12-12; sitemap-index.xml Vancouver lastmod bumped. URL present exactly once. No duplicate or missing URLs across sitemap.xml and sitemap-vancouver.xml.",
+      "deploy": "Commits 51738db, a041560, 0544eb8 pushed to main. Live page 200, all 13 new image URLs (full and -640) 200, both sitemaps 200, homepage 200, robots.txt 200. New sections checked visually on the live page.",
+      "indexing": "not requested (standing rule)",
+      "indexed_counts": {
+        "indexed": 65,
+        "not_indexed": 83,
+        "discovered": 58,
+        "crawled": 18,
+        "redirect": 6,
+        "alternate_canonical": 1,
+        "note": "Identical to 12-08 and 12-10. The report chart ends 11/29, so Google has not refreshed it."
+      },
+      "backlog_status": {
+        "vancouver_discovered": [
+          "garage-cleaning-burnaby",
+          "garage-cleaning-new-westminster",
+          "garage-cleaning-richmond",
+          "garage-cleaning-surrey",
+          "garage-cleaning-west-vancouver",
+          "garage-organization-langley",
+          "garage-organization-point-grey",
+          "garage-organization-port-moody",
+          "garage-organization-shaughnessy",
+          "garage-storage-solutions-vancouver"
+        ],
+        "vancouver_crawled_seen": [
+          "garage-decluttering-vancouver (Sep 23)",
+          "garage-cleanout-vancouver (Sep 22)",
+          "garage-cleaning-north-vancouver (Sep 22)",
+          "garage-organization-burnaby (Sep 3)"
+        ],
+        "vancouver_backlog_remaining": 15,
+        "marked_indexed": [],
+        "note": "Same URLs as 12-08. garage-cleaning-vancouver assumed still Crawled (only the first 10 of 18 were read). garage-storage-contractors-vancouver and garage-cabinets-vancouver are in neither list and have no Performance row yet.",
+        "links_added_for_stuck_pages": "Five stuck pages now have body links from the hub's new table and captions."
+      },
+      "page_backfilled": "garage-decluttering-vancouver.html (Crawled, not indexed since Sep 23; 5 body images). No Vancouver page is image-less or has a broken og:image, so the stuck page got one more: the gear wall photo after the gear-sorting list, captioned as an example. Title, URL and canonical untouched. Commit a041560.",
+      "rankings": {
+        "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+        "garage organization vancouver": "not visible (BBB, HAVAN Garage Living, Mr. Handyman WA, Handyman Connection, HomeStars Garage Guru, Houzz, netlify site, Best Buy, Home Depot, California Closets, garageliving.com). FLAT vs 12-08. GSC 20 impr @14.7.",
+        "garage cleaning vancouver": "not visible (Thumbtack WA, resetgarage Google Site, HomeStars, Enviro-Master, 1-800-GOT-JUNK, SERVPRO). FLAT vs 12-08.",
+        "garage bike storage vancouver": "ROTATING. Not visible in the tool (TransLink, UBC, MEC, Sentinel, Public Storage). GSC: page 177 impr @15.1 (10.8 on 49 impr), 3 clicks.",
+        "garage cleaning services vancouver": "BASELINE for today's upgrade: not visible in the tool (Thumbtack WA, resetgarage, HomeStars, Bark, 1-800-GOT-JUNK, Enviro-Master, COIT). GSC baseline for the hub: 402 impr @32.1, 8 clicks; 'garage cleaning services' 20 @20.8 and 'garage cleanup services' 40 @56.3 on this page."
+      },
+      "technical": "JSON-LD on the hub parses (3 blocks). One H1. 15 images, 15 unique alts. Every internal .html link on the hub resolves to a file. Full site sweep not run (last noted due 12-24).",
+      "consolidation_candidates": [
+        {
+          "pages": "garage-organization-burnaby",
+          "status": "DECISION FOR ABHI, overdue since 12-01",
+          "recommendation": "Crawled Sep 3 and rejected; 'garage organization systems burnaby' now @41.8. Merge into garage-storage-solutions-burnaby (indexed, @10.2) with a 301. Not done here because it removes a URL."
+        },
+        {
+          "pages": "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Discovered and never crawled since Aug 1. Fold into garage-cleaning-vancouver as city sections and 301, or rewrite Surrey and Richmond around a distinct problem. Needs Abhi's call."
+        },
+        {
+          "pages": "garage-decluttering-vancouver, garage-cleanout-vancouver, garage-cleaning-vancouver, garage-cleaning-north-vancouver",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Crawled Aug to Sep and rejected. The hub now covers their head terms and links to each. If the hub climbs and these stay rejected through January, 301 cleanout and decluttering into the hub's sections."
+        },
+        {
+          "pages": "garage-storage-solutions-vancouver",
+          "status": "consolidation-candidate, carried",
+          "recommendation": "Still Discovered. Retitle to 'Garage Storage Vancouver | Shelving, Racks & Costs' and lead with the budget table on the next Vancouver run if unchanged."
+        },
+        {
+          "pages": "garage-organization-port-moody, -langley, -point-grey, -shaughnessy",
+          "status": "consolidation-candidate from 12-15 for Port Moody",
+          "recommendation": "Discovered. Port Moody's query (60 impr @27.9) is being served by another page, probably anmore-belcarra (81 impr @26.3). Consider folding Port Moody into anmore-belcarra as a tri-cities page."
+        }
+      ],
+      "images_needed": [
+        "REAL photo: an assigned stall in an underground parkade with a storage locker, before and after",
+        "REAL photo: a crew sorting garage contents into four groups on a Vancouver driveway or lane",
+        "REAL photo: a truck being unloaded at a depot or the Zero Waste Centre",
+        "REAL photo: a townhouse tandem in Burnaby or Coquitlam with two cars parked nose to tail after the job"
+      ],
+      "flags": [
+        "Title changed on garage-services-vancouver.html (non-frozen, explicit target). It ranked 'garage cleanout vancouver' @6.2, 'garage clean out vancouver' @11.0, 'garage cleaning and organizing' @8.0 and 'garage decluttering service' @3.3 under the old title. Read those four on the next Vancouver run; revert the title if two reads are worse.",
+        "STALE FACT to verify: garage-cleanout-vancouver.html lists yard trimmings and clean wood at $124 a tonne. A Metro Vancouver notice found in search says $139 from July 1, 2026, with garbage under 1 tonne at $182 a tonne. Not verified against the PDF and not edited today; the hub deliberately quotes no per-tonne rate.",
+        "CONFIRM WITH ABHI: the hub now states the job order (quote, sort with you, haul, clean, put back) and that we read strata bylaws before planning. Both restate claims already on the cleanout, decluttering and Burnaby pages.",
+        "Parkade queries (underground garage cleaning vancouver 25 @24, parking garage cleaning 31 @73.7) are commercial. The page now tells building managers we are the wrong call, so those impressions should not be chased.",
+        "Indexing report unchanged for three reads; its chart ends 11/29.",
+        "Frozen pages keep losing clicks: homepage 22 to 5, services/cleaning 18 to 9, Canmore 4 to 0.",
+        "garage-organization-burnaby merge decision is overdue."
+      ],
+      "next_targets": [
+        "1. Next Calgary (12-14): add images to frozen garage-organization-canmore (0 clicks from 4, broken og:image, no body images) and garage-storage-solutions-calgary; images only. Then upgrade garage-organization-calgary.html for 'garage organization systems near me' (185 impr @27.3) and 'garage storage calgary' (59 @27.2).",
+        "2. Next Vancouver (12-16): read the hub's four top queries and 'garage cleaning services' / 'garage cleanup services' against today's baseline. Second read of 'garage organization systems near me' on garage-organization-vancouver.",
+        "3. Next Vancouver build: garage-floor-cleaning-vancouver upgrade (309 impr from 93, @29.3, 2 clicks) for 'concrete garage cleaning' 76 @22.6, 'garage floor pressure washing' 28 @28.6, 'wash garage floor' 18 @15.6. Then anmore-belcarra (81 impr @26.3).",
+        "4. Verify and update the 2026 disposal rates on garage-cleanout-vancouver.html.",
+        "5. 'garage renovation vancouver' (9 impr @37.9) and 'garage cabinets vancouver' (12 @34.1): no action until the cabinets page (11-28) gets a Performance row.",
+        "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
+        "7. Full site sweep due 2026-12-24."
+      ]
     }
   ]
 }
