@@ -9680,6 +9680,46 @@
         "Watch: garage-floor-cleaning-calgary for 'concrete garage cleaning' CTR and position over 2-3 weeks; condo-storage-locker page for 'storage locker'/'parkade' queries.",
         "Parked: spring post-winter grit cleanout refresh early Feb 2027 (the spring page's impressions are yard-cleanup intent, so the refresh should sharpen to garage grit); fall winterizing Aug 2027."
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "market": "calgary-cleaning",
+      "mode": "new-page-day",
+      "action": "no page shipped (report only)",
+      "page": null,
+      "keyword": null,
+      "why_this_target": "No target passed the bar. Every in-scope buying query at positions 5-30 already has a page: the 'garage clean out' / 'garage cleanout services' / 'garage cleanup services' cluster (47 @23.7, 35 @20.3, 102 @40.9, 33 @35.8, 18 @17.2) lands on the homepage (cleanout 79 impr @23.8, 'up serv*' 81 @24.0), and garage-cleanout-calgary.html and garage-cleaning-calgary.html already target it but sit in 'Discovered - currently not indexed'. A new page would compete with them. Tiers 1-2 are built. The next Tier 3 window (spring grit refresh) opens in February. The only unowned cluster with impressions is commercial parking lots and parkades, still waiting on Abhi. Candidates tested and dropped: aging-in-place cleanout for seniors (Bing ranks our downsizing page #1 for 'garage cleanout for seniors calgary' because its title says Seniors), realtor-facing cleanout (the selling page already has a 'For Listing Agents' section), garage junk removal (0-1 impressions per query in 90 days), post-chinook wash (the pressure washing page already has the chinook go/no-go table).",
+      "competitive_gap_found": "Google served a CAPTCHA (not bypassed). Bing 'garage cleanout for seniors calgary': GOT-JUNK and Junk King ads; organic #1 is our downsizing page, then cluttercleargarage.ca and freshstartpropertyservices.ca (neither mentions seniors).",
+      "word_count": 0,
+      "image_honesty": "n/a, no page built",
+      "custom_elements": [],
+      "data_brief": [
+        "Site, 28 days vs previous 28: 57 clicks (69), 5.34K impressions (3.6K), CTR 1.1% (1.9%), position 21.2 (20.6). Flat against the 12-13 run.",
+        "Winning: 'garage cleaning services' 3 clicks, 52 impr @13.9 (17.1); 'garage cleaning calgary' 2 clicks @1.3; single clicks on 'garage cleaner' @12.5, 'garage cleanout business' @1.0, 'professional garage cleaners' @1.0. Pages: services/cleaning 9 clicks (17), 669 impr @21.8 (25.0); homepage 4 clicks (22), 627 @24.6 (18.4); floor page 1 click, 140 @21.2; junk-removal-cost 1 click @8.3; acreage 1 click @16.4.",
+        "Gaining: 'garage clean out' 47 @23.7 (48.0), 'garage cleanout services' 35 @20.3 (56.4), 'garage clean up' 18 @17.2 (50), 'garage clean out services' 11 @24.7 (71), 'garage clear out service' 7 @20.9 (74.1), 'floor cleaning calgary' 213 @13.6 (17.8). All of these land on the homepage or services/cleaning, not on the dedicated Calgary pages.",
+        "Dropped: homepage clicks 22 -> 4, position 18.4 -> 24.6; hoarding page 20 -> 2 impressions; estate page 10 -> 0; selling page 5 -> 0; garage-decluttering-calgary @8.6 -> 23.2; 'concrete garage cleaning' 67 @21.4 (was 229 @11.8 on the floor page drilldown last run, 1 day after the upgrade, so too early to read).",
+        "Indexing: 65 indexed / 83 not (Discovered 58, Crawled 18, redirect 6, canonical 1), unchanged since 12-10. Calgary cleaning URLs in Discovered - currently not indexed: garage-cleanout-calgary, garage-cleaning-calgary, same-day, downsizing, possession-day, separation, mouse-droppings, cleanout-bin, Canmore, Elbow Valley, Lakeview, estate-cleanout-cochrane, decluttering Airdrie and Chestermere. Crawled list has no Calgary cleaning URLs."
+      ],
+      "gsc": "read-only: Performance 28 days vs previous with all four metrics (queries, pages), query filters *cleanout and *up serv by page, page filter *cochrane, 90-day *junk; Indexing > Pages summary, Crawled and Discovered lists. No URL Inspection, no indexing requests, Validate Fix not clicked.",
+      "indexed": 65,
+      "not_indexed": 83,
+      "indexing": "not requested (standing rule)",
+      "flags": [
+        "Both Calgary hub pages (garage-cleanout-calgary, garage-cleaning-calgary) are Discovered - currently not indexed, so the homepage is the page Google serves for cleanout and cleanup queries. Adding more Calgary cleaning pages adds to a queue Google isn't crawling. Abhi's call: pause new pages for a while, consolidate thin ones, or keep going.",
+        "Homepage lost clicks (22 -> 4) and position (18.4 -> 24.6) while gaining cleanout/cleanup impressions. Its title is 'Garage Decluttering Calgary...'. The title/H1 test for cleanout/cleanup wording still needs Abhi's call.",
+        "Commercial parkade/parking lot washing queries keep showing (parking lot pressure washing calgary 26 @17.7, parking garage cleaning services 11 @4.1, power washing parking garages 7 @4.3). Still waiting on Abhi to say whether GarageScape takes commercial work.",
+        "Google search served a CAPTCHA again; Bing used.",
+        "Carried over: floor-page prices need confirming; PCA first-year de-icer claim needs a check; 12-09 log entry for before-demolition page still missing.",
+        "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+      ],
+      "next_targets": [
+        "1. Abhi decision on the crawl backlog (see flags). If new pages continue: commercial parkade/parking lot washing page, only once Abhi confirms GarageScape does commercial work.",
+        "2. Homepage title/H1 test for 'garage cleanout / cleanup services' (homepage takes 79 + 81 impressions @24 for these): propose to Abhi, don't ship unasked.",
+        "3. Sunday 12-20: strengthen garage-cleanout-calgary.html (Discovered, never crawled) so it is the clear cleanout hub: 'garage clean out' / 'garage cleanout services' wording in title and H2s, stronger anchors from indexed pages. Or estate-cleanout-cochrane.html ('estate clearout cochrane' 13 @20.5), also Discovered.",
+        "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
+        "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup page in April 2027 (no page on the site mentions garage sales); fall winterizing Aug 2027."
+      ]
     }
   ]
 }
