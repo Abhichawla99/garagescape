@@ -9926,6 +9926,111 @@
     "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Wednesday",
+   "market": "vancouver",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-floor-cleaning-vancouver.html",
+   "keyword": "concrete garage floor cleaning / garage floor pressure washing Vancouver (also wash garage floor, floor cleaning vancouver, underground stall floor cleaning)",
+   "community": "City of Vancouver and Metro Vancouver; pre-1960 lane garage slabs (Grandview-Woodland, Kitsilano named), strata stalls and townhouse tandems",
+   "market_decision": "Last run of this routine was 2026-12-14 calgary. calgary-cleaning entries belong to the other task. Flipped to VANCOUVER.",
+   "path_taken": "UPGRADE, not a new page. Indexing is still 63 / 94 and the 12-12 rule stands: no new Vancouver pages until the Discovered backlog starts clearing. This page was next_targets #3 from 12-12 and the data still points at it.",
+   "gsc": "read-only at /u/0/: Performance 28 days vs previous 28 with all four metrics (500 of 520 queries, all 89 pages), page drilldowns (top 10 queries each) for garage-floor-cleaning-vancouver, garage-services-vancouver and garage-organization-vancouver; Indexing > Pages summary. Counts are identical to the 12-14 full read, so the Crawled and Discovered lists were not re-read. No URL Inspection, no indexing requests, Validate Fix not clicked.",
+   "data_brief": [
+    "Site, 28 days vs previous 28: 51 clicks (71), 5.26K impressions (3.92K), CTR 1.0% (1.8%), position 21.4 (20.6).",
+    "What BC customers type: 'garage organization systems port moody' 64 impr @26.5, 'systems coquitlam' 56 @25.9, 'systems burnaby' 29 @40.1, 'systems richmond' 27 @8.8, 'underground garage cleaning vancouver' 25 @24.0, 'garage organization vancouver' 20 @14.0 (18.9), 'garage clean out vancouver' 20 @16.4 (9.0 on 7 impr), 'floor cleaning vancouver' 19 @24.8 (30.6), 'systems vancouver' 16 @35.6, 'systems maple ridge' 15 @7.8 (new), 'garage cabinets vancouver' 12 @32.8. Generic floor wording: 'concrete garage cleaning' 65 @22.4 (17.4), 'garage floor pressure washing' 30 @30.5 (35), 'wash garage floor' 19 @18.1 (10.1), 'garage floor cleaning' 14 @8.6 (17.5).",
+    "Working: garage-services-vancouver 7 clicks (3), 389 impr @35.6 (35.9). garage-organization-vancouver 6 clicks (0), 436 impr (120) @24.4. garage-bike-storage 3 clicks, 177 impr (75) @14.8. garage-floor-cleaning-vancouver 2 clicks (0), 329 impr (141) @27.5 (27.1). Coquitlam 2 clicks, 93 impr. EV charger page 2 clicks @8.3. North Vancouver 1 click, 75 impr @11.2. garage-organization-maple-ridge has its first row: 18 impr @9.7.",
+    "Doubled down on: garage-floor-cleaning-vancouver. Its drilldown: 'concrete garage cleaning' 28 impr @34.5 (18.9), 'floor cleaning vancouver' 19 @24.8, 'underground parking garage cleaning' 19 @20, 'underground garage cleaning vancouver' 18 @35.9, 'garage floor pressure washing' 16 @29.5, 'wash garage floor' 15 @12.9, 'garage cleaning services' 12 @11.4 (24.3). The page had no heading that said concrete, pressure washing or wash, no how-to and no stall section.",
+    "Dropped: 'garage organization systems near me' 205 impr @26.4 (15.8 on 62), 150 of them on garage-organization-vancouver @29.6: second read after the 12-08 upgrade, still flat at 27 to 30. Hub: 'garage cleanup services' @67.2 (44.7), 'garage cleaning services' @32.8 (15.5) on that page while the floor page took the same query to 11.4. anmore-belcarra @25.6 (13.5) on 86 impr. new-westminster 1 impr (24). laneway-clearing @33.7 (8 on 1 impr). Frozen: homepage 7 clicks (20), @24.7 (18.8); services/cleaning 6 (19), @21.5 (25.2, better); Canmore 0 (3), @13.3 (8.4), fourth worse read; Okotoks decluttering 0 (1), @10.6 (8.6).",
+    "Indexing: 63 indexed / 94 not (Discovered 64, Crawled 23, redirect 6, alternate canonical 1). Unchanged since 12-14."
+   ],
+   "why_this_target": "329 impressions (141 before) stuck at 27.5 with 2 clicks, indexed, not frozen, and every one of its top queries uses words the page never put in a heading. Carried as the next Vancouver build since 12-12.",
+   "competitive_gap_found": "WebSearch 'garage floor pressure washing Vancouver BC residential concrete garage cleaning': Shack Shine, Men in Kilts, BBB and RenoQuotes directories, Enviro-Master (commercial), EcoBC (strata parkades). No residential garage floor price for Vancouver anywhere, nobody says how pressure is chosen for an old slab, nobody gives a how-to that mentions the storm sewer rule. The page now has all three.",
+   "research": [
+    "3 research searches, 4 rank-check searches (7 of 8).",
+    "City of Vancouver Sewer and Watercourse By-law 8093: a City guide quotes s.3.2(1) prohibiting discharge of contaminated water to a storm sewer. The page paraphrases it and names the bylaw. The $10,000 fine figure came from an older guide and was NOT used.",
+    "DIY numbers are attributed on the page: All Garage Floors (3,000 PSI and 3 GPM for bare concrete; 25 or 40 degree tip at 12 to 18 inches) and Bob Vila (stay at or under 3,000 PSI). No machine spec was claimed for GarageScape.",
+    "Prices, slab ages, wet-season months, process steps and the parkade referral statement are reused from the page itself and the hub. No new price or service."
+   ],
+   "what_changed": [
+    "Title: 'Garage Floor Cleaning Vancouver | Oil Stain Removal' to 'Garage Floor Cleaning Vancouver | Concrete Pressure Washing' (59). og and twitter titles match. H1, URL, canonical unchanged.",
+    "Meta description rewritten with concrete and pressure washing wording and the $349 price (161).",
+    "New H2 #pressure-washing 'Concrete Garage Floor Pressure Washing in Vancouver' with two H3s (how much pressure an old slab can take; what pressure washing will not fix) and one figure.",
+    "New H2 #wash 'How to Wash a Garage Floor Yourself': seven ordered steps and when to call.",
+    "New H2 #strata 'Underground Stalls, Strata Garages and Parkades': what we clean, and that whole parkades are referred out.",
+    "New figure in #slab (cardboard on a damp slab).",
+    "3 new FAQs (is pressure washing enough, pressure washing cost, best way to wash it myself), visible and in FAQPage JSON-LD (now 12).",
+    "TOC gained three entries. New sections have no em dashes; the 28 in the older copy were left."
+   ],
+   "word_count": "about 4,430 words in the body (was about 3,190)",
+   "images_used": [
+    "vancouver-garage-floor-before / -after (hero pair, existing)",
+    "vancouver-garage-wall-floor-before / -after (existing)",
+    "vancouver-garage-efflorescence-before / -after (existing)",
+    "vancouver-garage-cleaning-hero (NEW on this page, #pressure-washing)",
+    "vancouver-garage-cardboard-damp (NEW on this page, #slab)"
+   ],
+   "image_honesty": "Both new figures are captioned as example photos, not a client's garage. Both files were opened and the alt text written from what they show. srcset used, both have -640 variants. 8 images, 8 distinct alts.",
+   "internal_links": "New body links to mould-in-garage-vancouver and garage-services-vancouver#strata. Page already links to the homepage (FROZEN), the hub, garage-cleaning-vancouver, cleanout, decluttering, organization and storage pages. Inbound: garage-services-vancouver (indexed, 6 links) and garage-cleaning-vancouver (2). No frozen page was edited.",
+   "sitemap": "sitemap-vancouver.xml lastmod for the page 2026-08-01 to 2026-12-16 (one entry); sitemap-index.xml Vancouver lastmod bumped to 2026-12-16.",
+   "deploy": "Commit 0639bc9 pushed to main. Live page 200 with the new title and all three new sections; 5 image URLs checked 200 (hero, hero-640, cardboard, cardboard-640, floor-after); sitemap-vancouver.xml, sitemap-index.xml, robots.txt and homepage 200. #pressure-washing checked visually on the live page.",
+   "indexing": "not requested (standing rule)",
+   "indexed": 63,
+   "not_indexed": 94,
+   "indexed_counts": {
+    "indexed": 63,
+    "not_indexed": 94,
+    "discovered": 64,
+    "crawled": 23,
+    "redirect": 6,
+    "alternate_canonical": 1
+   },
+   "backlog_status": {
+    "change": "none: counts identical to 12-14",
+    "marked_indexed": [
+     "garage-organization-maple-ridge (first Performance row, 18 impr @9.7; it was never on the Vancouver stuck lists)"
+    ],
+    "vancouver_backlog_remaining": 15,
+    "note": "Vancouver Discovered and Crawled lists carried from 12-12 unchanged. garage-organization-new-westminster fell to 1 impression (24); watch it. garage-storage-contractors-vancouver and garage-cabinets-vancouver still have no Performance row.",
+    "links_added_for_stuck_pages": "none new today; the floor page already links to five of the stuck cleaning pages."
+   },
+   "page_backfilled": "garage-cleaning-vancouver.html (Crawled, not indexed). No Vancouver page is image-less or has a missing og:image file, so the fix was its social image: og:image and twitter:image pointed at garage-cleaning-before-after.jpg, a generic Calgary-set photo, now vancouver-garage-cleaning-hero.jpg. Title, URL, canonical untouched. Also still on generic Calgary social images: garage-cleanout-vancouver (before-after-2.jpg), garage-decluttering-vancouver (before-after-1.jpg), garage-storage-solutions-vancouver (custom-shelving-installation.jpg).",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization vancouver": "not visible (BBB, HAVAN Garage Living, Handyman Connection, Mr. Handyman WA, HomeStars Garage Guru, Houzz, Best Buy, Home Depot, California Closets, garageliving.com). FLAT vs 12-12. GSC 20 impr @14.0 (18.9).",
+    "garage cleaning vancouver": "not visible (Thumbtack WA, resetgarage, HomeStars, 1-800-GOT-JUNK, Enviro-Master, Bark, SERVPRO, COIT). FLAT vs 12-12.",
+    "ev charger garage organization vancouver": "ROTATING. Not visible in the tool (CBC, NRCan, BC Hydro, Metro Vancouver PDFs, HAVAN). GSC: page 35 impr @8.3 (7.5), 2 clicks.",
+    "garage floor pressure washing vancouver": "BASELINE for today's upgrade: not visible in the tool (Shack Shine, Enviro-Master, RenoQuotes, BBB, EcoBC, Men in Kilts, Bark). GSC baseline for the page: 329 impr @27.5, 2 clicks; 'concrete garage cleaning' 28 @34.5, 'garage floor pressure washing' 16 @29.5, 'wash garage floor' 15 @12.9, 'floor cleaning vancouver' 19 @24.8."
+   },
+   "technical": "Changed files: one H1 each, all JSON-LD parses, no broken internal links or anchors, every image path on disk. Floor page URL appears once in sitemap-vancouver.xml. Full site sweep still due 2026-12-24.",
+   "consolidation_candidates": "Unchanged from 12-12 (Vancouver) and 12-14 (Calgary); all still need Abhi's call. Oldest: garage-organization-burnaby merge into garage-storage-solutions-burnaby, overdue since 12-01.",
+   "images_needed": [
+    "REAL photo: a rotating surface cleaner working across a garage slab, half the floor done",
+    "REAL photo: a poultice on an oil stain, before scraping and after",
+    "REAL photo: an assigned stall in an underground parkade, floor before and after",
+    "REAL photo: a pre-1960 slab with exposed aggregate next to a test patch"
+   ],
+   "flags": [
+    "Title changed on garage-floor-cleaning-vancouver (non-frozen, explicit target). Old title: 'Garage Floor Cleaning Vancouver | Oil Stain Removal'. It held 'wash garage floor' @12.9, 'garage cleaning services' @11.4 and 'garage floor cleaning' (site-wide 8.6) under the old title. Revert if two reads are worse.",
+    "Hub title flag from 12-12, first read: on garage-services-vancouver 'garage cleaning services' went 15.5 to 32.8 and 'garage cleanup services' 44.7 to 67.2 while clicks rose 3 to 7. Only the top 10 queries were read, so 'garage cleanout vancouver' and 'garage clean out vancouver' on the hub were not seen (site-wide 16.7 and 16.4). One read; do not revert yet, read all four on 12-20.",
+    "'garage organization systems near me' is flat at 26 to 30 after two reads on garage-organization-vancouver and 205 impressions with 0 clicks. The 12-14 Calgary upgrade targets the same query; wait for its first read before touching the Vancouver H1.",
+    "CONFIRM WITH ABHI: the new #strata section says we read the strata's bylaws before planning a stall job and extract oily wash water at the stall. Both restate claims already on the hub and this page.",
+    "Frozen pages keep sliding: homepage 20 to 7 clicks, Canmore 3 to 0 and 8.4 to 13.3 (fourth worse read), Okotoks decluttering 8.6 to 10.6. Canmore still has no body images and a broken og:image (calgary-garage-organization.jpg does not exist). The 12-14 question stands: may the backfill add images to frozen pages?",
+    "Indexing 63 / 94, no movement. Abhi's decision on consolidation is still the blocker for new pages in both markets.",
+    "Still open from 12-12: 2026 Metro Vancouver disposal rates on garage-cleanout-vancouver.html not verified."
+   ],
+   "next_targets": [
+    "1. Next Calgary (12-18): first read of garage-organization-calgary after the 12-14 title change; Okotoks decluttering check per the 12-10 flag. Upgrade or consolidation only, no new Calgary pages.",
+    "2. Next Vancouver (12-20): read today's baseline on the floor page; read the hub's four flagged queries in full; third read of 'systems near me'.",
+    "3. Next Vancouver build: garage-organization-anmore-belcarra upgrade as a tri-cities page (86 impr @25.6; 'systems port moody' 64 @26.5 and 'systems coquitlam' 56 @25.9 have no indexed page that answers them; Port Moody page is still Discovered). Alternative: retitle garage-storage-solutions-vancouver ('garage storage vancouver' 10 @33.8).",
+    "4. Repoint the generic Calgary social images on garage-cleanout-vancouver, garage-decluttering-vancouver and garage-storage-solutions-vancouver (one per run as the backfill).",
+    "5. Verify and update the 2026 disposal rates on garage-cleanout-vancouver.html.",
+    "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
+    "7. Full site sweep due 2026-12-24."
+   ]
   }
  ]
 }
