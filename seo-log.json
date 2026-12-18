@@ -10031,6 +10031,39 @@
     "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
     "7. Full site sweep due 2026-12-24."
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Friday",
+   "market": "calgary-cleaning",
+   "mode": "new-page-day",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "Claude in Chrome was not connected this run (two tries, extension not signed in or not reconnected), so Search Console could not be read and no SERP or People Also Ask check was possible. Without fresh data, the 12-16 conclusion stands: every in-scope Calgary buying query at 5-30 already has a page, and the blocker is the crawl backlog. Building a page blind would break the data-first rule and add another URL to the Discovered queue. The fallback tiers don't help either: Tiers 1-2 are built and Tier 3 (spring grit) opens in February.",
+   "competitive_gap_found": "No SERP check run: browser unavailable.",
+   "word_count": 0,
+   "image_honesty": "n/a, no page built",
+   "custom_elements": [],
+   "data_brief": [
+    "No fresh data: GSC was not read (browser not connected). Latest data is the 12-16 entry: 52 clicks / 5.23K impressions / position 21.4 over 28 days; cleanout cluster gaining position but landing on the homepage and services/cleaning; 63 indexed / 94 not."
+   ],
+   "gsc": "skipped: Claude in Chrome extension not connected (tabs_context returned 'not connected' twice). Site-up check done with curl instead (robots.txt HTTP 200).",
+   "indexed": null,
+   "not_indexed": null,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Claude in Chrome was disconnected at run time. Abhi: sign the extension back in (Claude icon in the Chrome toolbar, same account/org as Claude Desktop) or the Sunday 12-20 run will be blind too.",
+    "Still open from 12-16: decision on the crawl backlog (pause and consolidate vs keep building), yes/no on commercial parkade and parking lot washing, and the homepage cleanout title/H1 test.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Reconnect Chrome, then re-read GSC (the 12-16 numbers are 2 days old and the floor page drop needs a recheck).",
+    "2. Sunday 12-20: strengthen garage-cleanout-calgary.html as the cleanout hub ('garage clean out' / 'garage cleanout services' wording, anchors from services/cleaning and the homepage). Alternative: rewrite or merge garage-cleanout-before-demolition-calgary.html (crawled, not indexed).",
+    "3. Commercial parkade / parking lot washing page, only if Abhi confirms commercial work.",
+    "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
+    "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
