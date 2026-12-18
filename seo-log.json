@@ -10156,6 +10156,38 @@
     "3. Backfill queue (Calgary, no body images): garage-organization-help-calgary, -tips-calgary, -guide-calgary, -service-calgary. about.html and blog.html have a broken og:image.",
     "4. Full site sweep due 2026-12-24."
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "market": "calgary-cleaning",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "No target picked. Search Console needed a fresh Google sign-in, so there was no new data, and the 12-15/12-16 call (no unowned buying query, crawl backlog growing) still stands with no decision from Abhi.",
+   "competitive_gap_found": null,
+   "word_count": null,
+   "image_honesty": null,
+   "custom_elements": [],
+   "gsc": "skipped: Search Console redirected to a Google 'Verify it's you' sign-in page (accounts.google.com). No credentials typed. Chrome extension itself is connected again. Site-up check passed (robots.txt loaded in Chrome).",
+   "data_brief": [
+    "No fresh data: GSC sign-in expired. Latest numbers are still the 12-16 entry: 52 clicks / 5.23K impressions / position 21.4 over 28 days; 63 indexed / 94 not.",
+    "Checked offline instead: the indexed pages that earn impressions (homepage, services/cleaning, post-renovation, oil-stain, junk-removal-cost, floor-cleaning) already link to the garage-cleanout-calgary hub, so a missing internal link is not why the hub sits in Discovered."
+   ],
+   "indexed": null,
+   "not_indexed": null,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Abhi: Search Console asks you to verify your identity again (Google sign-in in the Chrome profile Claude uses). Until you do, every run is blind, including the Sunday 12-20 hub upgrade.",
+    "Fourth report-only Calgary cleaning run since 12-15. Still open: crawl backlog decision (pause and consolidate vs keep building), yes/no on commercial parkade and parking lot washing, homepage cleanout title/H1 test.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Abhi re-signs Google in Chrome, then re-read GSC (floor page drop and cleanout cluster positions need a recheck).",
+    "2. Sunday 12-20: strengthen garage-cleanout-calgary.html as the cleanout hub ('garage clean out' / 'garage cleanout services' wording). Alternative: rewrite or merge garage-cleanout-before-demolition-calgary.html (crawled, not indexed).",
+    "3. Commercial parkade / parking lot washing page, only if Abhi confirms commercial work.",
+    "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
+    "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
