@@ -10064,6 +10064,98 @@
     "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Friday",
+   "market": "calgary",
+   "mode": "upgrade",
+   "action": "upgraded",
+   "page": "garage-organization-mahogany.html",
+   "keyword": "garage organization systems Mahogany (title kept: 'Garage Organization Mahogany Calgary | GarageScape')",
+   "community": "Mahogany, SE Calgary, including Westman Village, laned homes and street towns",
+   "market_decision": "Last run of this routine was 2026-12-16 vancouver. calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new URL.",
+   "gsc": "skipped: Claude in Chrome not connected (tabs_context returned 'not connected' twice). One fallback try through the Control Chrome connector opened the Performance URL at /u/0/ and landed on accounts.google.com sign-in; tab closed, no credentials typed, no further tries.",
+   "data_brief": [
+    "NO FRESH DATA. Search Console was not read this run. Everything below is carried from the 12-14 Calgary read and the 12-16 site read.",
+    "Site, 28 days (12-16): 51 clicks (71), 5.26K impressions (3.92K), position 21.4 (20.6).",
+    "Mahogany (12-14): 78 impressions, position 12.1 (7.8); 'garage organization systems mahogany' 40 impr @8.3. The page had no systems heading, no installed prices and treated every Mahogany garage as an attached triple.",
+    "Working (12-14): services/shelving 1,070 impr @16.7; garage-organization-calgary 3 clicks @16.6. Both carry the installed price table, so the same table went onto Mahogany.",
+    "Dropped (12-14/12-16): homepage, Canmore and Okotoks decluttering (all FROZEN) down on clicks and position. Not re-read today.",
+    "Indexing (12-16): 63 indexed / 94 not. New Calgary URLs are being crawled and rejected, which is why this run upgraded instead of creating."
+   ],
+   "why_this_target": "With no fresh data, the 12-14 next_targets list decides: upgrade garage-organization-mahogany (78 impr, slipped 7.8 to 12.1, real query 'garage organization systems mahogany' at 8.3 with nothing on the page answering it). Consolidation of help/tips needs Abhi's approval, and every unused bank target would be a new URL into a 94-page not-indexed pile. Title left alone because the run was blind.",
+   "competitive_gap_found": "WebSearch 'garage organization systems Mahogany Calgary' 2026-12-18: California Closets, BBB category pages, Best Buy, HomeStars, Home Depot installer program, calgaryhomes.ca. Nothing is specific to Mahogany, none lists installed prices per system, none separates front-attached, rear-attached and laned garages.",
+   "research": [
+    "Searches used: 3 of 8 for research plus one fetch of mahoganyliving.com (Hopewell's community site); 3 for the rank check.",
+    "Verified on mahoganyliving.com: 63-acre lake, 21 acres of beach, West Beach and Central Beach, 22,000 sq ft Beach Club with non-motorized marina, fishing pier and boat rentals, skating and cross-country ski tracks kept around the lake, 22 km of paved pathways, 74-acre wetland. Home types listed: condos, townhomes, street towns (rear-detached garage or parking pad), duplex, laned homes, rear-attached garage homes (double garage attached at the rear), front-attached garage homes, estate homes, bungalow villas.",
+    "Not verified, so not on the page: lot widths, architectural guidelines, ceiling heights, paddleboard or kayak weights.",
+    "Prices, Trusscore rating, tire and e-bike weights, the -20 bin and frozen paint points, the $299 Basic Sort and the quote-from-photos line are reused from garage-organization-calgary and services/shelving. Nothing new was claimed."
+   ],
+   "what_changed": [
+    "New H2 'Garage Organization Systems for Mahogany Garages' (id mahogany-systems): table of four Mahogany home types against garage, first system and what we check; H3 installed price table (5 rows, Calgary ranges); H3 load-by-system list; one figure.",
+    "New H2 'The Mahogany Garage Calendar': the verified lake facts, a four-row seasonal swap table, one figure, links to Auburn Bay, Cranston, Seton and the condo locker page.",
+    "3 new FAQs (which systems, system cost, rear garage off the lane), visible and in FAQPage schema (now 9).",
+    "Caption fix: 'A Calgary project rather than a Mahogany home' reworded to 'An example image, not a client's garage' (carried honesty fix).",
+    "Title, H1, meta description, URL and canonical unchanged."
+   ],
+   "word_count": "about 3,980 words in the body (was about 2,610)",
+   "word_count_before": 2612,
+   "images_used": [
+    "calgary-garage-decluttering.jpg (existing hero and og/twitter image)",
+    "before-after-4.jpg / before-after-1.jpg (existing before/after pair)",
+    "airdrie-garage-decluttering.jpg (existing coated floor figure)",
+    "before-after-3.jpg (NEW: overhead racks, systems section)",
+    "hero-garage-decluttering.jpg (NEW: pegboard bench wall, calendar section)"
+   ],
+   "image_honesty": "Both new figures and the reworded pair caption say 'An example image, not a client's garage'. Plain src, no srcset, width and height set, lazy. 6 distinct alts. The page now uses all 6 unique Calgary images.",
+   "internal_links": {
+    "out_added": "garage-organization-calgary, services/shelving, garage-wall-storage-calgary, overhead-garage-storage-calgary, garage-cabinets-calgary, garage-organization-cranston, garage-organization-seton, condo-storage-locker-cleanout-calgary (Auburn Bay and garage-storage-solutions-calgary, FROZEN, were already linked)",
+    "in_existing": "index.html (FROZEN hub), services/flooring, garage-organization-south-calgary, -lake-bonavista, -auburn-bay, -cranston, -seton, -heritage-pointe. No frozen page was edited."
+   },
+   "sitemap": "sitemap.xml lastmod for the page set to 2026-12-18 (one entry); sitemap-index lastmod for sitemap.xml bumped to 2026-12-18.",
+   "deploy": "Commit a523cbf pushed to main. Live page 200 with both new sections; 6 image URLs 200; sitemap.xml, sitemap-index.xml, robots.txt and homepage 200. Systems section checked visually in the browser.",
+   "indexing": "not requested (standing rule)",
+   "indexed": null,
+   "not_indexed": null,
+   "indexed_counts": "not read this run; last read 12-16: 63 indexed, 94 not indexed (Discovered 64, Crawled 23, redirect 6, alternate canonical 1)",
+   "backlog_status": {
+    "change": "not read",
+    "marked_indexed": [],
+    "calgary_backlog_remaining": "about 70 as of 12-14, unchanged because nothing was read",
+    "links_added_for_stuck_pages": "garage-wall-storage-calgary, overhead-garage-storage-calgary and garage-cabinets-calgary each gained a contextual link from the Mahogany page; garage-organization-west-calgary (Discovered) got images."
+   },
+   "page_backfilled": "garage-organization-west-calgary.html (Discovered, zero body images): before/after pair after 'The Two West Sides' and one overhead-rack figure after the seasons section, all captioned as examples. og:image was already valid. Title, URL, canonical untouched.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. No GSC positions today.",
+    "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets, The Garage Store, TrustedPros, Home Depot, Bob Vila). FLAT vs 12-14.",
+    "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, JustJunk, Two Small Men). FLAT vs 12-14.",
+    "garage organization canmore": "ROTATING (frozen page). Not visible in the tool (BBB, Enlightened Organizing, HomeStars, Best Buy, Canadian Tire, Home Depot). No GSC read to compare against 12-16 (13.3, fourth worse read).",
+    "garage organization systems mahogany calgary": "BASELINE for today's upgrade: not visible in the tool. GSC baseline from 12-14: 40 impr @8.3."
+   },
+   "technical": "Changed files: one H1 each, all JSON-LD parses, no broken internal links or image paths, both sitemaps parse, Mahogany entry present once. Full sweep last done 12-10, next due 12-24.",
+   "consolidation_candidates": "Unchanged from 12-14; nothing was read. All still need Abhi's call.",
+   "images_needed": [
+    "REAL Calgary photos remain the main gap: 6 unique generic images across about 100 pages",
+    "A paddleboard or kayak on wall cradles or a ceiling hoist in a Calgary garage",
+    "A skate and stick station by a house door",
+    "A detached lane garage interior with steel shelving and totes",
+    "A wall-mounted tire rack with a set on rims"
+   ],
+   "flags": [
+    "BLOCKER: Search Console not read. Claude in Chrome is disconnected (same as this morning's cleaning run) and the Chrome profile reached through Control Chrome is signed out of Google at /u/0/. Abhi: sign the Claude extension back in before the 12-20 runs.",
+    "Target chosen from 4-day-old data, not a fresh read. The 12-14 checks did not happen: garage-organization-calgary after its title change, and garage-decluttering-okotoks (FROZEN) after the 12-10 wall storage page. Both are first on the next Calgary read.",
+    "CONFIRM WITH ABHI: the new table says condo and Westman Village owners should check building rules before anything is fixed to a wall, and that we fit freestanding shelving there. The existing page already claims Westman Village work.",
+    "The Mahogany page's older sections still carry 30 em dashes and call estate garages 'triple'. Hopewell's site only confirms double front-attached and rear-attached garages; the new section says 'a third bay on some estate plans'. Abhi to confirm triples exist in Mahogany or the older copy should be softened.",
+    "Still open: consolidation decision (63 indexed / 94 not), whether the backfill may add images to frozen pages (Canmore has none and a broken og:image)."
+   ],
+   "next_targets": [
+    "1. Next Vancouver (12-20): read all four hub queries on garage-services-vancouver and the floor page after its 12-16 title change, per the 12-16 flags.",
+    "2. Next Calgary (12-22): read garage-organization-calgary (systems, near-me, 'custom garage storage near me'), garage-decluttering-okotoks and Mahogany first. If Mahogany holds or gains, give garage-organization-auburn-bay the same systems treatment; if not, stop adding tables to community pages.",
+    "3. Backfill queue (Calgary, no body images): garage-organization-help-calgary, -tips-calgary, -guide-calgary, -service-calgary. about.html and blog.html have a broken og:image.",
+    "4. Full site sweep due 2026-12-24."
+   ]
   }
  ]
 }
