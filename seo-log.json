@@ -10302,6 +10302,39 @@
     "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
     "7. Full site sweep due 2026-12-24."
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "market": "calgary-cleaning",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "No target picked. Search Console redirected to a Google sign-in page again (fourth blind run: 12-18, 12-19, 12-20, 12-21), so there was no fresh data to choose from. The tier fallback is empty: every Tier 1 money-moment page exists, Tier 2 is covered (Mount Royal page also targets Elbow Park and Roxboro; Eagle Ridge is a planned section on the Pump Hill/Bayview page), and Tier 3 spring grit opens in February. The last data (12-16) showed every in-scope buying query at 5-30 already had a page and 94 URLs not indexed, so a blind new page would most likely join the Discovered queue.",
+   "competitive_gap_found": null,
+   "word_count": null,
+   "image_honesty": "No images added or changed.",
+   "custom_elements": [],
+   "gsc": "skipped: Search Console redirected to a Google sign-in page (accounts.google.com). No credentials typed. Site-up check passed (robots.txt loaded in Chrome).",
+   "data_brief": [
+    "No fresh GSC data (sign-in expired since 12-19). Latest numbers are still the 12-16 entry: 52 clicks / 5.23K impressions / position 21.4 over 28 days; 63 indexed / 94 not.",
+    "Offline check: all Tier 1 and Tier 2 cleaning pages exist in the repo; Elbow Park and Roxboro are covered by garage-cleanout-mount-royal-calgary.html.",
+    "The 12-20 hub upgrade (garage-cleanout-calgary.html) can't be measured until GSC is readable again."
+   ],
+   "indexed": null,
+   "not_indexed": null,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Abhi: Search Console still asks for a Google sign-in in the Chrome profile Claude uses. Fourth blind run in a row. Nothing new gets picked until this is fixed.",
+    "Still open: crawl backlog decision (pause new pages and consolidate, or keep building), yes/no on commercial parkade and parking lot washing, homepage cleanout title/H1 test.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Abhi re-signs Google in Chrome, then re-read GSC: hub movement after the 12-20 upgrade, floor page drop (10.7 -> 20.9 on 12-16), indexed vs not-indexed.",
+    "2. Next Sunday 12-27: rewrite or merge garage-cleanout-before-demolition-calgary.html (Crawled - currently not indexed).",
+    "3. Commercial parkade / parking lot washing page, only if Abhi confirms commercial work.",
+    "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
+    "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
