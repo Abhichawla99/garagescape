@@ -10226,6 +10226,82 @@
     "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sunday",
+   "market": "vancouver",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-organization-coquitlam.html",
+   "keyword": "garage organization systems coquitlam",
+   "community": "Coquitlam: Burke Mountain, Westwood Plateau, Coquitlam Town Centre, Austin Heights, Maillardville",
+   "market_decision": "Last run of this routine was calgary (12-18), so this run is vancouver.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new page: the 12-16 log rule (no new Vancouver neighbourhood pages until the Discovered backlog clears) still stands.",
+   "gsc": "skipped: Search Console redirected to a Google 'Verify it's you' sign-in page (accounts.google.com) for the property's account at /u/0/. No credentials typed, one attempt, no loop. Third day in a row across both GarageScape routines. Abhi needs to sign in again in Chrome on the Mac mini.",
+   "data_brief": [
+    "NO FRESH DATA. GSC sign-in expired; everything below is the 12-16 read (28 days vs previous 28), reused.",
+    "What BC customers type: 'garage organization systems port moody' 64 impr @26.5, 'systems coquitlam' 56 @25.9 (53 @25 on 12-12, 37 @24 on 12-08: impressions rising, position flat), 'systems burnaby' 29 @40.1, 'systems richmond' 27 @8.8.",
+    "Working on 12-16: garage-services-vancouver 7 clicks, garage-organization-vancouver 6 clicks, Coquitlam page 2 clicks on 93 impr.",
+    "Doubled down on: 'systems coquitlam'. The Coquitlam page is indexed and gets impressions but had no heading, table or FAQ that says 'systems'.",
+    "Drops could not be re-read today. Open from 12-16: 'systems near me' @26.4, Canmore @13.3 (fourth worse read), homepage clicks 7 (20).",
+    "Indexing counts not re-read. Last known (12-16): 63 indexed / 94 not."
+   ],
+   "why_this_target": "Three consecutive reads show 'garage organization systems coquitlam' gaining impressions at position 24 to 26 with no page answering it. The 12-16 plan was to turn anmore-belcarra into a tri-cities page; I upgraded the Coquitlam page instead because it already owns the city name, is indexed, and the change does not repurpose a village page. My call, made without fresh data.",
+   "competitive_gap_found": "WebSearch for the keyword returns BBB, HomeStars, HAVAN and Houzz directory listings plus installer brands (Garage Living with a Port Coquitlam showroom, Clever Quarters, Tailored Living, Closets By Design). None explains which system suits which Coquitlam garage type, none gives prices, and none mentions the cart storage rule or the EV outlet rule.",
+   "research": [
+    "City of Coquitlam (coquitlam.ca/409, /407, bearsmart): store carts in a garage or wildlife-resistant enclosure; set out after 5:30 a.m. on collection day, not the night before; fines up to $500; enclosure defined in Solid Waste Management Bylaw No. 4679, 2016.",
+    "City of Coquitlam EV Charging Infrastructure Requirements Guide: Zoning Bylaw Section 714, minimum one parking space per dwelling unit with an energized outlet capable of Level 2 charging.",
+    "3 of 8 research searches used. Prices on the page are the existing ones, restated; none changed."
+   ],
+   "what_changed": [
+    "New H2 'Garage Organization Systems We Install in Coquitlam' placed second on the page: table of systems by garage type (Burke Mountain new-build, Westwood Plateau, Town Centre tandem, Austin Heights single), what each part does, cart bay, EV outlet, system cost.",
+    "3 new FAQs, visible and in FAQPage schema: which systems, system cost, where the carts go.",
+    "Meta description and keywords now say 'systems'. Title, H1, URL and canonical unchanged.",
+    "All 11 existing alt texts rewritten as 'Example of...' (they described library photos as specific Burke Mountain, Austin Heights and Town Centre garages). Hero alt now describes what the photo shows.",
+    "Links added in the new section to garage-organization-port-moody (still Discovered) and garage-cabinets-vancouver."
+   ],
+   "word_count": 4319,
+   "images_used": [
+    "vancouver-garage-workbench-after.jpg (new, in the systems section, plain src)",
+    "existing 11: gear-wall hero, double-garage before/after, workbench-before, cardboard-damp, labelled-bins, parking before/after, bike-storage, tandem before/after"
+   ],
+   "image_honesty": "New image captioned as an example layout, not a Coquitlam client's garage. Existing alts corrected the same way.",
+   "internal_links": "Page already linked from garage-services-vancouver (hub), footers and related cards. Added a Port Moody systems card on garage-cleaning-coquitlam and reworded its Coquitlam card to say 'systems'.",
+   "sitemap": "sitemap-vancouver.xml lastmod 2026-12-20 for garage-organization-coquitlam, garage-cleaning-coquitlam, garage-cleanout-vancouver; sitemap-index bumped. 37 URLs, each once, all map to files.",
+   "deploy": "commit defc67b pushed to main. Live: page 200 with the systems section, all 12 image files 200, sitemaps 200, homepage 200, robots.txt 200.",
+   "indexing": "not requested (standing rule)",
+   "indexed_counts": "not read today (GSC sign-in). Last known 12-16: 63 indexed / 94 not (Discovered 64, Crawled 23, redirect 6, alternate canonical 1).",
+   "backlog_status": "No change recorded: the not-indexed lists could not be read. garage-organization-port-moody (Discovered since 11-24) got two more internal links from indexed pages (Coquitlam organization, Coquitlam cleaning).",
+   "page_backfilled": "garage-cleanout-vancouver.html: og:image and twitter:image moved from before-after-2.jpg (generic Calgary set) to vancouver-lane-garage-after.jpg, which the page already shows. Title, URL, canonical untouched. Still on generic Calgary social images: garage-decluttering-vancouver (before-after-1.jpg), garage-storage-solutions-vancouver (custom-shelving-installation.jpg).",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only.",
+    "garage organization vancouver": "not visible (BBB, HAVAN Garage Living, Handyman Connection, Mr. Handyman WA, HomeStars Garage Guru, Houzz, Best Buy, Home Depot, California Closets, garageliving.com). FLAT vs 12-16.",
+    "garage cleaning vancouver": "not visible (resetgarage, Thumbtack WA, HomeStars, creativedoor, 1-800-GOT-JUNK, Enviro-Master). FLAT vs 12-16.",
+    "garage bike storage vancouver": "ROTATING. Not visible in the tool (TransLink, UBC, MEC, Sentinel, Best Buy). Last GSC read for the page: 177 impr @14.8, 3 clicks (12-16).",
+    "garage organization systems coquitlam": "BASELINE for today's upgrade: not visible in the tool (BBB, HomeStars Clever Quarters and Tailored Living, HAVAN Garage Living, renovationfind, Houzz). GSC baseline 12-16: 56 impr @25.9."
+   },
+   "technical": "Changed pages: one H1 each, JSON-LD parses, no broken internal links, every image path on disk. Full site sweep still due 2026-12-24.",
+   "consolidation_candidates": "Unchanged, all waiting on Abhi. Oldest: garage-organization-burnaby merge into garage-storage-solutions-burnaby, overdue since 12-01.",
+   "images_needed": [
+    "REAL photo: a Burke Mountain or Westwood Plateau double with wall track and overhead racks installed",
+    "REAL photo: garbage and green carts parked inside a garage beside the overhead door, wall storage above lid height",
+    "REAL photo: an EV outlet or charger on a garage wall with the cable hung and shelving kept clear",
+    "REAL photo: a townhouse tandem with one long wall of track"
+   ],
+   "flags": [
+    "GSC sign-in expired on the Mac mini's Chrome (abhi@paperkites.co session). Both GarageScape routines have run without data since 12-18. Needs Abhi to sign in.",
+    "Today's target was chosen from 4-day-old data. First fresh read should confirm 'systems coquitlam' is still there before judging the upgrade."
+   ],
+   "next_targets": [
+    "1. Next Calgary (12-22): first read of garage-organization-calgary after the 12-14 title change and of Mahogany after 12-18; Okotoks decluttering check. Upgrade or consolidation only.",
+    "2. Next Vancouver (12-24): if GSC is back, read the Coquitlam page drilldown ('systems coquitlam' baseline 56 @25.9), the floor page after 12-16, the hub's four flagged queries, and 'systems near me'.",
+    "3. Next Vancouver build: 'systems burnaby' (29 impr @40.1) on garage-storage-solutions-burnaby or garage-organization-burnaby, once Abhi decides the Burnaby merge. Alternative: retitle garage-storage-solutions-vancouver ('garage storage vancouver' 10 @33.8).",
+    "4. Backfill: repoint social images on garage-decluttering-vancouver, then garage-storage-solutions-vancouver.",
+    "5. Verify the 2026 disposal rates on garage-cleanout-vancouver.html.",
+    "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing.",
+    "7. Full site sweep due 2026-12-24."
+   ]
   }
  ]
 }
