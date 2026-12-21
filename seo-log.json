@@ -10335,6 +10335,43 @@
     "4. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "market": "calgary-cleaning",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "No target picked. Search Console was readable again (first time since 12-17), and the data shows no residential buying query at positions 5-30 without a page. The unowned queries in range are commercial (parking lot / parkade / parking garage washing), still waiting on Abhi's yes. 'floor cleaning calgary' (220 impr @15.2) is carpet and janitorial intent, not a garage buyer. The tier fallback is also covered: the live SERP for 'garage cleanout west springs calgary' already shows garage-cleanout-aspen-woods-springbank-hill.html, which names West Springs, so a West Springs page would split that page's ranking.",
+   "competitive_gap_found": "SERP 'garage cleanout west springs calgary' (gl=ca): GarageScape homepage #1, local pack (Calgary Junk Removal, Junk Removal Pros, A1 Waste), freshstartpropertyservices.ca, 222 Junk, Happy Panda, garagecleanoutcalgary.com, junkremovalproscalgary.ca West Springs page, GarageScape Aspen Woods/Springbank Hill cleanout page. PAA: How much does a move-out clean typically cost in Calgary? / What is a garage cleanout? / How much does junk removal cost in Calgary? / What items can I dump for free in Calgary? SERP 'floor cleaning calgary': carpet cleaners in the local pack, floor-cleaner product listings, janitorial companies. No garage intent.",
+   "word_count": null,
+   "image_honesty": "No images added or changed.",
+   "custom_elements": [],
+   "gsc": "read (Performance 28d vs previous 28d, Indexing > Pages). Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 48 clicks, 5.34K impressions, CTR 0.9%, position 21.5. Top query 'garage cleaning services' 5 clicks, 53 impr @12.7 (18.2); 'garage cleaning calgary' 2 clicks @1.3.",
+    "Cleanout cluster keeps climbing without clicks: 'garage cleanout services' @21.9 (53.6), 'garage clean up services' @26.4 (55.9), 'garage clear out service' @29.9 (74.1), 'garage clean up' @23.6 (45.5), 'garage clean out services' @25.5 (50). services/cleaning is the landing page: 7 clicks (14), 686 impr @20.3 (25.2).",
+    "Page gains: post-renovation-garage-cleanup-calgary @10.5 (33.7); oil-stain-removal @8.1 on 23 impr (new); garage-cleanout-before-demolition-calgary now indexed and showing (20 impr @30.1); garage-cleanout-edgemont-varsity @13.6 (21.5).",
+    "Drops: garage-floor-cleaning-calgary @23.4 (10.9) on 135 impr, pulled down by carpet-intent 'floor cleaning calgary' impressions; 'concrete garage cleaning' @26.9 (15.9); 'garage power washing' @57.3 (23.2); 'garage cleanup services' 120 impr @41.6 (32.3); hoarding page @20 (8.8) on 9 impr; Aspen Woods/Springbank Hill @34 (6) and Britannia @39.6 (6.3) on small numbers.",
+    "Commercial cluster with no page: 'parking garage cleaning services' @2.0, 'power washing parking garages' @5.2, 'parking lot cleaning calgary' @16.3, 'parking lot pressure washing calgary' @16.5, 'parking lot maintenance calgary' @18.4, 'underground parking garage cleaning' 33 impr @40, 'parkade pressure washing calgary' 27 impr @47.4.",
+    "Indexing: 67 indexed / 94 not (was 63/94 on 12-16). Discovered 67, Crawled 20, redirect 6, canonical 1. Calgary cleaning URLs in Discovered include garage-cleanout-calgary (hub), garage-cleaning-calgary, garage-pressure-washing-calgary, same-day, possession-day, separation, water-damaged, mouse-droppings, collector-car, downsizing, eco-friendly, bin, lakeview, elbow-valley, watermark-bearspaw, airdrie, canmore. No Calgary cleaning URL in Crawled - currently not indexed."
+   ],
+   "indexed": 67,
+   "not_indexed": 94,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Search Console sign-in works again; the 12-18 to 12-21 blind streak is over.",
+    "Abhi: the commercial parking garage / parkade / parking lot washing cluster is the only buying-intent gap in the data, with two queries already at positions 2 and 5. Needs a yes/no on whether GarageScape takes commercial work before a page gets built.",
+    "Still open: crawl backlog decision (67 URLs in Discovered, including the cleanout hub), homepage cleanout title/H1 test.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Commercial parking garage / parkade washing page, if Abhi confirms commercial work (strongest data signal).",
+    "2. Sunday 12-27: refocus garage-floor-cleaning-calgary.html on garage and concrete wording ('concrete garage cleaning', 'wash garage floor', 'garage floor cleaning service') so carpet-intent impressions stop dragging it, and cross-link it with garage-pressure-washing-calgary.html.",
+    "3. Later Sunday: Eagle Ridge section on the Pump Hill/Bayview page.",
+    "4. Recheck the cleanout hub and garage-cleaning-calgary.html for indexing next run; if still Discovered, consider adding links to them from post-renovation and oil-stain (both indexed and gaining).",
+    "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
