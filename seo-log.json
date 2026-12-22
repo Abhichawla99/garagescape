@@ -10372,6 +10372,124 @@
     "4. Recheck the cleanout hub and garage-cleaning-calgary.html for indexing next run; if still Discovered, consider adding links to them from post-renovation and oil-stain (both indexed and gaining).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "market": "calgary",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-organization-chestermere.html",
+   "keyword": "chestermere garage cabinets (also chestermere garage wall storage, chestermere overhead storage, garage organization systems Chestermere; head term 'garage organization Chestermere' kept first in the title)",
+   "community": "Chestermere: South Shore, Kinniburgh, Chelsea, Westmere, Lakeside Greens",
+   "market_decision": "Last run of this routine was 2026-12-20 vancouver; calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new URL (67 URLs still sit in Discovered).",
+   "gsc": "read (Performance 28d vs previous 28d by query and by page, page-filtered queries for the Airdrie and Chestermere organization pages, Indexing > Pages with both not-indexed lists). Account at /u/0/. Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 43 clicks (66), 5.37K impressions (4.15K), CTR 0.8% (1.6%), position 21.6 (20.1). Impressions keep rising while clicks fall.",
+    "What Calgary customers type: town + product. 'airdrie overhead storage' 42 impr @5.8, 'chestermere garage cabinets' 40 @6.2, 'airdrie garage wall storage' 40 @7.0, 'okotoks garage wall storage' 31 @7.8, 'garage organization systems cochrane' 29 @11.3, 'systems mckenzie' 26 @1.7, 'systems tuscany' 22 @4.0, 'systems mahogany' 54 @7.4 (13 @8.2). Broad terms sit deep: 'garage organization systems near me' 252 @26.7 (17.1), 'garage storage installs' 154 @29.9, 'garage storage calgary' 77 @33.4 (20.4), 'garage cabinets calgary' 71 @28.1 (42.5).",
+    "Working: garage-organization-company-calgary 3 clicks on 42 impr @10.1; Mahogany after the 12-18 systems section: page impressions 33 to 109, 'systems mahogany' 8.2 to 7.4; garage-organization-calgary position 20.1 to 15.3 ('garage organization calgary' 12.2 to 10.4) but 'systems calgary' 17.7 to 23.5; garage-wall-storage-calgary now showing, 94 impr @11.9.",
+    "Doubled down on: garage-organization-chestermere, 55 impr (103) @5.9 with 0 clicks. 40 of the 55 impressions are 'chestermere garage cabinets' and the page had no cabinets heading, price or title word. Airdrie got this treatment on 11-30 and holds @6.3 on 87 impr, still 0 clicks.",
+    "DROPS, frozen pages first: garage-organization-canmore 0 clicks (3), position 14.1 (6.8); homepage 7 clicks (14) @22.3; services/cleaning 5 clicks (14) though position improved 24.8 to 20.2; garage-decluttering-okotoks @12.1 (8.9). Not frozen: services/shelving 1 click (12) on 863 impr; garage-floor-cleaning-calgary @24.2 (10.6); Auburn Bay @11.4 (7.1); Cranston @22.7 (7.4); Discovery Ridge @11.9 (5.7).",
+    "Indexing: 67 indexed / 94 not (Discovered 67, Crawled 20, redirect 6, alternate canonical 1). Same as this morning's read. The Crawled list shows last-crawl dates of July to September, so it lags."
+   ],
+   "why_this_target": "The data shows no unowned Calgary buying query big enough to justify a new URL ('garage organization systems altadore', 16 impr @25.5, is the only one and is too small while 67 URLs wait in Discovered). The best lever is an indexed, non-frozen page already at position 5.9 whose main query it never answered: Chestermere had 40 impressions for 'chestermere garage cabinets' and no cabinets section. The 12-18 plan said Auburn Bay next if Mahogany held; Chestermere has twice Auburn Bay's impressions and a sharper gap, so it went first. My call.",
+   "competitive_gap_found": "WebSearch 'chestermere garage cabinets' 2026-12-22: Best Buy, Canadian Tire, Wayfair and Gladiator product listings, California Closets, The Garage Store (renovationfind listing), Handyman Connection (shelving). Nobody publishes installed prices for Chestermere, nobody says which system goes first in a triple versus an older double, and nobody deals with wet lake gear or the October drawdown.",
+   "research": [
+    "Searches used: 3 of 8 for research, 4 for the rank check.",
+    "Verified (City of Chestermere notice and The Anchor, 2025 and 2022): the Western Irrigation District lowers Chestermere Lake each fall, the 2025 drawdown began October 13, the City closes the John Peake Park boat launch when levels drop, and the lake is refilled in spring.",
+    "Searched and NOT verified, so not on the page: Chestermere's RV, boat and trailer driveway parking dates (Traffic Bylaw 036-20 and the Community Standards Bylaw were found but their text was not readable).",
+    "Prices, the Trusscore rating, Fleximounts figures, tire weights, the 30-litre fuel guidance and the meltwater and steel points are reused from garage-organization-airdrie, garage-cabinets-calgary and services/shelving. No new price or product claim."
+   ],
+   "what_changed": [
+    "New H2 'Garage Cabinets, Wall Storage and Overhead Storage in Chestermere' (id chestermere-storage) after the before/after section: installed price table (4 rows, Calgary ranges), H3s for cabinets, wall storage and overhead storage written around lake gear, a which-first table by Chestermere garage type, two figures.",
+    "New H2 'The Chestermere Garage Calendar' (id chestermere-calendar): the verified drawdown facts, a four-row seasonal table, links to Mahogany, Auburn Bay and garage-organization-calgary.",
+    "3 new FAQs, visible and in FAQPage schema (now 11): do you install cabinets, what cabinets, wall storage and overhead storage cost, where wet life jackets go.",
+    "TITLE CHANGED: 'Garage Organization Chestermere AB | GarageScape' to 'Garage Organization Chestermere | Cabinets | GarageScape' (og and twitter titles too). Meta description rewritten to name cabinets, wall storage and overhead storage. H1, URL and canonical unchanged.",
+    "5 existing alt texts and the before/after caption no longer present library images as Chestermere garages."
+   ],
+   "word_count": 3684,
+   "word_count_before": 2330,
+   "images_used": [
+    "airdrie-garage-decluttering.jpg (existing hero, og and twitter image)",
+    "garage-organization-before-after-1.jpg / custom-shelving-installation.jpg (existing pair)",
+    "hero-garage-decluttering.jpg (existing)",
+    "okotoks-garage-decluttering.jpg (existing)",
+    "calgary-garage-decluttering.jpg (NEW, cabinets section)",
+    "before-after-3.jpg (NEW, overhead section)"
+   ],
+   "image_honesty": "Both new figures are captioned 'An example image, not a client's garage'. All 7 alts are distinct and describe what the photo shows. Plain src, no srcset, width and height set, lazy except the hero.",
+   "internal_links": {
+    "out_added": "garage-cabinets-calgary, garage-wall-storage-calgary, overhead-garage-storage-calgary (existing), garage-organization-mahogany, garage-organization-auburn-bay, garage-organization-calgary",
+    "in_added": "index.html (FROZEN, link only): one list item in the Chestermere card",
+    "in_existing": "garage-organization-calgary, services/shelving, garage-cabinets-calgary, garage-wall-storage-calgary, garage-wall-storage-okotoks, overhead-garage-storage-calgary, garage-organization-cochrane, garage-decluttering-chestermere"
+   },
+   "sitemap": "sitemap.xml lastmod 2026-12-22 for garage-organization-chestermere and garage-organization-help-calgary (one entry each); sitemap-index bumped.",
+   "deploy": "Commit 5c5251a pushed to main. Live page 200 with both new sections and the new title; 9 image URLs 200; homepage, sitemap.xml, sitemap-index.xml, robots.txt 200; homepage carries the new link. New section checked visually in Chrome.",
+   "indexing": "not requested (standing rule)",
+   "indexed": 67,
+   "not_indexed": 94,
+   "backlog_status": {
+    "change": "Counts unchanged from this morning (67/94). Discovered 67, Crawled 20.",
+    "marked_indexed": [
+     "garage-wall-storage-calgary and garage-wall-storage-okotoks: filed under Crawled on 12-12, absent from both not-indexed lists today, and both have Performance rows (94 impr @11.9 and 30 impr @8.1)."
+    ],
+    "still_stuck_calgary_organization": "Discovered: garage-cabinets-calgary, overhead-garage-storage-calgary, garage-makeover/remodel/renovation-calgary, garage-organization-banff, -bearspaw, -brentwood, -cochrane, -east-calgary, -elbow-park, -evanston, -harmony, -help-calgary, -lake-bonavista, -mckenzie-towne, -tips-calgary, -west-calgary, -west-springs, garage-storage-solutions-calgary (FROZEN), services/flooring, 8 blog posts, about, blog. Crawled: -beddington, -service-calgary, -south-calgary, -aspen-woods, -dalhousie, -north-calgary, -guide-calgary, -panorama-hills.",
+    "links_added_for_stuck_pages": "garage-cabinets-calgary and overhead-garage-storage-calgary each have a contextual link from the Chestermere page (position 5.9, indexed); garage-organization-help-calgary got images."
+   },
+   "page_backfilled": "garage-organization-help-calgary.html (Discovered, zero body images): before/after pair after the 'Signs' section and one figure after the service-day section, captioned as examples. og:image was already valid. Title, URL, canonical untouched.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets, The Garage Store, TrustedPros, Home Depot, Bob Vila). FLAT vs 12-18. GSC: 12 impr @10.4 (12.2).",
+    "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, resetgarage, JustJunk, Two Small Men). FLAT vs 12-18.",
+    "garage organization airdrie": "ROTATING. Not visible in the tool (BBB, renovationfind, airdrielife, HomeStars, Home Depot). GSC: page 87 impr @6.3 (5.3), 0 clicks.",
+    "chestermere garage cabinets": "BASELINE for today's upgrade: not visible in the tool (Best Buy, Canadian Tire, California Closets, The Garage Store, Handyman Connection). GSC baseline: 40 impr @6.2 (53 @6.8); page 55 impr @5.9, 0 clicks."
+   },
+   "technical": "Changed files: one H1 each, all JSON-LD parses, no broken internal links or image paths, both sitemaps parse. Full site sweep still due 2026-12-24.",
+   "consolidation_candidates": [
+    {
+     "pages": "garage-wall-storage-okotoks, garage-wall-storage-calgary",
+     "status": "RESOLVED: both now indexed and showing",
+     "recommendation": "Drop from the list."
+    },
+    {
+     "pages": "garage-storage-solutions-calgary (FROZEN)",
+     "status": "carried, DECISION FOR ABHI",
+     "recommendation": "Still under Discovered (www) and Crawled (non-www), no Performance row in 28 days. The task file lists it as ranking #2; Search Console shows it is not indexed. 'garage storage calgary' fell to 33.4 on 77 impr. Lift the freeze so it can be fixed, or merge it into services/shelving."
+    },
+    {
+     "pages": "garage-organization-north-calgary, -beddington, -dalhousie, -panorama-hills, -south-calgary, -service-calgary, -guide-calgary, -aspen-woods",
+     "status": "consolidation-candidate, carried (Crawled, last crawl July to September)",
+     "recommendation": "Merge the north set into one north Calgary page; fold service and guide into garage-organization-calgary."
+    },
+    {
+     "pages": "garage-organization-evanston, -east-calgary, -west-calgary, -help-calgary, -tips-calgary, garage-cabinets-calgary, overhead-garage-storage-calgary",
+     "status": "consolidation-candidate, carried (Discovered, never crawled)",
+     "recommendation": "Fold help and tips into garage-organization-calgary. Keep cabinets and overhead for now: the wall storage pages took about two weeks to index."
+    }
+   ],
+   "images_needed": [
+    "REAL Calgary-area photos remain the main gap: 6 unique generic images across about 100 pages",
+    "Wakeboards, water skis and life jackets on a wall rack",
+    "A third-bay cabinet and workbench run in a triple garage",
+    "A boat on a trailer inside a garage with wall storage clear of it",
+    "A wall-mounted tire rack with a set on rims"
+   ],
+   "flags": [
+    "DROP ON FROZEN PAGES: Canmore 0 clicks (3) and position 14.1 (6.8), fifth worse read in a row; homepage clicks halved (14 to 7); Okotoks decluttering 8.9 to 12.1. This routine may only add links or images to them. Abhi to decide whether Canmore's freeze lifts (it has no body images and a broken og:image).",
+    "Title changed on garage-organization-chestermere. If position for 'chestermere garage cabinets' (6.2) or the page (5.9) is worse on two reads, revert to 'Garage Organization Chestermere AB | GarageScape'.",
+    "Site clicks fell 66 to 43 while impressions rose 29%. The new impressions are broad 'near me' and systems terms at positions 25 to 35, which drag CTR and average position without costing real clicks; the real click losses are the homepage, services/cleaning and services/shelving.",
+    "services/shelving lost 11 of 12 clicks on 863 impressions. It is not frozen. Candidate for the next Calgary run.",
+    "garage-organization-help-calgary shows a 'First-Time Customers Share Their Experience' testimonial block. Abhi to confirm those are real customers.",
+    "Still open: consolidation decision, RV and boat parking bylaw dates for Chestermere (unverified, left off the page)."
+   ],
+   "next_targets": [
+    "1. Next Calgary (12-26): read Chestermere after the title change, then look at services/shelving query by query (863 impr, 1 click) and upgrade it if the loss is on storage-installation terms.",
+    "2. After that: garage-organization-auburn-bay systems section (27 impr, 11.4 from 7.1), per the 12-18 plan, since Mahogany held.",
+    "3. Small new-page candidate if the Discovered pile shrinks: garage organization Altadore / Marda Loop ('garage organization systems altadore' 16 impr @25.5, served today by the cleanout page).",
+    "4. Backfill queue (Calgary, no body images): garage-organization-tips-calgary, -guide-calgary, -service-calgary. about.html and blog.html have a broken og:image.",
+    "5. Full site sweep due 2026-12-24."
+   ]
   }
  ]
 }
