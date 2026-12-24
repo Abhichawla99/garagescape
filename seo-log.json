@@ -10562,6 +10562,105 @@
     "3. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "market": "vancouver",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-storage-solutions-burnaby.html",
+   "keyword": "garage organization systems burnaby",
+   "community": "Burnaby: Brentwood, Metrotown, Edmonds, Lougheed, Burnaby Heights, Capitol Hill, Burnaby Mountain",
+   "market_decision": "Last run of this routine was calgary (12-22), so this run is vancouver.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new page: 67 URLs still sit in Discovered, and the 12-16 rule against new Vancouver neighbourhood pages stands.",
+   "gsc": "read (Performance 28d vs previous 28d by query and page, drilldowns for Burnaby, North Vancouver and Vancouver organization pages, Indexing > Pages with both not-indexed lists). Account at /u/0/. Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 45 clicks (62), 5.55K impressions (4.23K), CTR 0.8% (1.5%), position 21.8 (20.4).",
+    "What BC customers type is 'garage organization systems' plus a city: coquitlam 70 impr @22.5 (23 @15.4), port moody 58 @27.6 (13 @10.8), burnaby 46 @33.4 (12 @16.7), maple ridge 24 @7.5, vancouver 21 @31.8, richmond 20 @9.0, surrey 18 @16.1, langley 10 @24.2. Also 'garage clean out vancouver' 22 @14.9 (21), 'underground garage cleaning vancouver' 23 @23.2.",
+    "Working: garage-organization-vancouver 5 clicks (1) on 606 impr (205); garage-services-vancouver 5 (5); bike storage 3 (3) @14.9; Coquitlam organization 2 clicks (0) on 108 impr (43); EV charger 2 (0) @8.5; North Vancouver organization 1 (0) on 100 impr (36) @11.5; Maple Ridge 26 impr @7.3.",
+    "Doubled down on 'garage organization systems burnaby'. garage-storage-solutions-burnaby earns 24 impressions for it @10.5 with 0 clicks and had no systems heading, table, FAQ or title word. The other 22 impressions go to the Vancouver hub @58.5, which is why the blended position reads 33.4.",
+    "Drops: garage-floor-cleaning-vancouver 0 clicks (2) on 321 impr @27.7 after the 12-16 upgrade; anmore-belcarra @26.4 (14.8); laneway 0 (1) @31.4 (7.5); Surrey organization 0 (1). Frozen: homepage 7 clicks (13) @22.0, services/cleaning 7 (13) though position improved to 20.0 (24.6), Canmore 1 (3) @14.2 (6.8), Okotoks decluttering @12.6 (9.0).",
+    "Indexing: 66 indexed / 95 not (Discovered 67, Crawled 21, redirect 6, alternate canonical 1). This morning's run read 67 / 94."
+   ],
+   "why_this_target": "Impressions for the query nearly quadrupled, the page already sits at the edge of page one for it, and its text never said 'systems'. Upgrading it does not depend on the Burnaby merge decision.",
+   "competitive_gap_found": "Results for the keyword are BBB, Houzz, renovationfind and retailer listings plus installer brands (STOR-X, Garage Living with a Burnaby showroom, Garage Guru). From the result listings, none matches a system to a Burnaby garage type with prices, or mentions the bear area or the EV outlet rule. Competitor pages were not opened one by one.",
+   "research": [
+    "Bear area: burnaby.ca bear-area page, read through search results because the site returned 403 to a direct fetch. Bins out 5:30 to 7 a.m., back the same day, bear-resistant bins or enclosure. Whether a closed garage counts is not stated, so the page tells owners to ask the City.",
+    "EV: Burnaby Zoning Bylaw (Bylaw 13903, Section 800.8, in effect Sept 1 2018) and the City's EV guide, also via search results: Level 2 energized outlet at every new residential space except visitor stalls.",
+    "5 of 8 research searches used. Prices are the existing ones restated; none changed."
+   ],
+   "what_changed": [
+    "New H2 'Garage Organization Systems We Install in Burnaby' placed second: table by garage type with hardware ranges, what each part does, bear area bins, EV outlet, system cost.",
+    "3 new FAQs, visible and in FAQPage schema. 'Systems' added to the page's section menu.",
+    "Title: 'Garage Storage Solutions Burnaby | Shelving & Racks' to 'Garage Storage & Organization Systems Burnaby | GarageScape'. H1, URL and canonical unchanged.",
+    "Removed the '2,300 mm+ average annual rainfall' stat (no source found) and a line about past Burnaby clients that had no source.",
+    "All 6 existing alt texts and two captions rewritten as examples; double-garage images had width and height swapped, now fixed."
+   ],
+   "word_count": 3630,
+   "word_count_before": 2768,
+   "images_used": [
+    "vancouver-garage-parking-after.jpg (new, systems section)",
+    "vancouver-tandem-garage-after.jpg (hero)",
+    "vancouver-double-garage-before.jpg / -after.jpg",
+    "vancouver-garage-gear-wall.jpg",
+    "vancouver-garage-labelled-bins.jpg",
+    "vancouver-garage-bike-storage.jpg"
+   ],
+   "internal_links": "garage-organization-vancouver (systems list), garage-services-vancouver and garage-organization-coquitlam now link to the page with systems wording. The first and third previously pointed at garage-organization-burnaby, which Google crawled Sep 3 and did not index; that page keeps its other links.",
+   "sitemap": "sitemap-vancouver.xml lastmod 2026-12-24 on the 5 changed pages; sitemap-index bumped. 37 URLs, each once, all map to files.",
+   "deploy": "commit 046cde8 pushed to main. Live: page 200 with the systems section, all 18 image files 200, sitemaps, homepage and robots.txt 200.",
+   "indexing": "not requested (standing rule)",
+   "indexed_counts": "66 indexed / 95 not (Discovered 67, Crawled 21, redirect 6, alternate canonical 1)",
+   "not_indexed": 95,
+   "backlog_status": {
+    "vancouver_discovered": [
+     "garage-cabinets-vancouver",
+     "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+     "garage-organization-langley, -point-grey, -port-moody, -shaughnessy",
+     "garage-storage-contractors-vancouver",
+     "garage-storage-solutions-vancouver"
+    ],
+    "vancouver_crawled": [
+     "garage-decluttering-vancouver",
+     "garage-cleanout-vancouver",
+     "garage-cleaning-vancouver, -coquitlam, -north-vancouver",
+     "garage-organization-burnaby, -richmond",
+     "mould-in-garage-vancouver"
+    ],
+    "note": "garage-organization-richmond, mould-in-garage-vancouver and garage-cleaning-coquitlam are listed as Crawled, not indexed yet have impressions in the last 28 days, so the report lags or they dropped recently. Not marked indexed.",
+    "links_added_for_stuck_pages": "garage-cabinets-vancouver gets a contextual link from the Burnaby page."
+   },
+   "page_backfilled": "garage-decluttering-vancouver.html: og:image and twitter:image moved from before-after-1.jpg (generic Calgary set) to vancouver-garage-parking-after.jpg, already shown on the page. Next: garage-storage-solutions-vancouver (custom-shelving-installation.jpg).",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization vancouver": "not visible. FLAT vs 12-20. GSC: 18 impr @14.9 (16.1).",
+    "garage cleaning vancouver": "not visible. FLAT vs 12-20.",
+    "garage organization north vancouver": "ROTATING. Not visible in the tool. GSC: page 100 impr @11.5 (36 @8.2), 1 click.",
+    "garage organization systems burnaby": "BASELINE for today's upgrade: not visible in the tool. GSC: page 24 impr @10.5 (6 @11.5), 0 clicks."
+   },
+   "technical": "FULL SITE SWEEP done 2026-12-24 (151 HTML files): one H1 each, all JSON-LD parses, no broken internal links, anchors or image paths, no sitemap duplicates, every sitemap URL maps to a file. 6 broken social images remain: about, blog, garage-cleaning-calgary, services/organization, and frozen garage-organization-canmore and garage-storage-solutions-calgary. blog/how-we-book-same-day-jobs.html is in no sitemap. Next sweep due 2027-01-07.",
+   "consolidation_candidates": "Unchanged, all waiting on Abhi. garage-organization-burnaby into garage-storage-solutions-burnaby (301) is now stronger: the storage page covers the systems query and the organization page has no Performance row.",
+   "images_needed": [
+    "REAL photo: a Brentwood or Metrotown townhouse tandem with wall track on one side",
+    "REAL photo: a detached Burnaby Heights double before and after, same garage and same angle",
+    "REAL photo: an EV outlet or charger with shelving stopped short of it",
+    "REAL photo: bins parked beside an overhead door"
+   ],
+   "flags": [
+    "Title changed on garage-storage-solutions-burnaby. If its position for 'garage organization systems burnaby' (10.5) is worse on two reads, revert it.",
+    "The Vancouver before/after photos show visibly different buildings in the 'before' and 'after' (the parking pair most clearly). Several pages still caption them as the same garage or as local jobs. Abhi to confirm where they came from.",
+    "The Burnaby bear area and EV facts came through search results, since burnaby.ca blocks direct fetches. Worth one human look at the City page.",
+    "Vancouver floor page lost its 2 clicks after the 12-16 upgrade; too early to call."
+   ],
+   "next_targets": [
+    "1. Next Calgary (12-26): read Chestermere after the title change, then services/shelving query by query (867 impr, 2 clicks from 11).",
+    "2. Next Vancouver (12-28): first read of Burnaby and Coquitlam after their systems sections, then garage-floor-cleaning-vancouver.",
+    "3. Next Vancouver build: garage-organization-north-vancouver (100 impr @11.5, no systems section), or garage-organization-surrey ('systems surrey' 18 @16.1).",
+    "4. Backfill: garage-storage-solutions-vancouver social image, then the four non-frozen broken social images.",
+    "5. Verify the 2026 disposal rates on garage-cleanout-vancouver.html.",
+    "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing."
+   ]
   }
  ]
 }
