@@ -10697,6 +10697,43 @@
     "3. Eagle Ridge section on the Pump Hill/Bayview page (a later Sunday).",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "market": "calgary-cleaning",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "No target picked. The 28-day data moved past 12-22 today and still shows no residential garage-cleaning buying query at positions 5-30 without a page. Checked: 'garage cleaning prices' (1 @8) and 'how much does garage cleaning cost' (1 @7) map to services/cleaning.html#prices; 'junk removal calgary prices' (6 @9) maps to garage-junk-removal-cost-calgary.html (now 46 impr @7.9, 1 click); 'concrete floor cleaning services near me' (3 @11.3) and 'wash garage floor' (21 @11.5) map to the floor page; 'garage demolition calgary' (10 @40.2) and 'garage demolition and rebuild calgary' (13 @34.6) are construction intent, already met by garage-cleanout-before-demolition-calgary.html for the cleanout part; 'driveway cleaning service(s)' (4 impr @17-19) is outside garage scope. Tier 1-2 targets all have pages (Roxboro and Elbow Park sit on the Mount Royal/Britannia pages, Eagle Ridge on Pump Hill/Bayview). Building a page with no data signal while 67 URLs wait in Discovered would be filler.",
+   "competitive_gap_found": null,
+   "word_count": null,
+   "image_honesty": "No images added or changed.",
+   "custom_elements": [],
+   "gsc": "read (Performance 28d vs previous 28d with compare applied, Queries at 500 rows and Pages at 100 rows; Indexing > Pages and the Discovered list, first page only since the report has not updated since 12-21). Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 44 clicks (63), 5.63K impressions (4.3K), CTR 0.8% (1.5%), position 22.2 (20.2). Impressions keep rising on low-position and off-intent queries; clicks flat at the 12-22 level.",
+    "Winning: services/cleaning 9 clicks (13), 649 impr @20.1 (24.4), with #jobs/#stage4/#prices/#call anchors @4.6-5.2; 'garage cleaning services' 4 clicks, 55 impr @18.3 (16.5); garage-junk-removal-cost-calgary 1 click, 46 impr @7.9 (17.5); post-renovation @7.1 (34.4); oil-stain @9.0; floor page 1 click.",
+    "Cleanout cluster jumped up a page: 'garage clean out' 42 @21.3 (41.9), 'garage cleanout services' 22 @20.2 (49.2), 'garage clean up services' 25 @24.5 (53.3), 'garage clean up service' 17 @11.2 (38.9), 'garage clearout' @21.8 (47.7). Near page one with no click: 'garage decluttering service' @2.8, 'garage cleaners' @4.5, 'garage clean out service' @5.3, 'garage floor cleaning service' @6.2, 'garage cleaner' @7.0.",
+    "Drops: garage-floor-cleaning-calgary 158 impr @25.1 (12.1), dragged by janitorial 'floor cleaning calgary' 191 @15.9; 'concrete garage cleaning' 69 @26.1 (15); 'garage cleaning services near me' 9 @32.6 (15.1); Britannia/Bel-Aire/Mayfair @52.6 (6.4), Aspen Woods/Springbank Hill @33.6 (6), Pump Hill/Bayview cleanout @33.3 (5.7), hoarding @24.9 (15.4), all on under 20 impressions. Tier 1 pages estate-garage-cleanout-calgary (0 impr, 2 prev) and garage-cleanout-before-selling-calgary (0, 6 prev) have dropped out of the Pages report; same-day-garage-cleanout-calgary does not appear at all.",
+    "Commercial, no page: 'parking garage cleaning services' 7 @2.0, 'power washing parking garages' 8 @5.1, 'parking lot pressure washing calgary' 20 @16.8, 'parking lot cleaning calgary' 16 @16.3, 'underground parking garage cleaning' 29 @45.2. Still waiting on Abhi.",
+    "Indexing > Pages (last updated 12-21): 66 indexed, 95 not (Discovered 67, Crawled 21, redirect 6, canonical alternate 1). No change from 12-25."
+   ],
+   "indexed": 66,
+   "not_indexed": 95,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Abhi: yes/no on commercial parking garage / parkade / parking lot washing. Sixth run in a row where it is the only buying-intent gap in the data, and 'parking garage cleaning services' already sits @2.0 with no page.",
+    "Fifth report-only run in a row. The residential grid is built; until GSC shows a new gap or Feb spring-grit season opens, Sunday upgrades of invisible Tier 1 pages are the better use of the run.",
+    "Tier 1 money pages estate-garage-cleanout-calgary, garage-cleanout-before-selling-calgary and same-day-garage-cleanout-calgary show zero impressions this period; likely in Discovered or Crawled - not indexed. Read-only check only; no URL Inspection.",
+    "Still open: crawl backlog decision (67 URLs in Discovered), homepage cleanout title/H1 test.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Sunday 12-27: strengthen estate-garage-cleanout-calgary.html (Tier 1, zero impressions) with more internal links from indexed pages that get impressions (services/cleaning, junk-removal-cost, post-renovation) and a sharper estate-executor angle; or garage-floor-cleaning-calgary.html for garage buyers ('wash garage floor' @11.5, 'garage floor cleaning service' @6.2) away from janitorial intent. Pick by Sunday's data.",
+    "2. Commercial parkade / parking lot washing page, only if Abhi confirms commercial work.",
+    "3. Later Sundays: same-day and before-selling cleanout pages (zero impressions), Eagle Ridge section on the Pump Hill/Bayview page.",
+    "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
