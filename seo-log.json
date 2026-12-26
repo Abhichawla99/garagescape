@@ -10734,6 +10734,116 @@
     "3. Later Sundays: same-day and before-selling cleanout pages (zero impressions), Eagle Ridge section on the Pump Hill/Bayview page.",
     "Parked: spring post-winter grit refresh early Feb 2027; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Saturday",
+   "market": "calgary",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "custom-garage-cabinets-mount-royal.html",
+   "keyword": "garage cabinets calgary (also calgary garage cabinets, garage cupboards calgary, custom garage cabinets); head term 'custom garage cabinets Mount Royal' stays first in the title",
+   "community": "Upper and Lower Mount Royal",
+   "market_decision": "Last run of this routine was 2026-12-24 vancouver; calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+   "path_taken": "Upgrade of an existing non-frozen, indexed page. No new URL: 67 URLs still sit in Discovered.",
+   "gsc": "read (Performance 28d vs previous 28d by query and page; query drilldowns for services/shelving, the Mount Royal cabinets page and Auburn Bay; page drilldown for 'garage organization systems near me'; Indexing > Pages with both not-indexed lists opened). Account at /u/0/. Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 42 clicks (65), 5.65K impressions (4.36K), CTR 0.7% (1.5%), position 22.1 (20.4).",
+    "What Calgary customers type: 'garage storage installs' 196 impr @27.9, 'garage storage calgary' 87 @37.7 (23.8), 'garage cabinets calgary' 72 @27.3 (43.1), 'garage storage contractors' 58 @5.6 (10.8), 'systems mahogany' 52 @7.3, 'airdrie overhead storage' 37 @5.8, 'chestermere garage cabinets' 34 @6.3 (57 @6.5), 'okotoks garage wall storage' 28 @7.0. 'garage organization systems near me' jumped to 335 (43) @27.2, but 292 of those go to the Vancouver hub.",
+    "Working: garage-organization-company-calgary 3 clicks (0) @10.1; garage-wall-storage-calgary 139 impr (0) @12.4; junk-removal-cost 1 click @8.0; 'garage storage contractors' and 'garage storage installation' (9.8 from 25.7) both rose on services/shelving after its 12-06 upgrade.",
+    "Doubled down on: the cabinets cluster. custom-garage-cabinets-mount-royal is the page Google shows for it: 'garage cabinets calgary' 51 impr @18.0 (39 @16.9), 'calgary garage cabinets' 13 @18.6, 'garage cupboards calgary' 7 @15.0; page 103 impr (57) @19.1, 1 click. It had no cabinet price, no materials section and no 'Calgary' in the title. garage-cabinets-calgary, built for this query, has still never been crawled.",
+    "DROPS, frozen first: homepage 7 clicks (11), though position improved to 20.8 (22.6); services/cleaning 9 (13), position improved to 19.9 (24.4); Canmore 1 (3) @13.0 (7.2); Okotoks decluttering @13.0 (8.8). Not frozen: services/shelving 2 clicks (11) on 835 impr (1,140); garage-organization-calgary 1 (3); Tuscany @10.6 (5.6).",
+    "Indexing: 66 indexed / 95 not (Discovered 67, Crawled 21, redirect 6, alternate canonical 1). Report last updated 12-21, no change since 12-24."
+   ],
+   "why_this_target": "Both earlier plan items were checked and passed over. services/shelving was upgraded on 12-06 and its installation queries are rising, so a second rewrite would blur the read. Auburn Bay has almost no real buying queries (6 shown, none for systems). The Mount Royal page is indexed, not frozen, untouched in substance since July, and already carries a buying query it did not answer.",
+   "competitive_gap_found": "Results for 'custom garage cabinets calgary installed price' are Angi, Home Depot, HomeStars, Houzz and syndicated press copy, plus California Closets. California Closets' Calgary page was read: no prices, nothing on unheated or out-of-square garages. The Home Depot Canada page returned 403. Nobody in the results gives Calgary installed ranges beside material advice for a detached garage.",
+   "research": [
+    "5 research searches plus 4 rank searches, 9 in total against the 8-search research cap plus the rank check.",
+    "Verified by reading Heritage Inspires YYC: first plan registered 1906, 17th Avenue to Dorchester Avenue, about half on 25-foot lots and half estate lots; CPR plan 1911 with curved streets following the topography. Linked on the page.",
+    "Corrected: Sifton Boulevard was listed as a Mount Royal street; listings and Heritage Calgary's Elbow Park tour place it in Elbow Park. Removed.",
+    "Removed as unsupported: 'most of Mount Royal is served by back lanes'. Search summaries of listings show both attached and detached garages; the three listing pages returned 404, so no share is claimed.",
+    "The City's 1994 Corbet heritage paper downloaded but could not be read here (no PDF text tool installed)."
+   ],
+   "what_changed": [
+    "Body rewritten from why-choose cards to: installed price table, 25-foot versus estate lots, measuring section with a cabinet-depth table, materials by heated or unheated garage, what goes behind the doors, install steps, nearby links.",
+    "8 FAQs (was 6), generated once for both the visible section and FAQPage schema, with prices first.",
+    "TITLE CHANGED: 'Custom Garage Cabinets Mount Royal | GarageScape' to 'Custom Garage Cabinets Mount Royal, Calgary | GarageScape' (og and twitter too). Meta description now carries prices. H1, URL and canonical unchanged.",
+    "Dropped 'A Calgary project' and similar captions that presented library images as real jobs. No price was changed; all come from services/shelving and garage-storage-solutions-calgary."
+   ],
+   "word_count": 2145,
+   "word_count_before": 2000,
+   "word_count_note": "Whole body including nav and footer; most of the text was replaced, so length barely moved.",
+   "images_used": [
+    "airdrie-garage-decluttering.jpg (hero, og, twitter)",
+    "before-after-4.jpg / before-after-1.jpg (pair)",
+    "hero-garage-decluttering.jpg (cabinets over a bench)",
+    "custom-shelving-installation.jpg (overhead racks)"
+   ],
+   "image_honesty": "Every figure is captioned or described as an example, not a client's garage. 5 distinct alts, width and height set, no srcset, lazy except the hero.",
+   "internal_links": {
+    "out": "garage-cabinets-calgary, services/shelving, services/flooring, services/cleaning (frozen), garage-storage-solutions-calgary (frozen), garage-wall-storage-calgary, overhead-garage-storage-calgary, garage-cleanout-mount-royal-calgary, garage-organization-elbow-park, garage-cleanout-britannia-bel-aire-mayfair, garage-organization-aspen-woods, garage-organization-calgary",
+    "in_added": "garage-wall-storage-calgary, services/shelving, garage-organization-company-calgary (all with impressions in the last 28 days)",
+    "in_existing": "index.html, garage-organization-canmore (both frozen) and 7 others"
+   },
+   "sitemap": "sitemap.xml lastmod 2026-12-26 on the 5 changed pages, one entry each; sitemap-index bumped.",
+   "deploy": "Commit 7cbc35e pushed to main. Live page 200 with the new sections; all image URLs on both changed pages 200; homepage, sitemaps, robots.txt 200. Checked visually in Chrome at desktop width only.",
+   "indexing": "not requested (standing rule)",
+   "indexed": 66,
+   "not_indexed": 95,
+   "backlog_status": {
+    "change": "None. Discovered 67, Crawled 21; the report has not updated since 12-21.",
+    "marked_indexed": [],
+    "links_added_for_stuck_pages": "garage-cabinets-calgary, overhead-garage-storage-calgary, garage-organization-aspen-woods and garage-organization-elbow-park each get a contextual link from the rewritten page, which is indexed. garage-organization-tips-calgary got images."
+   },
+   "page_backfilled": "garage-organization-tips-calgary.html (no body images before): before/after pair after Tips 1 to 5, ceiling-rack figure after the hockey tips, tool-wall figure after the tire and tool tips, all captioned as examples. og:image was already valid. Title, URL, canonical untouched.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets). FLAT vs 12-22. GSC: 13 impr @10.5 (10.7).",
+    "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, resetgarage). FLAT vs 12-22.",
+    "garage organization chestermere": "ROTATING. Not visible in the tool (BBB, Best Buy, HomeStars, Handyman Connection). GSC: 'chestermere garage cabinets' 34 impr @6.3 (57 @6.5), flat four days after the title change.",
+    "custom garage cabinets mount royal calgary": "BASELINE: not visible in the tool (California Closets, The Garage Store, Garage Living, Garage Plan-It). GSC baseline: page 103 impr @19.1, 1 click; 'garage cabinets calgary' on this page 51 impr @18.0."
+   },
+   "technical": "Changed files: one H1 each, JSON-LD parses, no broken internal links or image paths, sitemaps have no duplicates and every URL maps to a file. Found: the header 'Gallery' link points to /#gallery, but the homepage section id is 'before-after', so the link does not jump. Full sweep not run (last 2026-12-24, next due 2027-01-07).",
+   "consolidation_candidates": [
+    {
+     "pages": "garage-storage-solutions-calgary (FROZEN)",
+     "status": "carried, DECISION FOR ABHI",
+     "recommendation": "Still under Discovered (www) and Crawled (non-www), no Performance row in 28 days. The task file lists it as ranking #2; Search Console shows it is not indexed. 'garage storage calgary' fell to 33.4 on 77 impr. Lift the freeze so it can be fixed, or merge it into services/shelving."
+    },
+    {
+     "pages": "garage-organization-north-calgary, -beddington, -dalhousie, -panorama-hills, -south-calgary, -service-calgary, -guide-calgary, -aspen-woods",
+     "status": "consolidation-candidate, carried (Crawled, last crawl July to September)",
+     "recommendation": "Merge the north set into one north Calgary page; fold service and guide into garage-organization-calgary."
+    },
+    {
+     "pages": "garage-organization-evanston, -east-calgary, -west-calgary, -help-calgary, -tips-calgary, garage-cabinets-calgary, overhead-garage-storage-calgary",
+     "status": "consolidation-candidate, carried (Discovered, never crawled)",
+     "recommendation": "Fold help and tips into garage-organization-calgary. Keep cabinets and overhead for now: the wall storage pages took about two weeks to index."
+    }
+   ],
+   "images_needed": [
+    "REAL photos of an inner-city detached garage before and after a cabinet install",
+    "Base cabinets on adjustable legs above a wet slab",
+    "Cabinets fitted around a side door or window in an older garage",
+    "Wakeboards, water skis and life jackets on a wall rack",
+    "A third-bay cabinet and workbench run in a triple garage",
+    "A boat on a trailer inside a garage with wall storage clear of it",
+    "A wall-mounted tire rack with a set on rims"
+   ],
+   "flags": [
+    "Title changed on custom-garage-cabinets-mount-royal. If 'garage cabinets calgary' on this page (18.0) is worse on two reads, revert it.",
+    "garage-organization-tips-calgary carries three five-star testimonials (Brendan T., Colette V., Derek W.) written around the page's own tips, much like the help page flagged on 12-22. Abhi to confirm they are real or have them removed.",
+    "The library photos look computer-generated or stock. They are captioned as examples on the pages this routine has touched; older pages may still present them as jobs.",
+    "Header 'Gallery' link is dead site-wide. The fix is an id on the frozen homepage or a link change across the site; left for Abhi's go-ahead.",
+    "Frozen garage-storage-solutions-calgary is still not indexed; freeze decision still open."
+   ],
+   "next_targets": [
+    "1. Next Vancouver (12-28): first reads of Burnaby (12-24) and Coquitlam (12-20) after their systems sections, then garage-organization-north-vancouver (103 impr @11.7, no systems section).",
+    "2. Next Calgary (12-30): read Mount Royal cabinets and Chestermere after their title changes. Then services/shelving: 'garage storage installs' 161 impr @30.7 is the largest term it misses.",
+    "3. If garage-cabinets-calgary is still uncrawled in late January, consider merging it into the Mount Royal page or the reverse.",
+    "4. Small new-page candidate if the Discovered pile shrinks: Altadore / Marda Loop organization ('systems altadore' 17 impr @25.2).",
+    "5. Backfill queue (Calgary, no body images): garage-organization-guide-calgary, -service-calgary, garage-cleaning-calgary (also a broken og:image)."
+   ]
   }
  ]
 }
