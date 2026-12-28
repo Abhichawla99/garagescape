@@ -10922,6 +10922,106 @@
     "3. Following Sunday: estate-garage-cleanout-calgary.html (zero impressions), executor angle and more internal links.",
     "Parked: spring post-winter grit refresh early Feb 2027; Eagle Ridge section on Pump Hill/Bayview; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Monday",
+   "market": "vancouver",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-organization-north-vancouver.html",
+   "keyword": "garage organization systems north vancouver",
+   "community": "North Vancouver, City and District: Lynn Valley, Upper Lonsdale, Canyon Heights, Blueridge, Seymour, Parkgate, Edgemont, Lonsdale, Moodyville, Deep Cove",
+   "market_decision": "Last run of this routine was calgary (12-26), so this run is vancouver.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new page: 67 URLs still sit in Discovered and the 12-16 rule against new Vancouver neighbourhood pages stands.",
+   "gsc": "read (Performance 28d vs previous 28d, all 537 queries and all 92 pages; drilldowns for the North Vancouver page, the Vancouver organization page and the query 'garage organization systems near me'; Indexing > Pages with the full Discovered list and the first 10 of 20 Crawled rows). Account at /u/0/. Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 44 clicks (57), 5.65K impressions (4.53K), CTR 0.8% (1.3%), position 21.9 (20.7).",
+    "What BC customers type: 'garage organization systems near me' 350 impr @26.7 (48 @18.1), 306 of them on garage-organization-vancouver @28.0. City variants: coquitlam 80 @21.2 (26 @14.7), port moody 49 @31.0, burnaby 47 @32.8, maple ridge 30 @7.3, vancouver 22 @30.9, richmond 22 @12.7, langley 20 @31.0, surrey 18 @16.1, new westminster 10 @38.8, pitt meadows 9 @20.8, abbotsford 8 @33.9. Also 'garage clean out vancouver' 22 @15.0 (20.5), 'underground garage cleaning vancouver' 21 @23.5.",
+    "Working: garage-organization-vancouver 4 clicks (2) on 705 impr (241) @25.2; garage-services-vancouver 5 (5) on 381 @35.1; bike storage 3 (3) @15.1; North Vancouver organization 1 click (0) on 110 impr (36) @11.8 (7.8); EV charger 1 (1) @7.7 (9.2); Maple Ridge 35 impr @7.3; garage-storage-solutions-burnaby 31 impr @9.0 (10.7) four days after its title change.",
+    "Doubled down on the North Vancouver organization page. Impressions tripled while position slipped four places, its queries are generic ('garage organization storage' 15 @16.9, 'garage organization vancouver' 9 @20.4, 'systems vancouver' 6 @34.2) and it had no systems section, table or cost answer. The 'near me' query was left alone: the Vancouver hub already has a systems section, title and FAQ from 12-08 and has read 26 to 30 on four reads.",
+    "Drops: garage-organization-coquitlam 0 clicks (2) @15.5 (9.2) eight days after its upgrade, with impressions 114 (53); garage-floor-cleaning-vancouver 0 clicks (2) @30.0; anmore-belcarra @29.0 (13.0); laneway @31.4 (7.5). Frozen: services/cleaning 10 clicks (12) and position better at 19.2 (25.1); homepage 7 (8) @20.7; Canmore 1 (2) @12.3 (8.9); Okotoks decluttering 0 clicks, 32 impr @13.0 (9.5).",
+    "Indexing: 68 indexed / 95 not (Discovered 67, Crawled 20, redirect 6, alternate canonical 2). 12-24 read 66 / 95."
+   ],
+   "why_this_target": "Named as the next Vancouver build on 12-24. It is indexed, on the edge of page one, gaining impressions and losing position, and it lacked the 'systems' wording that every BC city query uses.",
+   "competitive_gap_found": "Results for the keyword are BBB, HomeStars, Houzz, renovationfind and retailer listings, plus installer brands with North Vancouver addresses (Garage Guru and STOR-X on Forester St, Tailored Living on Copping St). From the listings, none matches a system to a North Shore garage type, deals with the uphill wall, the District's cart hours or the City's EV outlet rule. Competitor pages were not opened one by one.",
+   "research": [
+    "District carts: dnv.org 'How to handle, store, and set out your materials for collection' and the consolidated Solid Waste bylaw, read through a dnv.org-only search because the site is JavaScript-rendered and older URLs 404. Curb between 5:30 and 7:30 a.m., back by 9 p.m., $100 first offence and $500 repeat for early set-out, organics cart in a secure location or locked. The page does not claim a garage is mandatory.",
+    "EV: cnv.org 'EV Charging Infrastructure Requirements for New Buildings', fetched directly. From June 1, 2019, 100% of parking spaces in new residential buildings need Level 2 EV charging infrastructure; the outlet, not the charger. The District's policy applies to rezonings and was not used.",
+    "5 of 8 research searches used. Prices are the page's existing ones restated; none changed."
+   ],
+   "what_changed": [
+    "New H2 #systems 'Garage Organization Systems We Install in North Vancouver', placed second: table of five garage types with neighbourhoods and the system for each, then H3s on what each part has to survive, the District's 5:30 a.m. cart rule, the City's EV outlet rule, and system cost.",
+    "3 new FAQs (tuck-under system, installed cost, where the carts go), visible and in FAQPage JSON-LD (now 11).",
+    "Meta description rewritten with 'systems' (160 chars). Title, H1, URL and canonical unchanged on purpose: the Coquitlam and Burnaby title changes are still unread.",
+    "TOC gained one entry. New links to the EV charger page, garage-organization-vancouver#systems, garage-cabinets-vancouver and garage-organization-port-moody."
+   ],
+   "word_count": 4138,
+   "word_count_before": 3010,
+   "images_used": [
+    "vancouver-double-garage-after.jpg (new, systems section)",
+    "vancouver-garage-parking-after.jpg (new, parts section)",
+    "vancouver-garage-gear-wall.jpg (hero)",
+    "vancouver-garage-wall-floor-before.jpg / -after.jpg",
+    "vancouver-garage-cardboard-damp.jpg",
+    "vancouver-garage-bike-storage.jpg",
+    "vancouver-tandem-garage-before.jpg / -after.jpg",
+    "vancouver-garage-labelled-bins.jpg"
+   ],
+   "internal_links": "Inbound unchanged: index.html, garage-organization-vancouver (systems city list), garage-services-vancouver and 14 other pages already link to the page.",
+   "sitemap": "sitemap-vancouver.xml lastmod 2026-12-28 on the two changed pages; sitemap-index bumped. 37 URLs, each once, all map to files.",
+   "deploy": "commit 3e2a0f2 pushed to main. Live: page 200 with the systems section, all 24 image files 200, backfill page 200 with the new og:image, sitemaps, homepage and robots.txt 200.",
+   "indexing": "not requested (standing rule)",
+   "indexed_counts": "68 indexed / 95 not (Discovered 67, Crawled 20, redirect 6, alternate canonical 2)",
+   "not_indexed": 95,
+   "backlog_status": {
+    "vancouver_discovered": [
+     "garage-cabinets-vancouver",
+     "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+     "garage-organization-langley, -point-grey, -port-moody, -shaughnessy",
+     "garage-storage-contractors-vancouver",
+     "garage-storage-solutions-vancouver"
+    ],
+    "vancouver_crawled_seen": [
+     "garage-decluttering-vancouver",
+     "garage-cleanout-vancouver",
+     "garage-cleaning-north-vancouver",
+     "garage-organization-burnaby"
+    ],
+    "note": "Vancouver Discovered list identical to 12-24; nothing marked indexed. Only the first 10 of 20 Crawled rows were read, so garage-cleaning-vancouver, garage-cleaning-coquitlam, garage-organization-richmond and mould-in-garage-vancouver were not rechecked.",
+    "links_added_for_stuck_pages": "garage-organization-port-moody ('systems port moody' 49 impr served by other pages @31) and garage-cabinets-vancouver each get a contextual link from the North Vancouver page."
+   },
+   "page_backfilled": "garage-storage-solutions-vancouver.html: og:image and twitter:image moved from custom-shelving-installation.jpg (generic Calgary set) to vancouver-garage-labelled-bins.jpg, already shown on the page. Title, URL, canonical untouched. No Vancouver page now uses a Calgary social image. Still broken: about, blog, garage-cleaning-calgary, services/organization, and frozen garage-organization-canmore and garage-storage-solutions-calgary.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization vancouver": "not visible. FLAT vs 12-24. GSC: 17 impr @15.7 (16.2).",
+    "garage cleaning vancouver": "not visible. FLAT vs 12-24.",
+    "EV charger garage organization vancouver": "ROTATING. Not visible in the tool (CBC, BC Hydro, Metro Vancouver). GSC: page 38 impr @7.7 (9.2), 1 click.",
+    "garage organization systems north vancouver": "BASELINE for today's upgrade: not visible in the tool. GSC: no row for the query yet; page 110 impr @11.8."
+   },
+   "technical": "Changed files only: one H1 each, JSON-LD parses, no broken internal links or image paths, 10 unique alt texts on the North Vancouver page, no sitemap duplicates. Last full sweep 2026-12-24; next due 2027-01-07.",
+   "consolidation_candidates": "Unchanged, all waiting on Abhi. garage-organization-burnaby into garage-storage-solutions-burnaby (301): Crawled Sep 3, still not indexed, no Performance row.",
+   "images_needed": [
+    "REAL photo: a Lynn Valley or Upper Lonsdale tuck-under double with the uphill wall left bare and track on the side walls",
+    "REAL photo: garbage and organics carts parked inside a garage beside the overhead door",
+    "REAL photo: a Lonsdale or Moodyville tandem stall with an EV outlet and the wall kept clear around it",
+    "REAL photo: mountain bikes and skis drying on wall track over bare slab"
+   ],
+   "flags": [
+    "garage-organization-coquitlam after its 12-20 upgrade: 0 clicks (2) and position 15.5 (9.2) on double the impressions. One read. If the next read is also worse, look at what the systems section displaced before changing anything else.",
+    "The District cart facts came through search results of dnv.org, since the site would not render to a direct fetch. Worth one human look at the District's set-out page.",
+    "CONFIRM WITH ABHI: the new section says we buy parts from more than one supplier, bill hardware at cost, and put the parts list and fixed price in writing after the assessment. All three restate claims already on the Coquitlam, Burnaby and Vancouver pages.",
+    "The two new figures are captioned as examples, not North Vancouver jobs. The older wall-base and tandem pairs on this page still say 'the same' garage; the 12-24 question about where the Vancouver photos came from is still open.",
+    "Frozen garage-storage-solutions-calgary.html is still under Discovered, not indexed, as first flagged 12-08."
+   ],
+   "next_targets": [
+    "1. Next Calgary (12-30): read Mount Royal cabinets after 12-26 and Chestermere after its title change; services/shelving is down to 2 clicks from 9 on 812 impressions.",
+    "2. Next Vancouver (2027-01-01): second read of Coquitlam and Burnaby, first read of North Vancouver. Read all 20 Crawled rows.",
+    "3. Next Vancouver build: garage-organization-surrey ('systems surrey' 18 @16.1, page @11.9, no systems section), or garage-organization-richmond ('systems richmond' 22 @12.7).",
+    "4. Backfill: the four non-frozen broken social images (about, blog, garage-cleaning-calgary, services/organization).",
+    "5. Verify the 2026 disposal rates on garage-cleanout-vancouver.html.",
+    "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing."
+   ]
   }
  ]
 }
