@@ -11022,6 +11022,43 @@
     "5. Verify the 2026 disposal rates on garage-cleanout-vancouver.html.",
     "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing."
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tuesday",
+   "market": "calgary-cleaning",
+   "action": "no page shipped (report only)",
+   "page": null,
+   "keyword": null,
+   "why_this_target": "No target picked. The 28-day compare view (537 queries) still shows no residential garage-cleaning buying query at positions 5-30 without a dedicated page. Movers all land on existing pages: 'junk removal calgary prices' 12 impr @10.0 and 'junk removal calgary cost' 7 @12.7 on garage-junk-removal-cost-calgary; 'garage clean out' 65 @11.8 and 'garage cleanout' 30 @9.6 (47.3) on the homepage/cleanout pages; 'garage cleanout calgary' 9 @7.8; 'garage clean up service' 20 @16.8; 'acreage estate cleanup' 6 @5.3 on the Bearspaw/Springbank page. Two fallbacks were checked and dropped: Tier 3 post-chinook floor wash is already covered (garage-floor-cleaning-calgary has a dedicated salt section and chinook timing, garage-pressure-washing-calgary has 'Washing in December'), and West Springs is folded into garage-cleanout-aspen-woods-springbank-hill (12 mentions). Not a Sunday, so no upgrade.",
+   "competitive_gap_found": null,
+   "word_count": null,
+   "image_honesty": "No images added or changed.",
+   "custom_elements": [],
+   "gsc": "read (Performance 28d vs previous 28d with compare applied, Queries at 500 rows and Pages tab; Indexing > Pages summary). Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 44 clicks (57), 5.65K impressions (4.53K), CTR 0.8% (1.3%), position 21.9 (20.7). Slightly better than 12-28 (42 clicks).",
+    "Winning: 'garage cleaning services' 5 clicks (3), 53 impr @18.5; services/cleaning 10 clicks (12), 605 impr @19.2 (25.1); garage-junk-removal-cost-calgary 1 click, 73 impr @8.8 (17.5); oil-stain page 28 impr @9.2; garage-decluttering-cochrane 68 impr @14.6.",
+    "Cleanout cluster still climbing: 'garage cleanout' @9.6 (47.3), 'garage clean out' @11.8 (32.6), 'garage cleanout services' 14 @20.6 (40.7), 'garage clean up services' 25 @21.7 (50.5), 'clean garage' 6 @6.7 (31.6), 'garage cleaning service' 5 @8.2 (37).",
+    "Drops: garage-floor-cleaning-calgary 146 impr @25.7 (16.0), still pulled by janitorial 'floor cleaning calgary' 168 @18.0 and 'hard surface floor cleaning calgary' 37 @16.5; hoarding page 22 impr @21.6 (11.0); garage-decluttering-calgary @31.4 (20.9); 'garage cleaning services near me' @32.6 (15.1). spring-garage-cleanout-calgary 242 impr @51.7 from off-intent 'spring clean up calgary' (yard work).",
+    "Commercial, no page: 'parking garage cleaning services' 5 @3.2, 'power washing parking garages' 8 @5.9, 'parking garage washing' 4 @7.5, 'parking lot cleaning calgary' 16 @16.3, 'parking lot pressure washing calgary' 16 @18.4, 'parkade pressure washing calgary' 31 @51.2.",
+    "Indexing (report refreshed since 12-28): 68 indexed (66) / 95 not: Discovered 67, Crawled 20 (21), redirect 6, alternate canonical 2 (1)."
+   ],
+   "indexed": 68,
+   "not_indexed": 95,
+   "indexing": "not requested (standing rule)",
+   "flags": [
+    "Abhi: yes/no on commercial parking garage / parkade / parking lot washing. Ninth run in a row it is the only unowned buying-intent cluster.",
+    "Abhi: the cleanout hub (garage-cleanout-calgary.html) and garage-cleaning-calgary.html are in Discovered while the homepage takes 'garage cleanout' (now @9.6). Consolidation or canonical choice is still yours.",
+    "Seventh report-only weekday in eight days. Consider letting this routine run weekday upgrades of invisible Tier 1 pages until spring content opens in February; the task file only allows upgrades on Sundays.",
+    "Commit attribution uses the model that ran this session (Claude Opus 5.5), not the line in the task file."
+   ],
+   "next_targets": [
+    "1. Sunday 01-03: garage-cleanout-before-selling-calgary.html (Tier 1, zero impressions), with links from indexed pages that get impressions (services/cleaning, junk-removal-cost, post-renovation).",
+    "2. Commercial parkade / parking lot washing page, only if Abhi confirms commercial work.",
+    "3. Following Sunday: estate-garage-cleanout-calgary.html (zero impressions), executor angle and more internal links.",
+    "Parked: spring post-winter grit refresh early Feb 2027 (also retitle spring page away from yard-work 'spring clean up' impressions); Eagle Ridge section on Pump Hill/Bayview; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
+   ]
   }
  ]
 }
