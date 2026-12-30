@@ -11096,6 +11096,99 @@
     "3. Following Sunday: estate-garage-cleanout-calgary.html (0 impressions this period), executor angle and more internal links.",
     "Parked: spring post-winter grit refresh early Feb 2027 (also retitle spring page away from yard-work 'spring clean up' impressions); Eagle Ridge section on Pump Hill/Bayview; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Wednesday",
+   "market": "calgary",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "services/shelving.html",
+   "keyword": "garage storage installs (also garage storage Calgary, garage storage installation); title, H1, URL, canonical and meta description unchanged",
+   "community": "Calgary, city-wide service page",
+   "market_decision": "Last run of this routine was 2026-12-28 vancouver; calgary-cleaning entries belong to the other task. Flipped to CALGARY.",
+   "path_taken": "Additive upgrade of an existing non-frozen, indexed page. No new URL: 67 URLs still sit in Discovered, so a new page would join that pile.",
+   "gsc": "read (Performance 28d vs previous 28d: Queries at 500 rows, Pages at 100 rows; query drilldowns for services/shelving, garage-wall-storage-calgary and the Mount Royal cabinets page; page drilldown for 'garage storage calgary'; Indexing > Pages summary). Account at /u/0/. Read only; no URL Inspection, no indexing requests. The two not-indexed URL lists were not reopened: counts match the 12-28 read exactly.",
+   "data_brief": [
+    "Site, 28 days vs previous: 44 clicks (53), 5.64K impressions (4.74K), CTR 0.8% (1.1%), position 22.0 (20.9).",
+    "What Calgary customers type: 'garage storage installs' 224 impr @28.2 (141 @27.7), 'garage storage calgary' 95 @42.4 (41 @25.8), 'garage cabinets calgary' 78 @27.2 (44.6), 'garage storage contractors' 57 @5.5 (10.5), 'systems mahogany' 51 @7.5, 'garage storage installation' 45 @9.7 (24.2), 'airdrie overhead storage' 30 @5.9, 'chestermere garage cabinets' 27 @6.3, 'okotoks garage wall storage' 21 @6.5, 'systems altadore' 17 @25.4.",
+    "Working: garage-organization-company-calgary 3 clicks (1) @11.0; garage-wall-storage-calgary 167 impr (0) @14.7 with 'garage wall storage near me' @7.4 and Cochrane/Chestermere/Airdrie wall storage @2.9-5.9; garage-wall-storage-okotoks 45 impr @7.5; 'garage storage contractors' on shelving @3.6 (9.1).",
+    "Doubled down on: services/shelving, the largest Calgary page by impressions (780, 2 clicks, CTR 0.3%, @17.3). 'garage storage installs' is 175 of those at 30.5 and the word 'installs' appeared once on the page; 'garage storage calgary' 35 @29.6 (20.2). Its installation queries improved after the 12-06 upgrade, so this run only added sections.",
+    "First reads after title changes: Mount Royal cabinets 109 impr (55) @20.1 (20.1), 1 click; 'garage cabinets calgary' on it 60 @18.2 (17.0), 'calgary garage cabinets' 11 @18.4 (19.5). Flat four days in, no revert. Chestermere 36 impr (117) @6.5 (5.2): impressions down, position slightly worse; one more read before judging.",
+    "DROPS, frozen first: Canmore 1 click (2) @12.5 (9.6); Okotoks decluttering 30 impr (49) @13.4 (8.9). Homepage 8 clicks (6) @19.5 (23.2) and services/cleaning 10 (10) @19.2 (24.9) both improved. Not frozen: shelving 2 clicks (9); garage-organization-calgary 0 (3); Mahogany @16.0 (7.8) on 114 impr (41); Tuscany @10.6 (5.8); 'garage storage calgary' @42.4 (25.8), split across shelving, homepage, services/organization @74.8 and wall storage @47.2 because the frozen garage-storage-solutions-calgary is still not indexed.",
+    "Indexing: 68 indexed / 95 not (Discovered 67, Crawled 20, redirect 6, alternate canonical 2). Unchanged from 12-28."
+   ],
+   "why_this_target": "The biggest unanswered query in the Calgary data sits on the biggest Calgary page. 'garage storage installs' has grown to 224 impressions with no section using the word or describing an install. The 12-26 log queued this page next. Altadore/Marda Loop (17 impr @25.4) stays parked while Discovered is at 67.",
+   "competitive_gap_found": "Results for 'garage storage installs' are Home Depot (US and Canada) and Lowe's install programs, This Old House and EngineerFix how-tos, and Fixr's US cost averages ($2,500 to $5,000). The Calgary results are directories plus California Closets, The Garage Store, Garage Plan-It and Handyman Connection. None lists what a small install is (one rack, one wall) with a Calgary installed price and time on site, and none says when a store kit is a fair weekend job versus when framing makes it an install.",
+   "research": [
+    "2 research searches plus a third for Calgary garage size rules that returned nothing usable, and 3 rank searches. 6 in total.",
+    "No new outside facts were added. Every price, time on site and check in the new sections restates figures already on this page. The Calgary garage-size search did not confirm typical dimensions, so none are claimed.",
+    "Not claimed because unverified: installing customer-supplied kits, removing old shelving, and any order in which pieces go up."
+   ],
+   "what_changed": [
+    "New H2 'Five Garage Storage Installs in Calgary, From One Rack to a Whole Garage' (#installs): one overhead rack, one wall of track, one wall of steel shelving, a rack and a wall in one visit, several walls or the whole garage. Prices and times copied from the existing table.",
+    "New H2 'What Happens on Install Day' (#install-day): five steps from photos to loading.",
+    "New H2 'A Kit From the Store or a Booked Install?' (#diy): four-row table by storage type.",
+    "2 FAQs added to the visible section and FAQPage schema (12 each): what an install includes, how long installs take.",
+    "Table of contents and overview paragraph updated. Title, H1, meta description, URL, canonical and all prices untouched."
+   ],
+   "word_count": 3251,
+   "word_count_before": 2384,
+   "word_count_note": "Whole body including nav and footer.",
+   "images_used": [
+    "custom-shelving-installation.jpg (hero, og, twitter)",
+    "airdrie-garage-decluttering.jpg",
+    "calgary-garage-decluttering.jpg",
+    "garage-organization-before-after-1.jpg / before-after-1.jpg (pair)",
+    "hero-garage-decluttering.jpg"
+   ],
+   "image_honesty": "No image added: the page already carried all six distinct Calgary photos (hero, pair, three details), each captioned as an example. Repeating one inside the new sections would have put the same photo on the page twice.",
+   "image_library_finding": "The 11 Calgary/generic filenames are 6 distinct photos (md5): before-after-1 = okotoks-garage-decluttering; before-after-2 = calgary-garage-decluttering; before-after-3 = custom-shelving-installation; before-after-4 = garage-organization-before-after-1; garage-cleaning-before-after = hero-garage-decluttering; airdrie-garage-decluttering is unique.",
+   "internal_links": {
+    "out_added": "garage-organization-calgary (second mention, install-day step)",
+    "in_existing": "index.html, garage-organization-canmore, garage-wall-storage-calgary, custom-garage-cabinets-mount-royal and others; no new inbound links needed for an indexed page"
+   },
+   "sitemap": "sitemap.xml lastmod 2026-12-30 on services/shelving.html and garage-organization-guide-calgary.html, one entry each; sitemap-index bumped.",
+   "deploy": "Commit c01ed68 pushed to main. Live page 200 with #installs, #install-day and #diy present; all six image URLs 200; guide page, homepage, sitemaps and robots.txt 200. New table checked in Chrome at desktop width; mobile not checked.",
+   "indexing": "not requested (standing rule)",
+   "indexed": 68,
+   "not_indexed": 95,
+   "backlog_status": {
+    "change": "None. Discovered 67, Crawled 20, same as 12-28.",
+    "marked_indexed": [],
+    "links_added_for_stuck_pages": "None this run. garage-organization-guide-calgary (Crawled, not indexed) got images."
+   },
+   "page_backfilled": "garage-organization-guide-calgary.html (no body images before): before/after pair at the end of Phase 2 and a ceiling-rack figure at the end of Phase 4, captioned as examples. og:image was already valid. Title, URL, canonical untouched.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization calgary": "not visible (BBB, HomeStars, calgaryhomes, Handyman Connection, California Closets). FLAT vs 12-26. GSC: 14 impr @10.6 (10.0).",
+    "garage decluttering calgary": "not visible (calgaryhomes, 1-800-GOT-JUNK, calmorder, CREB, resetgarage). FLAT vs 12-26.",
+    "garage organization canmore": "ROTATING, frozen page. Not visible in the tool (BBB, Enlightened Organizing, HomeStars, Canadian Tire). GSC: page 109 impr (81) @12.5 (9.6), 1 click (2). Second read in a row near 13; watch.",
+    "garage storage installs": "BASELINE: not visible in the tool (Home Depot, This Old House, Lowe's, Home Depot Canada). GSC baseline: 224 impr @28.2 site-wide, 175 @30.5 on services/shelving."
+   },
+   "technical": "Changed files: one H1 each, JSON-LD parses, no broken internal links or image paths, no duplicate ids or alts. Visible FAQ and FAQPage schema hold the same 12 questions; the last six are in a different order in the schema, as before. Full sweep not run (last 2026-12-24, next due 2027-01-07).",
+   "consolidation_candidates": "Carried unchanged from 2026-12-26: frozen garage-storage-solutions-calgary (not indexed, decision for Abhi); the north Calgary set plus service/guide/aspen-woods (Crawled); evanston, east/west-calgary, help, tips, garage-cabinets-calgary, overhead-garage-storage-calgary (Discovered).",
+   "images_needed": [
+    "REAL photos of an install in progress: stud marks on drywall, a rail going onto a wall, a rack being hung from trusses",
+    "One overhead rack over a car hood in an ordinary Calgary attached garage",
+    "A single wall of track with shovels, a ladder and bikes",
+    "Steel shelving with the bottom shelf above a wet winter slab",
+    "Any Calgary photo that is not one of the six already in the library"
+   ],
+   "flags": [
+    "The Calgary image library is 6 photos under 11 filenames. Pages that use two filenames of the same photo show it twice. New real photos are the only fix.",
+    "garage-organization-guide-calgary states 'over 100 Calgary garages each year' and carries a testimonial section. Abhi to confirm both are real or have them removed; left untouched.",
+    "Canmore (frozen) has read near 12.5-13 on two runs, down from 7-10. No change made; the page may need a content refresh, which needs the freeze lifted.",
+    "'garage storage calgary' fell to 42.4 because no indexed page owns it. The frozen garage-storage-solutions-calgary is still not indexed; freeze decision still open.",
+    "Carried: header 'Gallery' link is dead site-wide; testimonials on the tips and help pages unconfirmed."
+   ],
+   "next_targets": [
+    "1. Next Vancouver (01-01): first read of North Vancouver after its systems section (115 impr @12.1), second reads of Burnaby and Coquitlam; 'garage organization systems port moody' fell to 31.5 (10.5) on 48 impr.",
+    "2. Next Calgary (01-03): read 'garage storage installs' and 'garage storage calgary' on services/shelving. Then garage-organization-mahogany (114 impr, position 16.0 from 7.8) to see which queries pulled it down.",
+    "3. garage-wall-storage-calgary: 'garage wall solutions' 21.5, 'garage wall panel storage' 19.4, 'garage wall' 15.1 have no section on the page.",
+    "4. Parked while Discovered is at 67: Altadore / Marda Loop organization page ('systems altadore' 17 impr @25.4).",
+    "5. Backfill queue (Calgary, no body images): garage-organization-service-calgary, garage-cleaning-calgary (also a broken og:image)."
+   ]
   }
  ]
 }
