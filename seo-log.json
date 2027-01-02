@@ -11302,6 +11302,114 @@
     "3. Following Sunday: estate-garage-cleanout-calgary.html, executor angle and more internal links.",
     "Parked: spring post-winter grit refresh early Feb 2027 (also retitle spring page away from yard-work 'spring clean up'); Eagle Ridge section on Pump Hill/Bayview; garage sale leftover pickup April 2027; fall winterizing Aug 2027."
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Saturday",
+   "market": "vancouver",
+   "mode": "scheduled every-other-day run",
+   "action": "upgraded",
+   "page": "garage-organization-surrey.html",
+   "keyword": "garage organization systems surrey (also garage organization systems white rock)",
+   "community": "Surrey, South Surrey and White Rock: Grandview Heights, Morgan Creek, Clayton, Fleetwood, Fraser Heights, Cloverdale, Whalley, Newton, Ocean Park, Crescent Beach, Port Kells, North Delta, Ladner",
+   "market_decision": "Last run of this routine was calgary (12-30), so this run is vancouver. The calgary-cleaning entries belong to the other task and were ignored for the flip.",
+   "path_taken": "Upgrade of an existing non-frozen page. No new page: 67 URLs still sit in Discovered and the 12-16 rule against new Vancouver neighbourhood pages stands. 'systems white rock' has no page, so it was folded into the Surrey page, which already lists White Rock as served.",
+   "gsc": "read (Performance 28d vs previous 28d with compare, Queries at 500 of 543 rows, Pages tab all 90 rows; Indexing > Pages summary, all 22 Crawled rows and all 67 Discovered rows). Account at /u/0/. Read only; no URL Inspection, no indexing requests.",
+   "data_brief": [
+    "Site, 28 days vs previous: 41 clicks (52), 5.68K impressions (5.06K), CTR 0.7% (1.0%), position 21.4 (21.3).",
+    "What BC customers type: 'garage organization systems near me' 356 impr @23.1 (114 @27.3). City variants: coquitlam 77 @17.5 (24.2), burnaby 44 @26.8 (33.1), langley 34 @21.8, maple ridge 31 @6.9, abbotsford 31 @19.0 (new, no page, outside the service area), white rock 26 @29.8 (new, no page), vancouver 25 @34.0 (19.4), richmond 18 @12.8 (8.1), surrey 18 @15.5 (12.2), pitt meadows 9 @20.4, port moody 8 @7.6 (61 @27.3), new westminster 4 @15.5. Also 'garage storage contractors' 63 @4.3 (10.7) and 'garage storage contractor' 36 @5.8 with no clicks, 'garage clean out vancouver' 22 @15.1, 'underground garage cleaning vancouver' 20 @22.4.",
+    "Working: garage-services-vancouver 7 clicks (6); garage-organization-vancouver 4 (3) on 807 impr (356) @22.6; bike storage 2 (2) @16.2; EV charger 2 (1) @6.7 (9.5); North Vancouver organization 1 click (0) on 124 impr (48) @13.4 (10.0), first read after its 12-28 upgrade; Coquitlam @11.7 (16.0) on 116 impr (58), second read, better than the 12-28 read of 15.5; Burnaby storage @9.4 (10.1); Maple Ridge @7.0 (15.8); anmore-belcarra @16.3 (25.2).",
+    "Doubled down on the Surrey organization page: indexed, @11.7, 14 impr (20), 0 clicks (1), and it had no systems section while 'systems surrey' slipped to 15.5 and 'systems white rock' appeared at 29.8. The Coquitlam systems section moved its query from 24.2 to 17.5, so the same treatment went to Surrey.",
+    "Drops: garage-floor-cleaning-vancouver 0 clicks (2) @31.7 (29.2); Coquitlam 0 clicks (2) despite the better position; earthquake page 34 impr (66); 'garage organization systems vancouver' @34.0 (19.4); 'systems richmond' @12.8 (8.1). Frozen: services/cleaning 9 clicks (9) @18.9 (23.8); homepage 8 (5) @17.5 (24.6); Canmore 1 (1) @12.5 (10.4), third read near 12.5; Okotoks decluttering 0 clicks, 27 impr (53) @15.5 (9.0), a real slide.",
+    "Indexing: 66 indexed / 97 not (Discovered 67, Crawled 22, redirect 6, alternate canonical 2). Unchanged since 01-01; 12-28 read 68 / 95."
+   ],
+   "why_this_target": "Named as the next Vancouver build on 12-28. Real query at 15.5 on an indexed page with no section for it, plus a new adjacent query (White Rock, 26 impr @29.8) that no page answered.",
+   "competitive_gap_found": "Results for both keywords are BBB, Houzz, HomeStars, renovationfind and Best Buy listings, plus installer brands (STOR-X Surrey, Park Place Garage, Garage Guru / Monkey Bar, Garage Living, Unlimited Garage). From the listings, none matches a system to a Surrey garage type, gives the three City carts a bay, or deals with a White Rock hillside wall and sea air. Competitor pages were not opened one by one.",
+   "research": [
+    "Surrey carts: surrey.ca 'Collection Schedules', read in the browser. Three carts; organics weekly, garbage and recycling alternating; out by 7:30 a.m.; crews 7:30 a.m. to 7:30 p.m.; carts 1 metre apart and from parked vehicles.",
+    "White Rock: whiterockcity.ca blocks both the fetch tool and the browser (Cloudflare), so the 7 a.m. set-out and the 'keep cans in a garage or shed' advice come from search results of whiterockcity.ca only. Census: 21,939 people in 2021 on 5.17 sq km (Statistics Canada via search).",
+    "Surrey EV: surrey.ca/EV read in the browser has no bylaw wording; the page's existing EV claims were left as they were and no new EV claim was added.",
+    "6 of 8 research searches used. Prices are the page's existing ones restated; none changed."
+   ],
+   "what_changed": [
+    "New H2 #systems 'Garage Organization Systems We Install in Surrey and White Rock', placed second: table of six garage types with neighbourhoods and the system for each, then H3s on what each part does, the three carts and the 7:30 a.m. set-out, White Rock and the South Surrey bluff, and system cost.",
+    "3 new FAQs (system for a triple, White Rock, where the carts go), visible and in FAQPage JSON-LD (now 11).",
+    "Meta description rewritten with 'systems' and White Rock (153 chars). Title, H1, URL and canonical unchanged.",
+    "TOC gained one entry. New links to garage-organization-vancouver#systems, garage-cabinets-vancouver, garage-storage-contractors-vancouver, garage-organization-langley and the EV charger page.",
+    "garage-organization-vancouver.html: the systems city list link now reads 'Surrey and White Rock' and points at #systems."
+   ],
+   "word_count": 4348,
+   "word_count_before": 3007,
+   "images_used": [
+    "vancouver-garage-parking-after.jpg (new, systems section)",
+    "vancouver-garage-gear-wall.jpg (new, parts section)",
+    "vancouver-double-garage-after.jpg (hero and pair)",
+    "vancouver-double-garage-before.jpg",
+    "vancouver-garage-workbench-before.jpg / -after.jpg",
+    "vancouver-garage-labelled-bins.jpg",
+    "vancouver-garage-efflorescence-before.jpg / -after.jpg",
+    "vancouver-garage-bike-storage.jpg"
+   ],
+   "image_honesty": "The two new figures are captioned as examples, not Surrey jobs. Seven older alts and captions on this page still call library photos a 'Surrey' or 'Ladner' garage; left as they were pending Abhi's answer on where the Vancouver photos came from.",
+   "internal_links": "Inbound: garage-services-vancouver (hub, 2 links), garage-organization-vancouver (now anchored 'Surrey and White Rock'), richmond, langley, maple-ridge, port-moody, bike storage, EV charger, earthquake, cabinets, storage contractors. index.html does not link to it.",
+   "sitemap": "sitemap-vancouver.xml lastmod 2027-01-02 on the Surrey page; sitemap-index bumped. 37 URLs, each once, all map to files.",
+   "deploy": "commit 9ba7de1 pushed to main. Live: page 200 with the systems section, all 19 image files 200, blog.html 200 with the new og:image, sitemaps, homepage and robots.txt 200.",
+   "indexing": "not requested (standing rule)",
+   "indexed": 66,
+   "not_indexed": 97,
+   "backlog_status": {
+    "vancouver_discovered": [
+     "garage-cabinets-vancouver",
+     "garage-cleaning-burnaby, -new-westminster, -richmond, -surrey, -west-vancouver",
+     "garage-organization-langley, -point-grey, -port-moody, -shaughnessy",
+     "garage-storage-contractors-vancouver",
+     "garage-storage-solutions-vancouver"
+    ],
+    "vancouver_crawled": [
+     "garage-decluttering-vancouver (Sep 23)",
+     "garage-cleanout-vancouver (Sep 22)",
+     "garage-cleaning-north-vancouver (Sep 22)",
+     "garage-storage-solutions-burnaby (Sep 18)",
+     "garage-organization-burnaby (Sep 3)",
+     "garage-cleaning-coquitlam (Aug 3)",
+     "mould-in-garage-vancouver (Aug 3)",
+     "garage-cleaning-vancouver (Aug 2)"
+    ],
+    "note": "All 22 Crawled rows read this time. Vancouver Discovered list identical to 12-28; nothing to mark indexed. garage-organization-richmond is no longer in Crawled and has 35 impressions, so it counts as indexed. garage-storage-solutions-burnaby, garage-organization-port-moody, garage-organization-langley, mould-in-garage-vancouver and garage-cleaning-coquitlam are listed as not indexed but show impressions in Performance; the report's last crawl dates are months old.",
+    "links_added_for_stuck_pages": "garage-organization-langley and garage-storage-contractors-vancouver (both Discovered) each get a contextual link from the Surrey page."
+   },
+   "page_backfilled": "blog.html (hub, in Discovered): og:image and twitter:image pointed at garage-organization-blog.jpg, which does not exist; now garage-organization-before-after-1.jpg, already shown on the page. Title, URL, canonical untouched. No Vancouver page needed a backfill. Still broken: about, garage-cleaning-calgary, services/organization, and frozen garage-organization-canmore and garage-storage-solutions-calgary.",
+   "rankings": {
+    "method": "WebSearch, US-only tool, non-localized; directional only. GSC positions are in data_brief.",
+    "garage organization vancouver": "not visible (BBB, Handyman Connection, Garage Living, California Closets). FLAT vs 12-28. GSC: 17 impr @15.7 (16.2).",
+    "garage cleaning vancouver": "not visible. FLAT vs 12-28.",
+    "garage bike storage vancouver": "ROTATING. Not visible in the tool (TransLink, UBC, MEC, self-storage). GSC: page 126 impr (173) @16.2 (14.2), 2 clicks (2).",
+    "garage organization systems surrey": "BASELINE for today's upgrade: not visible in the tool (STOR-X, BBB, renovationfind). GSC baseline: 18 impr @15.5; 'systems white rock' 26 @29.8; page 14 impr @11.7."
+   },
+   "technical": "Changed files only: one H1 each, JSON-LD parses, no broken internal links or image paths, 11 unique alt texts on the Surrey page, no sitemap duplicates across the three sitemaps. Last full sweep 2026-12-24; next due 2027-01-07.",
+   "consolidation_candidates": "Unchanged, all waiting on Abhi. garage-organization-burnaby into garage-storage-solutions-burnaby (301): Crawled Sep 3, still not indexed, no Performance row. The four city cleaning pages in Discovered since before September (Burnaby, New Westminster, Richmond, West Vancouver) are the next candidates to fold into garage-cleaning-vancouver.",
+   "images_needed": [
+    "REAL photo: a South Surrey or Grandview Heights triple garage with all three bays parkable",
+    "REAL photo: three Surrey waste carts parked inside a garage beside the overhead door",
+    "REAL photo: a White Rock hillside garage with paddleboards or kayaks on wall cradles",
+    "REAL photo: a Clayton townhouse single with track down one wall and the car inside"
+   ],
+   "flags": [
+    "Okotoks decluttering (frozen) is at 15.5 from 9.0 with impressions halved, and Canmore (frozen) has read near 12.5 three times against 9 to 10 before. Neither was touched. Worth a look on the next Calgary run.",
+    "The White Rock 7 a.m. set-out and 'garage or shed' advice could not be read on whiterockcity.ca directly (Cloudflare block). Worth one human look at whiterockcity.ca/1271.",
+    "The new section says 'many' White Rock garages sit partly below grade against the slope. That is an inference from the city's terrain, not a sourced figure.",
+    "CONFIRM WITH ABHI: the new section says hardware is billed at cost and the parts list and fixed price come in writing after the assessment, and that we specify coated or galvanized hardware near the water. The first two restate claims already on this page; the third is new.",
+    "'garage organization systems abbotsford' 31 impr @19.0 has no page. Abbotsford is outside the stated service area, so nothing was built. Abhi's call.",
+    "'garage storage contractors' sits at 4.3 on 63 impressions with no clicks while garage-storage-contractors-vancouver is still listed under Discovered. The title and description of whichever page serves it deserve a read next Vancouver run."
+   ],
+   "next_targets": [
+    "1. Next Calgary (01-04): check the frozen Okotoks decluttering and Canmore pages for what changed around them; services/shelving is at 2 clicks (8) on 800 impressions.",
+    "2. Next Vancouver (01-06): first read of Surrey, second of North Vancouver, third of Coquitlam. Drill into 'garage storage contractors' to see which page serves it.",
+    "3. Next Vancouver build: garage-organization-richmond ('systems richmond' 18 @12.8, down from 8.1, no systems section), then garage-organization-langley ('systems langley' 34 @21.8).",
+    "4. Backfill: about, garage-cleaning-calgary, services/organization.",
+    "5. Verify the 2026 disposal rates on garage-cleanout-vancouver.html.",
+    "6. No new Vancouver neighbourhood pages until the Discovered backlog starts clearing."
+   ]
   }
  ]
 }
